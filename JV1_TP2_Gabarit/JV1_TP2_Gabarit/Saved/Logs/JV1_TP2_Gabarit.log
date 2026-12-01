@@ -1371,3 +1371,141 @@ LogConfig: Set CVar [[r.VRS.ContrastAdaptiveShading:1]]
 [2026.12.01-20.50.39:005][247]LogD3D12RHI: Compiled PathTracingMainRG for RTPSO in 42600.88 ms.
 [2026.12.01-20.50.41:059][382]LogD3D12RHI: Compiled PathTracingMainRG for RTPSO in 44655.46 ms.
 [2026.12.01-20.50.43:418][389]LogD3D12RHI: Compiled PathTracingMainRG for RTPSO in 47012.56 ms.
+[2026.12.01-20.51.06:519][459]LogDerivedDataCache: C:/Users/6383488/AppData/Local/UnrealEngine/Common/DerivedDataCache: Maintenance finished in +00:00:00.000 and deleted 0 files with total size 0 MiB and 0 empty folders. Scanned 0 files in 1 folders with total size 0 MiB.
+[2026.12.01-20.51.13:036][  3]LogStreaming: Display: FlushAsyncLoading(330): 1 QueuedPackages, 0 AsyncPackages
+[2026.12.01-20.51.15:799][264]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cube.Cube
+[2026.12.01-20.51.15:799][264]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cube.Cube
+[2026.12.01-20.51.15:799][264]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cube.Cube as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_23
+[2026.12.01-20.51.15:799][264]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cube.Cube as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_23
+[2026.12.01-20.51.16:430][327]LogUObjectHash: Compacting FUObjectHashTables data took   0.65ms
+[2026.12.01-20.51.16:447][327]LogEditorActor: Deleted 0 Actors (0.069 secs)
+[2026.12.01-20.51.16:454][327]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cube.Cube
+[2026.12.01-20.51.16:454][327]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cube.Cube
+[2026.12.01-20.51.16:456][327]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cube.Cube as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_32
+[2026.12.01-20.51.16:456][327]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cube.Cube as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_32
+[2026.12.01-20.51.19:476][674]LogNavigation: Warning: FNavigationOctree::AddNode: Empty bounds, ignoring StaticMeshComponent /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_32.StaticMeshComponent0.
+[2026.12.01-20.53.02:080][431]LogShaderCompilers: Display: ================================================
+[2026.12.01-20.53.02:080][431]LogShaderCompilers: Display: === FShaderJobCache stats ===
+[2026.12.01-20.53.02:080][431]LogShaderCompilers: Display: Total job queries 18 346, among them cache hits 3 543 (19.31%), DDC hits 12 344 (67.28%), Duplicates 1 869 (10.19%)
+[2026.12.01-20.53.02:080][431]LogShaderCompilers: Display: Tracking 12 934 distinct input hashes that result in 11 849 distinct outputs (91.61%)
+[2026.12.01-20.53.02:080][431]LogShaderCompilers: Display: RAM used: 158,22 MiB of 1,60 GiB budget. Usage: 9.66%
+[2026.12.01-20.53.02:080][431]LogShaderCompilers: Display: === Shader Compilation stats ===
+[2026.12.01-20.53.02:080][431]LogShaderCompilers: Display: Shaders Compiled: 590
+[2026.12.01-20.53.02:080][431]LogShaderCompilers: Display: Jobs assigned 590, completed 590 (100%)
+[2026.12.01-20.53.02:080][431]LogShaderCompilers: Display: Average time worker was idle: 4.55 s
+[2026.12.01-20.53.02:080][431]LogShaderCompilers: Display: Time job spent in pending queue: average 2.57 s, longest 15.81 s
+[2026.12.01-20.53.02:080][431]LogShaderCompilers: Display: Job execution time: average 3.67 s, max 16.56 s
+[2026.12.01-20.53.02:080][431]LogShaderCompilers: Display: Job life time (pending + execution): average 6.23 s, max 19.36
+[2026.12.01-20.53.02:080][431]LogShaderCompilers: Display: Shader code size: total 9,398 MiB, numShaders 613, average 15,7 KiB, min 2,246 KiB, max 55,505 KiB
+[2026.12.01-20.53.02:080][431]LogShaderCompilers: Display: Time at least one job was in flight (either pending or executed): 62.96 s
+[2026.12.01-20.53.02:080][431]LogShaderCompilers: Display: Mutex wait stall in FShaderJobCache::SubmitJobs:  2.88%
+[2026.12.01-20.53.02:080][431]LogShaderCompilers: Display: Jobs were issued in 173 batches (only local compilation was used), average 3.41 jobs/batch
+[2026.12.01-20.53.02:080][431]LogShaderCompilers: Display: Average processing rate: 9.37 jobs/sec
+[2026.12.01-20.53.02:080][431]LogShaderCompilers: Display: Total thread time: 460,019 s
+[2026.12.01-20.53.02:080][431]LogShaderCompilers: Display: Total thread preprocess time: 126,238 s
+[2026.12.01-20.53.02:080][431]LogShaderCompilers: Display: Percentage time preprocessing: 27.44%
+[2026.12.01-20.53.02:080][431]LogShaderCompilers: Display: Effective parallelization: 7.31 (times faster than compiling all shaders on one thread). Compare with number of workers: 10 - 0.730646
+[2026.12.01-20.53.02:080][431]LogShaderCompilers: Display: Top 5 most expensive shader types by average time:
+[2026.12.01-20.53.02:080][431]LogShaderCompilers: Display:                      FPathTracingBuildCloudAccelerationMapCS (compiled    1 times, average 5.38 sec, max 5.38 sec, min 5.38 sec)
+[2026.12.01-20.53.02:080][431]LogShaderCompilers: Display:                   TMaterialCHSFNoLightMapPolicyFAnyHitShader (compiled   10 times, average 2.31 sec, max 8.77 sec, min 0.71 sec)
+[2026.12.01-20.53.02:080][431]LogShaderCompilers: Display:                                  FPathTracingMaterialCHS_AHS (compiled   10 times, average 2.24 sec, max 8.09 sec, min 0.70 sec)
+[2026.12.01-20.53.02:080][431]LogShaderCompilers: Display:           TBasePassPSFSelfShadowedTranslucencyPolicySkylight (compiled    4 times, average 1.85 sec, max 6.55 sec, min 0.23 sec)
+[2026.12.01-20.53.02:080][431]LogShaderCompilers: Display:                         FLumenVisualizeHardwareRayTracingRGS (compiled    8 times, average 1.74 sec, max 1.88 sec, min 1.63 sec)
+[2026.12.01-20.53.02:080][431]LogShaderCompilers: Display: Top 5 shader types by total compile time:
+[2026.12.01-20.53.02:080][431]LogShaderCompilers: Display:                        FLumenReflectionHardwareRayTracingRGS - 28.32% of total time (compiled   80 times, average 1.63 sec, max 1.96 sec, min 1.35 sec)
+[2026.12.01-20.53.02:080][431]LogShaderCompilers: Display:                                 TBasePassPSFNoLightMapPolicy - 12.40% of total time (compiled   49 times, average 1.16 sec, max 12.15 sec, min 0.16 sec)
+[2026.12.01-20.53.02:080][431]LogShaderCompilers: Display:                                 TBasePassVSFNoLightMapPolicy - 7.20% of total time (compiled   51 times, average 0.65 sec, max 9.68 sec, min 0.09 sec)
+[2026.12.01-20.53.02:080][431]LogShaderCompilers: Display:                                TMaterialCHSFNoLightMapPolicy - 7.06% of total time (compiled   23 times, average 1.41 sec, max 11.62 sec, min 0.50 sec)
+[2026.12.01-20.53.02:080][431]LogShaderCompilers: Display:                   TMaterialCHSFNoLightMapPolicyFAnyHitShader - 5.03% of total time (compiled   10 times, average 2.31 sec, max 8.77 sec, min 0.71 sec)
+[2026.12.01-20.53.02:080][431]LogShaderCompilers: Display: === Material stats ===
+[2026.12.01-20.53.02:080][431]LogShaderCompilers: Display: Materials Cooked:        0
+[2026.12.01-20.53.02:080][431]LogShaderCompilers: Display: Materials Translated:    145
+[2026.12.01-20.53.02:080][431]LogShaderCompilers: Display: Material Total Translate Time: 0.09 s
+[2026.12.01-20.53.02:080][431]LogShaderCompilers: Display: Material Translation Only: 0.03 s (34%)
+[2026.12.01-20.53.02:080][431]LogShaderCompilers: Display: Material DDC Serialization Only: 0.00 s (0%)
+[2026.12.01-20.53.02:080][431]LogShaderCompilers: Display: Material Cache Hits: 0 (0%)
+[2026.12.01-20.53.02:080][431]LogShaderCompilers: Display: ================================================
+[2026.12.01-20.54.13:827][453]LogActorFactory: Loading ActorFactory Class /Script/Engine.LevelInstance
+[2026.12.01-20.54.15:562][621]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cube.Cube
+[2026.12.01-20.54.15:562][621]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cube.Cube
+[2026.12.01-20.54.15:562][621]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cube.Cube as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_49
+[2026.12.01-20.54.15:562][621]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cube.Cube as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_49
+[2026.12.01-20.54.16:234][694]LogUObjectHash: Compacting FUObjectHashTables data took   0.48ms
+[2026.12.01-20.54.16:236][694]LogEditorActor: Deleted 0 Actors (0.026 secs)
+[2026.12.01-20.54.16:242][694]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cube.Cube
+[2026.12.01-20.54.16:242][694]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cube.Cube
+[2026.12.01-20.54.16:242][694]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cube.Cube as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_50
+[2026.12.01-20.54.16:244][694]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cube.Cube as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_50
+[2026.12.01-20.56.01:741][300]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 368.539398
+[2026.12.01-20.56.01:833][311]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.01-20.56.01:833][311]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 368.622101, Update Interval: 342.666718
+[2026.12.01-21.01.11:743][759]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Sphere.Sphere
+[2026.12.01-21.01.11:743][759]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Sphere.Sphere
+[2026.12.01-21.01.11:743][759]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Sphere.Sphere as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_56
+[2026.12.01-21.01.11:743][759]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Sphere.Sphere as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_56
+[2026.12.01-21.01.12:375][830]LogUObjectHash: Compacting FUObjectHashTables data took   0.57ms
+[2026.12.01-21.01.12:379][830]LogEditorActor: Deleted 0 Actors (0.022 secs)
+[2026.12.01-21.01.12:385][830]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Sphere.Sphere
+[2026.12.01-21.01.12:385][830]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Sphere.Sphere
+[2026.12.01-21.01.12:385][830]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Sphere.Sphere as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_57
+[2026.12.01-21.01.12:385][830]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Sphere.Sphere as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_57
+[2026.12.01-21.01.47:429][613]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 714.239319
+[2026.12.01-21.01.47:543][620]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.01-21.01.47:545][621]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 714.336975, Update Interval: 326.602386
+[2026.12.01-21.02.02:069][224]LogShaderCompilers: Display: ================================================
+[2026.12.01-21.02.02:069][224]LogShaderCompilers: Display: === FShaderJobCache stats ===
+[2026.12.01-21.02.02:069][224]LogShaderCompilers: Display: Total job queries 18 355, among them cache hits 3 543 (19.30%), DDC hits 12 352 (67.30%), Duplicates 1 869 (10.18%)
+[2026.12.01-21.02.02:069][224]LogShaderCompilers: Display: Tracking 12 943 distinct input hashes that result in 11 857 distinct outputs (91.61%)
+[2026.12.01-21.02.02:069][224]LogShaderCompilers: Display: RAM used: 158,29 MiB of 1,60 GiB budget. Usage: 9.66%
+[2026.12.01-21.02.02:069][224]LogShaderCompilers: Display: === Shader Compilation stats ===
+[2026.12.01-21.02.02:069][224]LogShaderCompilers: Display: Shaders Compiled: 591
+[2026.12.01-21.02.02:069][224]LogShaderCompilers: Display: Jobs assigned 591, completed 591 (100%)
+[2026.12.01-21.02.02:069][224]LogShaderCompilers: Display: Average time worker was idle: 7.75 s
+[2026.12.01-21.02.02:069][224]LogShaderCompilers: Display: Time job spent in pending queue: average 2.56 s, longest 15.81 s
+[2026.12.01-21.02.02:069][224]LogShaderCompilers: Display: Job execution time: average 3.66 s, max 16.56 s
+[2026.12.01-21.02.02:069][224]LogShaderCompilers: Display: Job life time (pending + execution): average 6.23 s, max 19.36
+[2026.12.01-21.02.02:069][224]LogShaderCompilers: Display: Shader code size: total 9,412 MiB, numShaders 614, average 15,697 KiB, min 2,246 KiB, max 55,505 KiB
+[2026.12.01-21.02.02:069][224]LogShaderCompilers: Display: Time at least one job was in flight (either pending or executed): 63.89 s
+[2026.12.01-21.02.02:069][224]LogShaderCompilers: Display: Mutex wait stall in FShaderJobCache::SubmitJobs:  2.88%
+[2026.12.01-21.02.02:069][224]LogShaderCompilers: Display: Jobs were issued in 174 batches (only local compilation was used), average 3.40 jobs/batch
+[2026.12.01-21.02.02:069][224]LogShaderCompilers: Display: Average processing rate: 9.25 jobs/sec
+[2026.12.01-21.02.02:069][224]LogShaderCompilers: Display: Total thread time: 460,703 s
+[2026.12.01-21.02.02:069][224]LogShaderCompilers: Display: Total thread preprocess time: 126,339 s
+[2026.12.01-21.02.02:069][224]LogShaderCompilers: Display: Percentage time preprocessing: 27.42%
+[2026.12.01-21.02.02:069][224]LogShaderCompilers: Display: Effective parallelization: 7.21 (times faster than compiling all shaders on one thread). Compare with number of workers: 10 - 0.721087
+[2026.12.01-21.02.02:069][224]LogShaderCompilers: Display: Top 5 most expensive shader types by average time:
+[2026.12.01-21.02.02:069][224]LogShaderCompilers: Display:                      FPathTracingBuildCloudAccelerationMapCS (compiled    1 times, average 5.38 sec, max 5.38 sec, min 5.38 sec)
+[2026.12.01-21.02.02:069][224]LogShaderCompilers: Display:                                  FPathTracingMaterialCHS_AHS (compiled   10 times, average 2.24 sec, max 8.09 sec, min 0.70 sec)
+[2026.12.01-21.02.02:069][224]LogShaderCompilers: Display:                   TMaterialCHSFNoLightMapPolicyFAnyHitShader (compiled   11 times, average 2.16 sec, max 8.77 sec, min 0.68 sec)
+[2026.12.01-21.02.02:069][224]LogShaderCompilers: Display:           TBasePassPSFSelfShadowedTranslucencyPolicySkylight (compiled    4 times, average 1.85 sec, max 6.55 sec, min 0.23 sec)
+[2026.12.01-21.02.02:069][224]LogShaderCompilers: Display:                         FLumenVisualizeHardwareRayTracingRGS (compiled    8 times, average 1.74 sec, max 1.88 sec, min 1.63 sec)
+[2026.12.01-21.02.02:069][224]LogShaderCompilers: Display: Top 5 shader types by total compile time:
+[2026.12.01-21.02.02:069][224]LogShaderCompilers: Display:                        FLumenReflectionHardwareRayTracingRGS - 28.28% of total time (compiled   80 times, average 1.63 sec, max 1.96 sec, min 1.35 sec)
+[2026.12.01-21.02.02:069][224]LogShaderCompilers: Display:                                 TBasePassPSFNoLightMapPolicy - 12.39% of total time (compiled   49 times, average 1.16 sec, max 12.15 sec, min 0.16 sec)
+[2026.12.01-21.02.02:069][224]LogShaderCompilers: Display:                                 TBasePassVSFNoLightMapPolicy - 7.19% of total time (compiled   51 times, average 0.65 sec, max 9.68 sec, min 0.09 sec)
+[2026.12.01-21.02.02:069][224]LogShaderCompilers: Display:                                TMaterialCHSFNoLightMapPolicy - 7.05% of total time (compiled   23 times, average 1.41 sec, max 11.62 sec, min 0.50 sec)
+[2026.12.01-21.02.02:069][224]LogShaderCompilers: Display:                   TMaterialCHSFNoLightMapPolicyFAnyHitShader - 5.17% of total time (compiled   11 times, average 2.16 sec, max 8.77 sec, min 0.68 sec)
+[2026.12.01-21.02.02:069][224]LogShaderCompilers: Display: === Material stats ===
+[2026.12.01-21.02.02:069][224]LogShaderCompilers: Display: Materials Cooked:        0
+[2026.12.01-21.02.02:069][224]LogShaderCompilers: Display: Materials Translated:    145
+[2026.12.01-21.02.02:069][224]LogShaderCompilers: Display: Material Total Translate Time: 0.09 s
+[2026.12.01-21.02.02:069][224]LogShaderCompilers: Display: Material Translation Only: 0.03 s (34%)
+[2026.12.01-21.02.02:069][224]LogShaderCompilers: Display: Material DDC Serialization Only: 0.00 s (0%)
+[2026.12.01-21.02.02:069][224]LogShaderCompilers: Display: Material Cache Hits: 0 (0%)
+[2026.12.01-21.02.02:069][224]LogShaderCompilers: Display: ================================================
+[2026.12.01-21.02.15:281][436]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.01-21.02.15:363][436]LogUObjectHash: Compacting FUObjectHashTables data took   0.41ms
+[2026.12.01-21.02.15:384][436]LogSavePackage: Moving output files for package: /Game/_TP2/Maps/LVL_TP2
+[2026.12.01-21.02.15:385][436]LogSavePackage: Moving '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Saved/LVL_TP224CA571247D122305E65D991D2D3D55E.tmp' to '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Content/_TP2/Maps/LVL_TP2.umap'
+[2026.12.01-21.02.15:391][436]LogFileHelpers: Saving map 'LVL_TP2' took 0.067
+[2026.12.01-21.02.15:399][436]LogFileHelpers: InternalPromptForCheckoutAndSave took 117.369 ms
+[2026.12.01-21.02.15:439][436]LogContentValidation: Display: Starting to validate 1 assets
+[2026.12.01-21.02.15:439][436]LogContentValidation: Enabled validators:
+[2026.12.01-21.02.15:439][436]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.01-21.02.15:439][436]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.01-21.02.15:439][436]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.01-21.02.15:439][436]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.01-21.02.15:439][436]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.01-21.02.15:439][436]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.01-21.02.15:439][436]AssetCheck: /Game/_TP2/Maps/LVL_TP2 Validation de la ressource
+[2026.12.01-21.02.15:459][436]LogSourceControl: Display: Uncontrolled Changelist persistency file saved ../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Saved/SourceControl/UncontrolledChangelists.json
