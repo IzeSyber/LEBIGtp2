@@ -1509,3 +1509,276 @@ LogConfig: Set CVar [[r.VRS.ContrastAdaptiveShading:1]]
 [2026.12.01-21.02.15:439][436]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
 [2026.12.01-21.02.15:439][436]AssetCheck: /Game/_TP2/Maps/LVL_TP2 Validation de la ressource
 [2026.12.01-21.02.15:459][436]LogSourceControl: Display: Uncontrolled Changelist persistency file saved ../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Saved/SourceControl/UncontrolledChangelists.json
+[2026.12.01-21.02.53:285][174]LogEOSSDK: Warning: LogHttp: 000001C36A5ED200: SeekCallback: Failed to seek to Offset=0, Origin=0 seek disabled
+[2026.12.01-21.02.53:285][174]LogEOSSDK: Warning: LogHttp: 000001C36A5ED200: invalid HTTP response code received. URL: https://api.epicgames.dev/telemetry/data/datarouter/api/v1/public/data?SessionID=%7BE577D30D-4B81-1661-8F2D-EDB938086253%7D&AppID=EOSSDK.PhaseRelease.ReleaseBuild&AppVersion=1.17.0-41373641%20-%20%2B%2BEOSSDK%2BRelease-1.17.0-CL-41373641&UserID=&AppEnvironment=Production&UploadType=sdkevents, HTTP code: 0, content length: 0, actual payload size: 0
+[2026.12.01-21.02.53:285][174]LogEOSSDK: Warning: LogHttp: 000001C36A5ED200: request failed, libcurl error: 65 (Send failed since rewinding of the data stream failed)
+[2026.12.01-21.02.53:285][174]LogEOSSDK: Warning: LogHttp: 000001C36A5ED200: libcurl info message cache 0 (Found bundle for host: 0x1c35e880090 [serially])
+[2026.12.01-21.02.53:285][174]LogEOSSDK: Warning: LogHttp: 000001C36A5ED200: libcurl info message cache 1 (Re-using existing connection with host api.epicgames.dev)
+[2026.12.01-21.02.53:285][175]LogEOSSDK: Warning: LogHttp: 000001C36A5ED200: libcurl info message cache 2 (We are completely uploaded and fine)
+[2026.12.01-21.02.53:285][175]LogEOSSDK: Warning: LogHttp: 000001C36A5ED200: libcurl info message cache 3 (Recv failure: Connection was reset)
+[2026.12.01-21.02.53:285][175]LogEOSSDK: Warning: LogHttp: 000001C36A5ED200: libcurl info message cache 4 (OpenSSL SSL_read: Connection was reset, errno 10054)
+[2026.12.01-21.02.53:285][175]LogEOSSDK: Warning: LogHttp: 000001C36A5ED200: libcurl info message cache 5 (Connection died, retrying a fresh connect (retry count: 1))
+[2026.12.01-21.02.53:285][175]LogEOSSDK: Warning: LogHttp: 000001C36A5ED200: libcurl info message cache 6 (state.rewindbeforesend = TRUE)
+[2026.12.01-21.02.53:286][175]LogEOSSDK: Warning: LogHttp: 000001C36A5ED200: libcurl info message cache 7 (Closing connection)
+[2026.12.01-21.02.53:286][175]LogEOSSDK: Warning: LogHttp: 000001C36A5ED200: libcurl info message cache 8 (Recv failure: Connection was reset)
+[2026.12.01-21.02.53:286][175]LogEOSSDK: Warning: LogHttp: 000001C36A5ED200: libcurl info message cache 9 (Send failure: Connection was reset)
+[2026.12.01-21.02.53:286][175]LogEOSSDK: Warning: LogHttp: 000001C36A5ED200: libcurl info message cache 10 (Recv failure: Connection was reset)
+[2026.12.01-21.02.53:286][175]LogEOSSDK: Warning: LogHttp: 000001C36A5ED200: libcurl info message cache 11 (Issue another request to this URL: 'https://api.epicgames.dev/telemetry/data/datarouter/api/v1/public/data?SessionID=%7BE577D30D-4B81-1661-8F2D-EDB938086253%7D&AppID=EOSSDK.PhaseRelease.ReleaseBuild&AppVersion=1.17.0-41373641%20-%20%2B%2BEOSSDK%2BRelease-1.17.0-CL-41373641&UserID=&AppEnvironment=Production&UploadType=sdkevents')
+[2026.12.01-21.02.53:286][175]LogEOSSDK: Warning: LogHttp: 000001C36A5ED200: libcurl info message cache 12 (Found bundle for host: 0x1c35e880090 [serially])
+[2026.12.01-21.02.53:286][175]LogEOSSDK: Warning: LogHttp: 000001C36A5ED200: libcurl info message cache 13 (Re-using existing connection with host api.epicgames.dev)
+[2026.12.01-21.02.53:286][175]LogEOSSDK: Warning: LogHttp: 000001C36A5ED200: libcurl info message cache 14 (We are completely uploaded and fine)
+[2026.12.01-21.02.53:286][175]LogEOSSDK: Warning: LogHttp: 000001C36A5ED200: libcurl info message cache 15 (Recv failure: Connection was reset)
+[2026.12.01-21.02.53:286][175]LogEOSSDK: Warning: LogHttp: 000001C36A5ED200: libcurl info message cache 16 (OpenSSL SSL_read: Connection was reset, errno 10054)
+[2026.12.01-21.02.53:286][175]LogEOSSDK: Warning: LogHttp: 000001C36A5ED200: libcurl info message cache 17 (Connection died, retrying a fresh connect (retry count: 2))
+[2026.12.01-21.02.53:286][175]LogEOSSDK: Warning: LogHttp: 000001C36A5ED200: libcurl info message cache 18 (state.rewindbeforesend = TRUE)
+[2026.12.01-21.02.53:286][175]LogEOSSDK: Warning: LogHttp: 000001C36A5ED200: libcurl info message cache 19 (Closing connection)
+[2026.12.01-21.02.53:286][175]LogEOSSDK: Warning: LogHttp: 000001C36A5ED200: libcurl info message cache 20 (Recv failure: Connection was reset)
+[2026.12.01-21.02.53:286][175]LogEOSSDK: Warning: LogHttp: 000001C36A5ED200: libcurl info message cache 21 (Send failure: Connection was reset)
+[2026.12.01-21.02.53:286][175]LogEOSSDK: Warning: LogHttp: 000001C36A5ED200: libcurl info message cache 22 (Recv failure: Connection was reset)
+[2026.12.01-21.02.53:286][175]LogEOSSDK: Warning: LogHttp: 000001C36A5ED200: libcurl info message cache 23 (Issue another request to this URL: 'https://api.epicgames.dev/telemetry/data/datarouter/api/v1/public/data?SessionID=%7BE577D30D-4B81-1661-8F2D-EDB938086253%7D&AppID=EOSSDK.PhaseRelease.ReleaseBuild&AppVersion=1.17.0-41373641%20-%20%2B%2BEOSSDK%2BRelease-1.17.0-CL-41373641&UserID=&AppEnvironment=Production&UploadType=sdkevents')
+[2026.12.01-21.02.53:286][175]LogEOSSDK: Warning: LogHttp: 000001C36A5ED200: libcurl info message cache 24 (  Trying 104.18.124.108:443...)
+[2026.12.01-21.02.53:286][175]LogEOSSDK: Warning: LogHttp: 000001C36A5ED200: libcurl info message cache 25 (Connected to api.epicgames.dev (104.18.124.108) port 443)
+[2026.12.01-21.02.53:286][175]LogEOSSDK: Warning: LogHttp: 000001C36A5ED200: libcurl info message cache 26 (ALPN: curl offers http/1.1)
+[2026.12.01-21.02.53:286][175]LogEOSSDK: Warning: LogHttp: 000001C36A5ED200: libcurl info message cache 27 (SSL reusing session ID)
+[2026.12.01-21.02.53:286][175]LogEOSSDK: Warning: LogHttp: 000001C36A5ED200: libcurl info message cache 28 (TLSv1.3 (OUT), TLS handshake, Client hello (1):)
+[2026.12.01-21.02.53:286][175]LogEOSSDK: Warning: LogHttp: 000001C36A5ED200: libcurl info message cache 29 (TLSv1.3 (IN), TLS handshake, Server hello (2):)
+[2026.12.01-21.02.53:286][175]LogEOSSDK: Warning: LogHttp: 000001C36A5ED200: libcurl info message cache 30 (TLSv1.3 (IN), TLS handshake, Encrypted Extensions (8):)
+[2026.12.01-21.02.53:286][175]LogEOSSDK: Warning: LogHttp: 000001C36A5ED200: libcurl info message cache 31 (TLSv1.3 (IN), TLS handshake, Certificate (11):)
+[2026.12.01-21.02.53:286][175]LogEOSSDK: Warning: LogHttp: 000001C36A5ED200: libcurl info message cache 32 (TLSv1.3 (IN), TLS handshake, CERT verify (15):)
+[2026.12.01-21.02.53:286][175]LogEOSSDK: Warning: LogHttp: 000001C36A5ED200: libcurl info message cache 33 (TLSv1.3 (IN), TLS handshake, Finished (20):)
+[2026.12.01-21.02.53:286][175]LogEOSSDK: Warning: LogHttp: 000001C36A5ED200: libcurl info message cache 34 (TLSv1.3 (OUT), TLS change cipher, Change cipher spec (1):)
+[2026.12.01-21.02.53:286][175]LogEOSSDK: Warning: LogHttp: 000001C36A5ED200: libcurl info message cache 35 (TLSv1.3 (OUT), TLS handshake, Finished (20):)
+[2026.12.01-21.02.53:286][175]LogEOSSDK: Warning: LogHttp: 000001C36A5ED200: libcurl info message cache 36 (SSL connection using TLSv1.3 / TLS_AES_256_GCM_SHA384)
+[2026.12.01-21.02.53:286][175]LogEOSSDK: Warning: LogHttp: 000001C36A5ED200: libcurl info message cache 37 (ALPN: server accepted http/1.1)
+[2026.12.01-21.02.53:286][175]LogEOSSDK: Warning: LogHttp: 000001C36A5ED200: libcurl info message cache 38 (Server certificate:)
+[2026.12.01-21.02.53:286][175]LogEOSSDK: Warning: LogHttp: 000001C36A5ED200: libcurl info message cache 39 ( subject: CN=epicgames.dev)
+[2026.12.01-21.02.53:286][175]LogEOSSDK: Warning: LogHttp: 000001C36A5ED200: libcurl info message cache 40 ( start date: Nov 14 17:44:37 2026 GMT)
+[2026.12.01-21.02.53:286][175]LogEOSSDK: Warning: LogHttp: 000001C36A5ED200: libcurl info message cache 41 ( expire date: Feb 12 18:44:01 2027 GMT)
+[2026.12.01-21.02.53:286][175]LogEOSSDK: Warning: LogHttp: 000001C36A5ED200: libcurl info message cache 42 ( subjectAltName: host "api.epicgames.dev" matched cert's "*.epicgames.dev")
+[2026.12.01-21.02.53:286][175]LogEOSSDK: Warning: LogHttp: 000001C36A5ED200: libcurl info message cache 43 ( issuer: C=US; O=Google Trust Services; CN=WE1)
+[2026.12.01-21.02.53:286][175]LogEOSSDK: Warning: LogHttp: 000001C36A5ED200: libcurl info message cache 44 ( SSL certificate verify ok.)
+[2026.12.01-21.02.53:286][175]LogEOSSDK: Warning: LogHttp: 000001C36A5ED200: libcurl info message cache 45 (using HTTP/1.1)
+[2026.12.01-21.02.53:286][175]LogEOSSDK: Warning: LogHttp: 000001C36A5ED200: libcurl info message cache 46 (seek callback returned error 2)
+[2026.12.01-21.02.53:286][175]LogEOSSDK: Warning: LogHttp: 000001C36A5ED200: libcurl info message cache 47 (Closing connection)
+[2026.12.01-21.02.53:286][175]LogEOSSDK: Warning: LogHttp: 000001C36A5ED200: libcurl info message cache 48 (TLSv1.3 (OUT), TLS alert, close notify (256):)
+[2026.12.01-21.02.53:286][175]LogEOSSDK: Warning: LogHttp: Retry exhausted on https://api.epicgames.dev/telemetry/data/datarouter/api/v1/public/data?SessionID=%7BE577D30D-4B81-1661-8F2D-EDB938086253%7D&AppID=EOSSDK.PhaseRelease.ReleaseBuild&AppVersion=1.17.0-41373641%20-%20%2B%2BEOSSDK%2BRelease-1.17.0-CL-41373641&UserID=&AppEnvironment=Production&UploadType=sdkevents
+[2026.12.01-21.04.12:893][183]LogStreaming: Display: FlushAsyncLoading(331): 1 QueuedPackages, 0 AsyncPackages
+[2026.12.01-21.04.23:937][344]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Sphere.Sphere
+[2026.12.01-21.04.23:937][344]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Sphere.Sphere
+[2026.12.01-21.04.23:937][344]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Sphere.Sphere as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_67
+[2026.12.01-21.04.23:937][344]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Sphere.Sphere as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_67
+[2026.12.01-21.04.24:477][405]LogUObjectHash: Compacting FUObjectHashTables data took   0.43ms
+[2026.12.01-21.04.24:482][405]LogEditorActor: Deleted 0 Actors (0.024 secs)
+[2026.12.01-21.04.24:486][405]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Sphere.Sphere
+[2026.12.01-21.04.24:486][405]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Sphere.Sphere
+[2026.12.01-21.04.24:487][405]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Sphere.Sphere as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_68
+[2026.12.01-21.04.24:487][405]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Sphere.Sphere as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_68
+[2026.12.01-21.04.50:208][325]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cube.Cube
+[2026.12.01-21.04.50:208][325]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cube.Cube
+[2026.12.01-21.04.50:208][325]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cube.Cube as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_69
+[2026.12.01-21.04.50:208][325]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cube.Cube as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_69
+[2026.12.01-21.04.51:168][435]LogUObjectHash: Compacting FUObjectHashTables data took   0.26ms
+[2026.12.01-21.04.51:171][435]LogEditorActor: Deleted 0 Actors (0.019 secs)
+[2026.12.01-21.04.51:176][435]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cube.Cube
+[2026.12.01-21.04.51:176][435]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cube.Cube
+[2026.12.01-21.04.51:176][435]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cube.Cube as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_70
+[2026.12.01-21.04.51:178][435]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cube.Cube as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_70
+[2026.12.01-21.04.53:314][679]LogEOSSDK: Warning: LogHttp: 000001BEABA90000: SeekCallback: Failed to seek to Offset=0, Origin=0 seek disabled
+[2026.12.01-21.04.53:314][679]LogEOSSDK: Warning: LogHttp: 000001BEABA90000: invalid HTTP response code received. URL: https://api.epicgames.dev/telemetry/data/datarouter/api/v1/public/data?SessionID=%7BE577D30D-4B81-1661-8F2D-EDB938086253%7D&AppID=EOSSDK.PhaseRelease.ReleaseBuild&AppVersion=1.17.0-41373641%20-%20%2B%2BEOSSDK%2BRelease-1.17.0-CL-41373641&UserID=&AppEnvironment=Production&UploadType=sdkevents, HTTP code: 0, content length: 0, actual payload size: 0
+[2026.12.01-21.04.53:314][679]LogEOSSDK: Warning: LogHttp: 000001BEABA90000: request failed, libcurl error: 65 (Send failed since rewinding of the data stream failed)
+[2026.12.01-21.04.53:314][679]LogEOSSDK: Warning: LogHttp: 000001BEABA90000: libcurl info message cache 0 (Found bundle for host: 0x1c35e880540 [serially])
+[2026.12.01-21.04.53:314][679]LogEOSSDK: Warning: LogHttp: 000001BEABA90000: libcurl info message cache 1 (Re-using existing connection with host api.epicgames.dev)
+[2026.12.01-21.04.53:314][679]LogEOSSDK: Warning: LogHttp: 000001BEABA90000: libcurl info message cache 2 (We are completely uploaded and fine)
+[2026.12.01-21.04.53:314][679]LogEOSSDK: Warning: LogHttp: 000001BEABA90000: libcurl info message cache 3 (Recv failure: Connection was reset)
+[2026.12.01-21.04.53:314][679]LogEOSSDK: Warning: LogHttp: 000001BEABA90000: libcurl info message cache 4 (OpenSSL SSL_read: Connection was reset, errno 10054)
+[2026.12.01-21.04.53:314][679]LogEOSSDK: Warning: LogHttp: 000001BEABA90000: libcurl info message cache 5 (Connection died, retrying a fresh connect (retry count: 1))
+[2026.12.01-21.04.53:314][679]LogEOSSDK: Warning: LogHttp: 000001BEABA90000: libcurl info message cache 6 (state.rewindbeforesend = TRUE)
+[2026.12.01-21.04.53:314][679]LogEOSSDK: Warning: LogHttp: 000001BEABA90000: libcurl info message cache 7 (Closing connection)
+[2026.12.01-21.04.53:314][679]LogEOSSDK: Warning: LogHttp: 000001BEABA90000: libcurl info message cache 8 (Recv failure: Connection was reset)
+[2026.12.01-21.04.53:314][679]LogEOSSDK: Warning: LogHttp: 000001BEABA90000: libcurl info message cache 9 (Send failure: Connection was reset)
+[2026.12.01-21.04.53:314][679]LogEOSSDK: Warning: LogHttp: 000001BEABA90000: libcurl info message cache 10 (Recv failure: Connection was reset)
+[2026.12.01-21.04.53:314][679]LogEOSSDK: Warning: LogHttp: 000001BEABA90000: libcurl info message cache 11 (Issue another request to this URL: 'https://api.epicgames.dev/telemetry/data/datarouter/api/v1/public/data?SessionID=%7BE577D30D-4B81-1661-8F2D-EDB938086253%7D&AppID=EOSSDK.PhaseRelease.ReleaseBuild&AppVersion=1.17.0-41373641%20-%20%2B%2BEOSSDK%2BRelease-1.17.0-CL-41373641&UserID=&AppEnvironment=Production&UploadType=sdkevents')
+[2026.12.01-21.04.53:314][679]LogEOSSDK: Warning: LogHttp: 000001BEABA90000: libcurl info message cache 12 (Found bundle for host: 0x1c35e880540 [serially])
+[2026.12.01-21.04.53:314][679]LogEOSSDK: Warning: LogHttp: 000001BEABA90000: libcurl info message cache 13 (Re-using existing connection with host api.epicgames.dev)
+[2026.12.01-21.04.53:314][679]LogEOSSDK: Warning: LogHttp: 000001BEABA90000: libcurl info message cache 14 (We are completely uploaded and fine)
+[2026.12.01-21.04.53:314][679]LogEOSSDK: Warning: LogHttp: 000001BEABA90000: libcurl info message cache 15 (Recv failure: Connection was reset)
+[2026.12.01-21.04.53:314][679]LogEOSSDK: Warning: LogHttp: 000001BEABA90000: libcurl info message cache 16 (OpenSSL SSL_read: Connection was reset, errno 10054)
+[2026.12.01-21.04.53:314][679]LogEOSSDK: Warning: LogHttp: 000001BEABA90000: libcurl info message cache 17 (Connection died, retrying a fresh connect (retry count: 2))
+[2026.12.01-21.04.53:314][679]LogEOSSDK: Warning: LogHttp: 000001BEABA90000: libcurl info message cache 18 (state.rewindbeforesend = TRUE)
+[2026.12.01-21.04.53:314][679]LogEOSSDK: Warning: LogHttp: 000001BEABA90000: libcurl info message cache 19 (Closing connection)
+[2026.12.01-21.04.53:314][679]LogEOSSDK: Warning: LogHttp: 000001BEABA90000: libcurl info message cache 20 (Recv failure: Connection was reset)
+[2026.12.01-21.04.53:314][680]LogEOSSDK: Warning: LogHttp: 000001BEABA90000: libcurl info message cache 21 (Send failure: Connection was reset)
+[2026.12.01-21.04.53:314][680]LogEOSSDK: Warning: LogHttp: 000001BEABA90000: libcurl info message cache 22 (Recv failure: Connection was reset)
+[2026.12.01-21.04.53:314][680]LogEOSSDK: Warning: LogHttp: 000001BEABA90000: libcurl info message cache 23 (Issue another request to this URL: 'https://api.epicgames.dev/telemetry/data/datarouter/api/v1/public/data?SessionID=%7BE577D30D-4B81-1661-8F2D-EDB938086253%7D&AppID=EOSSDK.PhaseRelease.ReleaseBuild&AppVersion=1.17.0-41373641%20-%20%2B%2BEOSSDK%2BRelease-1.17.0-CL-41373641&UserID=&AppEnvironment=Production&UploadType=sdkevents')
+[2026.12.01-21.04.53:314][680]LogEOSSDK: Warning: LogHttp: 000001BEABA90000: libcurl info message cache 24 (  Trying 104.18.124.108:443...)
+[2026.12.01-21.04.53:314][680]LogEOSSDK: Warning: LogHttp: 000001BEABA90000: libcurl info message cache 25 (Connected to api.epicgames.dev (104.18.124.108) port 443)
+[2026.12.01-21.04.53:314][680]LogEOSSDK: Warning: LogHttp: 000001BEABA90000: libcurl info message cache 26 (ALPN: curl offers http/1.1)
+[2026.12.01-21.04.53:314][680]LogEOSSDK: Warning: LogHttp: 000001BEABA90000: libcurl info message cache 27 (SSL reusing session ID)
+[2026.12.01-21.04.53:314][680]LogEOSSDK: Warning: LogHttp: 000001BEABA90000: libcurl info message cache 28 (TLSv1.3 (OUT), TLS handshake, Client hello (1):)
+[2026.12.01-21.04.53:314][680]LogEOSSDK: Warning: LogHttp: 000001BEABA90000: libcurl info message cache 29 (TLSv1.3 (IN), TLS handshake, Server hello (2):)
+[2026.12.01-21.04.53:314][680]LogEOSSDK: Warning: LogHttp: 000001BEABA90000: libcurl info message cache 30 (TLSv1.3 (IN), TLS handshake, Encrypted Extensions (8):)
+[2026.12.01-21.04.53:314][680]LogEOSSDK: Warning: LogHttp: 000001BEABA90000: libcurl info message cache 31 (TLSv1.3 (IN), TLS handshake, Certificate (11):)
+[2026.12.01-21.04.53:314][680]LogEOSSDK: Warning: LogHttp: 000001BEABA90000: libcurl info message cache 32 (TLSv1.3 (IN), TLS handshake, CERT verify (15):)
+[2026.12.01-21.04.53:314][680]LogEOSSDK: Warning: LogHttp: 000001BEABA90000: libcurl info message cache 33 (TLSv1.3 (IN), TLS handshake, Finished (20):)
+[2026.12.01-21.04.53:314][680]LogEOSSDK: Warning: LogHttp: 000001BEABA90000: libcurl info message cache 34 (TLSv1.3 (OUT), TLS change cipher, Change cipher spec (1):)
+[2026.12.01-21.04.53:314][680]LogEOSSDK: Warning: LogHttp: 000001BEABA90000: libcurl info message cache 35 (TLSv1.3 (OUT), TLS handshake, Finished (20):)
+[2026.12.01-21.04.53:314][680]LogEOSSDK: Warning: LogHttp: 000001BEABA90000: libcurl info message cache 36 (SSL connection using TLSv1.3 / TLS_AES_256_GCM_SHA384)
+[2026.12.01-21.04.53:314][680]LogEOSSDK: Warning: LogHttp: 000001BEABA90000: libcurl info message cache 37 (ALPN: server accepted http/1.1)
+[2026.12.01-21.04.53:314][680]LogEOSSDK: Warning: LogHttp: 000001BEABA90000: libcurl info message cache 38 (Server certificate:)
+[2026.12.01-21.04.53:314][680]LogEOSSDK: Warning: LogHttp: 000001BEABA90000: libcurl info message cache 39 ( subject: CN=epicgames.dev)
+[2026.12.01-21.04.53:314][680]LogEOSSDK: Warning: LogHttp: 000001BEABA90000: libcurl info message cache 40 ( start date: Nov 14 17:44:37 2026 GMT)
+[2026.12.01-21.04.53:314][680]LogEOSSDK: Warning: LogHttp: 000001BEABA90000: libcurl info message cache 41 ( expire date: Feb 12 18:44:01 2027 GMT)
+[2026.12.01-21.04.53:314][680]LogEOSSDK: Warning: LogHttp: 000001BEABA90000: libcurl info message cache 42 ( subjectAltName: host "api.epicgames.dev" matched cert's "*.epicgames.dev")
+[2026.12.01-21.04.53:314][680]LogEOSSDK: Warning: LogHttp: 000001BEABA90000: libcurl info message cache 43 ( issuer: C=US; O=Google Trust Services; CN=WE1)
+[2026.12.01-21.04.53:314][680]LogEOSSDK: Warning: LogHttp: 000001BEABA90000: libcurl info message cache 44 ( SSL certificate verify ok.)
+[2026.12.01-21.04.53:314][680]LogEOSSDK: Warning: LogHttp: 000001BEABA90000: libcurl info message cache 45 (using HTTP/1.1)
+[2026.12.01-21.04.53:314][680]LogEOSSDK: Warning: LogHttp: 000001BEABA90000: libcurl info message cache 46 (seek callback returned error 2)
+[2026.12.01-21.04.53:314][680]LogEOSSDK: Warning: LogHttp: 000001BEABA90000: libcurl info message cache 47 (Closing connection)
+[2026.12.01-21.04.53:314][680]LogEOSSDK: Warning: LogHttp: 000001BEABA90000: libcurl info message cache 48 (TLSv1.3 (OUT), TLS alert, close notify (256):)
+[2026.12.01-21.04.53:322][680]LogEOSSDK: Warning: LogHttp: Retry exhausted on https://api.epicgames.dev/telemetry/data/datarouter/api/v1/public/data?SessionID=%7BE577D30D-4B81-1661-8F2D-EDB938086253%7D&AppID=EOSSDK.PhaseRelease.ReleaseBuild&AppVersion=1.17.0-41373641%20-%20%2B%2BEOSSDK%2BRelease-1.17.0-CL-41373641&UserID=&AppEnvironment=Production&UploadType=sdkevents
+[2026.12.01-21.05.02:071][692]LogShaderCompilers: Display: ================================================
+[2026.12.01-21.05.02:071][692]LogShaderCompilers: Display: === FShaderJobCache stats ===
+[2026.12.01-21.05.02:071][692]LogShaderCompilers: Display: Total job queries 18 370, among them cache hits 3 547 (19.31%), DDC hits 12 355 (67.26%), Duplicates 1 869 (10.17%)
+[2026.12.01-21.05.02:071][692]LogShaderCompilers: Display: Tracking 12 954 distinct input hashes that result in 11 865 distinct outputs (91.59%)
+[2026.12.01-21.05.02:071][692]LogShaderCompilers: Display: RAM used: 158,35 MiB of 1,60 GiB budget. Usage: 9.66%
+[2026.12.01-21.05.02:071][692]LogShaderCompilers: Display: === Shader Compilation stats ===
+[2026.12.01-21.05.02:071][692]LogShaderCompilers: Display: Shaders Compiled: 599
+[2026.12.01-21.05.02:071][692]LogShaderCompilers: Display: Jobs assigned 599, completed 599 (100%)
+[2026.12.01-21.05.02:071][692]LogShaderCompilers: Display: Average time worker was idle: 20.80 s
+[2026.12.01-21.05.02:071][692]LogShaderCompilers: Display: Time job spent in pending queue: average 2.53 s, longest 15.81 s
+[2026.12.01-21.05.02:071][692]LogShaderCompilers: Display: Job execution time: average 3.62 s, max 16.56 s
+[2026.12.01-21.05.02:071][692]LogShaderCompilers: Display: Job life time (pending + execution): average 6.15 s, max 19.36
+[2026.12.01-21.05.02:071][692]LogShaderCompilers: Display: Shader code size: total 9,475 MiB, numShaders 623, average 15,573 KiB, min 2,246 KiB, max 55,505 KiB
+[2026.12.01-21.05.02:071][692]LogShaderCompilers: Display: Time at least one job was in flight (either pending or executed): 67.10 s
+[2026.12.01-21.05.02:071][692]LogShaderCompilers: Display: Mutex wait stall in FShaderJobCache::SubmitJobs:  2.88%
+[2026.12.01-21.05.02:071][692]LogShaderCompilers: Display: Jobs were issued in 182 batches (only local compilation was used), average 3.29 jobs/batch
+[2026.12.01-21.05.02:071][692]LogShaderCompilers: Display: Average processing rate: 8.93 jobs/sec
+[2026.12.01-21.05.02:071][692]LogShaderCompilers: Display: Total thread time: 464,754 s
+[2026.12.01-21.05.02:071][692]LogShaderCompilers: Display: Total thread preprocess time: 126,484 s
+[2026.12.01-21.05.02:071][692]LogShaderCompilers: Display: Percentage time preprocessing: 27.22%
+[2026.12.01-21.05.02:071][692]LogShaderCompilers: Display: Effective parallelization: 6.93 (times faster than compiling all shaders on one thread). Compare with number of workers: 10 - 0.692593
+[2026.12.01-21.05.02:071][692]LogShaderCompilers: Display: Top 5 most expensive shader types by average time:
+[2026.12.01-21.05.02:071][692]LogShaderCompilers: Display:                      FPathTracingBuildCloudAccelerationMapCS (compiled    1 times, average 5.38 sec, max 5.38 sec, min 5.38 sec)
+[2026.12.01-21.05.02:071][692]LogShaderCompilers: Display:                                  FPathTracingMaterialCHS_AHS (compiled   10 times, average 2.24 sec, max 8.09 sec, min 0.70 sec)
+[2026.12.01-21.05.02:071][692]LogShaderCompilers: Display:                   TMaterialCHSFNoLightMapPolicyFAnyHitShader (compiled   12 times, average 2.06 sec, max 8.77 sec, min 0.68 sec)
+[2026.12.01-21.05.02:071][692]LogShaderCompilers: Display:           TBasePassPSFSelfShadowedTranslucencyPolicySkylight (compiled    4 times, average 1.85 sec, max 6.55 sec, min 0.23 sec)
+[2026.12.01-21.05.02:071][692]LogShaderCompilers: Display:                         FLumenVisualizeHardwareRayTracingRGS (compiled    8 times, average 1.74 sec, max 1.88 sec, min 1.63 sec)
+[2026.12.01-21.05.02:071][692]LogShaderCompilers: Display: Top 5 shader types by total compile time:
+[2026.12.01-21.05.02:071][692]LogShaderCompilers: Display:                        FLumenReflectionHardwareRayTracingRGS - 28.03% of total time (compiled   80 times, average 1.63 sec, max 1.96 sec, min 1.35 sec)
+[2026.12.01-21.05.02:071][692]LogShaderCompilers: Display:                                 TBasePassPSFNoLightMapPolicy - 12.46% of total time (compiled   51 times, average 1.14 sec, max 12.15 sec, min 0.16 sec)
+[2026.12.01-21.05.02:071][692]LogShaderCompilers: Display:                                 TBasePassVSFNoLightMapPolicy - 7.13% of total time (compiled   51 times, average 0.65 sec, max 9.68 sec, min 0.09 sec)
+[2026.12.01-21.05.02:071][692]LogShaderCompilers: Display:                                TMaterialCHSFNoLightMapPolicy - 7.13% of total time (compiled   24 times, average 1.38 sec, max 11.62 sec, min 0.50 sec)
+[2026.12.01-21.05.02:071][692]LogShaderCompilers: Display:                   TMaterialCHSFNoLightMapPolicyFAnyHitShader - 5.31% of total time (compiled   12 times, average 2.06 sec, max 8.77 sec, min 0.68 sec)
+[2026.12.01-21.05.02:071][692]LogShaderCompilers: Display: === Material stats ===
+[2026.12.01-21.05.02:071][692]LogShaderCompilers: Display: Materials Cooked:        0
+[2026.12.01-21.05.02:071][692]LogShaderCompilers: Display: Materials Translated:    147
+[2026.12.01-21.05.02:071][692]LogShaderCompilers: Display: Material Total Translate Time: 0.09 s
+[2026.12.01-21.05.02:071][692]LogShaderCompilers: Display: Material Translation Only: 0.03 s (36%)
+[2026.12.01-21.05.02:071][692]LogShaderCompilers: Display: Material DDC Serialization Only: 0.00 s (0%)
+[2026.12.01-21.05.02:071][692]LogShaderCompilers: Display: Material Cache Hits: 0 (0%)
+[2026.12.01-21.05.02:073][692]LogShaderCompilers: Display: ================================================
+[2026.12.01-21.05.05:565][ 53]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cube.Cube
+[2026.12.01-21.05.05:565][ 53]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cube.Cube
+[2026.12.01-21.05.05:565][ 53]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cube.Cube as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_71
+[2026.12.01-21.05.05:566][ 53]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cube.Cube as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_71
+[2026.12.01-21.05.06:201][125]LogUObjectHash: Compacting FUObjectHashTables data took   0.34ms
+[2026.12.01-21.05.06:204][125]LogEditorActor: Deleted 0 Actors (0.020 secs)
+[2026.12.01-21.05.06:208][125]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cube.Cube
+[2026.12.01-21.05.06:208][125]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cube.Cube
+[2026.12.01-21.05.06:210][125]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cube.Cube as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_72
+[2026.12.01-21.05.06:210][125]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cube.Cube as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_72
+[2026.12.01-21.05.27:881][633]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cube.Cube
+[2026.12.01-21.05.27:881][633]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cube.Cube
+[2026.12.01-21.05.27:881][633]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cube.Cube as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_73
+[2026.12.01-21.05.27:881][633]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cube.Cube as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_73
+[2026.12.01-21.05.28:475][700]LogUObjectHash: Compacting FUObjectHashTables data took   0.26ms
+[2026.12.01-21.05.28:478][700]LogEditorActor: Deleted 0 Actors (0.018 secs)
+[2026.12.01-21.05.28:482][700]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cube.Cube
+[2026.12.01-21.05.28:482][700]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cube.Cube
+[2026.12.01-21.05.28:484][700]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cube.Cube as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_74
+[2026.12.01-21.05.28:484][700]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cube.Cube as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_74
+[2026.12.01-21.05.35:262][400]LogStreaming: Display: FlushAsyncLoading(332): 1 QueuedPackages, 0 AsyncPackages
+[2026.12.01-21.06.22:580][915]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cube.Cube
+[2026.12.01-21.06.22:580][915]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cube.Cube
+[2026.12.01-21.06.22:581][915]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cube.Cube as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_76
+[2026.12.01-21.06.22:581][915]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cube.Cube as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_76
+[2026.12.01-21.06.23:144][978]LogUObjectHash: Compacting FUObjectHashTables data took   0.46ms
+[2026.12.01-21.06.23:148][978]LogEditorActor: Deleted 0 Actors (0.021 secs)
+[2026.12.01-21.06.23:153][978]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cube.Cube
+[2026.12.01-21.06.23:153][978]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cube.Cube
+[2026.12.01-21.06.23:153][978]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cube.Cube as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_77
+[2026.12.01-21.06.23:153][978]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cube.Cube as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_77
+[2026.12.01-21.07.18:980][201]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 1045.803345
+[2026.12.01-21.07.19:055][210]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.01-21.07.19:055][211]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 1045.870239, Update Interval: 301.851257
+[2026.12.01-21.07.33:916][962]LogDebuggerCommands: Repeating last play command: Hublot sélectionné
+[2026.12.01-21.07.33:921][962]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.12.01-21.07.33:931][962]LogOnline: OSS: Created online subsystem instance for: NULL
+[2026.12.01-21.07.33:931][962]LogOnline: OSS: TryLoadSubsystemAndSetDefault: Loaded subsystem for type [NULL]
+[2026.12.01-21.07.33:931][962]LogPlayLevel: Creating play world package: /Game/_TP2/Maps/UEDPIE_0_LVL_TP2
+[2026.12.01-21.07.33:936][962]LogPlayLevel: PIE: StaticDuplicateObject took: (0.004433s)
+[2026.12.01-21.07.33:936][962]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/_TP2/Maps/LVL_TP2.LVL_TP2 to /Game/_TP2/Maps/UEDPIE_0_LVL_TP2.LVL_TP2 (0.004484s)
+[2026.12.01-21.07.33:948][962]LogUObjectHash: Compacting FUObjectHashTables data took   0.41ms
+[2026.12.01-21.07.33:953][962]LogChaosDD: Creating Chaos Debug Draw Scene for world LVL_TP2
+[2026.12.01-21.07.33:954][962]LogPlayLevel: PIE: World Init took: (0.001558s)
+[2026.12.01-21.07.33:954][962]LogAudio: Display: Creating Audio Device:                 Id: 2, Scope: Unique, Realtime: True
+[2026.12.01-21.07.33:954][962]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.12.01-21.07.33:954][962]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.12.01-21.07.33:954][962]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.12.01-21.07.33:954][962]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.12.01-21.07.33:954][962]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.12.01-21.07.33:954][962]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.12.01-21.07.33:954][962]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.12.01-21.07.33:954][962]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.12.01-21.07.33:954][962]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.12.01-21.07.33:954][962]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.12.01-21.07.33:954][962]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.12.01-21.07.33:957][962]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2026.12.01-21.07.33:971][962]LogAudioMixer: Display: Using Audio Hardware Device Casque (Oculus Virtual Audio Device)
+[2026.12.01-21.07.33:971][962]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.12.01-21.07.33:971][962]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.12.01-21.07.33:971][962]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.12.01-21.07.33:972][962]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=2
+[2026.12.01-21.07.33:972][962]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=2
+[2026.12.01-21.07.33:972][962]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=2
+[2026.12.01-21.07.33:972][962]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=2
+[2026.12.01-21.07.33:972][962]LogInit: FAudioDevice initialized with ID 2.
+[2026.12.01-21.07.33:972][962]LogAudio: Display: Audio Device (ID: 2) registered with world 'LVL_TP2'.
+[2026.12.01-21.07.33:972][962]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 2
+[2026.12.01-21.07.33:977][962]LogLoad: Game class is 'BP_ThirdPersonGameMode_C'
+[2026.12.01-21.07.33:978][962]LogWorld: Bringing World /Game/_TP2/Maps/UEDPIE_0_LVL_TP2.LVL_TP2 up for play (max tick rate 0) at 2026.12.01-16.07.33
+[2026.12.01-21.07.33:978][962]LogWorld: Bringing up level for play took: 0.001809
+[2026.12.01-21.07.33:980][962]LogOnline: OSS: Created online subsystem instance for: :Context_3
+[2026.12.01-21.07.33:986][962]PIE: Serveur connecté
+[2026.12.01-21.07.33:989][962]PIE: Play in Editor : temps total de démarrage 0,068 secondes.
+[2026.12.01-21.07.34:028][963]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
+		NumShaderSlotsPerGeometrySegment changed: current: 1 - new: 2
+		NumGeometrySegments changed: current: 0 - new: 512
+[2026.12.01-21.07.44:002][147]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.01-21.07.44:002][147]LogWorld: BeginTearingDown for /Game/_TP2/Maps/UEDPIE_0_LVL_TP2
+[2026.12.01-21.07.44:002][147]LogWorld: UWorld::CleanupWorld for LVL_TP2, bSessionEnded=true, bCleanupResources=true
+[2026.12.01-21.07.44:003][147]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.01-21.07.44:005][147]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.12.01-21.07.44:008][147]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.01-21.07.44:025][147]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2026.12.01-21.07.44:026][147]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 2
+[2026.12.01-21.07.44:026][147]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=2, StreamState=4
+[2026.12.01-21.07.44:028][147]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=2, StreamState=2
+[2026.12.01-21.07.44:032][147]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.01-21.07.44:035][147]LogUObjectHash: Compacting FUObjectHashTables data took   0.46ms
+[2026.12.01-21.07.44:117][148]LogPlayLevel: Display: Destroying online subsystem :Context_3
+[2026.12.01-21.08.44:270][766]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.01-21.08.44:335][766]LogUObjectHash: Compacting FUObjectHashTables data took   0.45ms
+[2026.12.01-21.08.44:358][766]LogSavePackage: Moving output files for package: /Game/_TP2/Maps/LVL_TP2
+[2026.12.01-21.08.44:359][766]LogSavePackage: Moving '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Saved/LVL_TP2FF9BE01344584561BDD9FA8BA74E56E8.tmp' to '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Content/_TP2/Maps/LVL_TP2.umap'
+[2026.12.01-21.08.44:365][766]LogFileHelpers: Saving map 'LVL_TP2' took 0.061
+[2026.12.01-21.08.44:373][766]LogFileHelpers: InternalPromptForCheckoutAndSave took 102.343 ms (total: 219.713 ms)
+[2026.12.01-21.08.44:414][766]LogContentValidation: Display: Starting to validate 1 assets
+[2026.12.01-21.08.44:414][766]LogContentValidation: Enabled validators:
+[2026.12.01-21.08.44:414][766]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.01-21.08.44:414][766]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.01-21.08.44:414][766]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.01-21.08.44:414][766]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.01-21.08.44:414][766]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.01-21.08.44:414][766]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.01-21.08.44:414][766]AssetCheck: /Game/_TP2/Maps/LVL_TP2 Validation de la ressource
