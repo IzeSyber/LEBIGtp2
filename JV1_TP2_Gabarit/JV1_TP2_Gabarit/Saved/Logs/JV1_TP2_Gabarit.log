@@ -1782,3 +1782,31 @@ LogConfig: Set CVar [[r.VRS.ContrastAdaptiveShading:1]]
 [2026.12.01-21.08.44:414][766]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
 [2026.12.01-21.08.44:414][766]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
 [2026.12.01-21.08.44:414][766]AssetCheck: /Game/_TP2/Maps/LVL_TP2 Validation de la ressource
+[2026.12.01-21.09.02:267][514]Cmd: TRANSACTION UNDO
+[2026.12.01-21.09.02:267][514]LogEditorTransaction: Undo Réduire les éléments
+[2026.12.01-21.10.09:868][348]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cube.Cube
+[2026.12.01-21.10.09:868][348]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cube.Cube
+[2026.12.01-21.10.09:868][348]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cube.Cube as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_86
+[2026.12.01-21.10.09:868][348]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cube.Cube as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_86
+[2026.12.01-21.10.10:591][431]LogUObjectHash: Compacting FUObjectHashTables data took   0.50ms
+[2026.12.01-21.10.10:596][431]LogEditorActor: Deleted 0 Actors (0.019 secs)
+[2026.12.01-21.10.10:600][431]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cube.Cube
+[2026.12.01-21.10.10:600][431]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cube.Cube
+[2026.12.01-21.10.10:601][431]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cube.Cube as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_87
+[2026.12.01-21.10.10:601][431]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cube.Cube as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_87
+[2026.12.01-21.11.59:591][610]LogSlate: Took 0.008539 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-Light.ttf' (167K)
+[2026.12.01-21.12.00:686][730]LogStatusBar: Looking status bar with open content browser drawer...
+[2026.12.01-21.12.00:686][730]LogStatusBar: Using status bar: LevelEditor.StatusBar to dock content browser
+[2026.12.01-21.12.35:586][518]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 1362.411743
+[2026.12.01-21.12.35:686][530]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.01-21.12.35:686][530]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 1362.503418, Update Interval: 343.443115
+[2026.12.01-21.13.17:207][321]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cone.Cone
+[2026.12.01-21.13.17:207][321]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cone.Cone
+[2026.12.01-21.13.17:207][321]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cone.Cone as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_103
+[2026.12.01-21.13.17:207][321]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cone.Cone as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_103
+[2026.12.01-21.13.18:214][433]LogUObjectHash: Compacting FUObjectHashTables data took   0.45ms
+[2026.12.01-21.13.18:217][433]LogEditorActor: Deleted 0 Actors (0.032 secs)
+[2026.12.01-21.13.18:220][433]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cone.Cone
+[2026.12.01-21.13.18:220][433]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cone.Cone
+[2026.12.01-21.13.18:221][433]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cone.Cone as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_104
+[2026.12.01-21.13.18:221][433]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cone.Cone as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_104
