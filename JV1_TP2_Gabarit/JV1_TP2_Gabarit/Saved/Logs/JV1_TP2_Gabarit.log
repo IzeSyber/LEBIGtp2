@@ -2719,3 +2719,243 @@ LogConfig: Set CVar [[r.VRS.ContrastAdaptiveShading:1]]
 [2026.12.01-21.23.28:820][596]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
 [2026.12.01-21.23.28:820][596]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
 [2026.12.01-21.23.28:820][596]AssetCheck: /Game/_TP2/Maps/LVL_TP2 Validation de la ressource
+[2026.12.01-21.24.19:354][762]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cube.Cube
+[2026.12.01-21.24.19:354][762]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cube.Cube
+[2026.12.01-21.24.19:356][762]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cube.Cube as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_924
+[2026.12.01-21.24.19:356][762]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cube.Cube as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_924
+[2026.12.01-21.24.19:554][782]LogUObjectHash: Compacting FUObjectHashTables data took   0.26ms
+[2026.12.01-21.24.19:557][782]LogEditorActor: Deleted 0 Actors (0.018 secs)
+[2026.12.01-21.24.19:560][782]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cube.Cube
+[2026.12.01-21.24.19:560][782]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cube.Cube
+[2026.12.01-21.24.19:562][782]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cube.Cube as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_925
+[2026.12.01-21.24.19:562][782]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cube.Cube as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_925
+[2026.12.01-21.24.36:436][683]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 2083.275635
+[2026.12.01-21.24.36:556][696]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.01-21.24.36:556][696]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 2083.388184, Update Interval: 315.844604
+[2026.12.01-21.24.43:638][458]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cylinder.Cylinder
+[2026.12.01-21.24.43:638][458]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cylinder.Cylinder
+[2026.12.01-21.24.43:638][458]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cylinder.Cylinder as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_928
+[2026.12.01-21.24.43:638][458]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cylinder.Cylinder as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_928
+[2026.12.01-21.24.44:032][501]LogUObjectHash: Compacting FUObjectHashTables data took   0.47ms
+[2026.12.01-21.24.44:035][501]LogEditorActor: Deleted 0 Actors (0.022 secs)
+[2026.12.01-21.24.44:039][501]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cylinder.Cylinder
+[2026.12.01-21.24.44:039][501]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cylinder.Cylinder
+[2026.12.01-21.24.44:039][501]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cylinder.Cylinder as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_929
+[2026.12.01-21.24.44:041][501]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cylinder.Cylinder as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_929
+[2026.12.01-21.26.47:185][606]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cone.Cone
+[2026.12.01-21.26.47:185][606]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cone.Cone
+[2026.12.01-21.26.47:185][606]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cone.Cone as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_940
+[2026.12.01-21.26.47:185][606]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cone.Cone as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_940
+[2026.12.01-21.26.47:767][671]LogUObjectHash: Compacting FUObjectHashTables data took   0.49ms
+[2026.12.01-21.26.47:770][671]LogEditorActor: Deleted 0 Actors (0.020 secs)
+[2026.12.01-21.26.47:773][671]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cone.Cone
+[2026.12.01-21.26.47:773][671]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cone.Cone
+[2026.12.01-21.26.47:775][671]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cone.Cone as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_941
+[2026.12.01-21.26.47:775][671]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cone.Cone as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_941
+[2026.12.01-21.27.04:284][523]Cmd: TRANSACTION UNDO
+[2026.12.01-21.27.04:284][523]LogEditorTransaction: Undo Déplacer les éléments
+[2026.12.01-21.28.26:592][781]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cube.Cube
+[2026.12.01-21.28.26:592][781]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cube.Cube
+[2026.12.01-21.28.26:592][781]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cube.Cube as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_1010
+[2026.12.01-21.28.26:594][781]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cube.Cube as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_1010
+[2026.12.01-21.28.27:900][932]LogUObjectHash: Compacting FUObjectHashTables data took   0.54ms
+[2026.12.01-21.28.27:903][932]LogEditorActor: Deleted 0 Actors (0.022 secs)
+[2026.12.01-21.28.27:907][932]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cube.Cube
+[2026.12.01-21.28.27:907][932]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cube.Cube
+[2026.12.01-21.28.27:909][932]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cube.Cube as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_1011
+[2026.12.01-21.28.27:909][932]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cube.Cube as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_1011
+[2026.12.01-21.30.28:053][751]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 2434.882568
+[2026.12.01-21.30.28:154][763]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.01-21.30.28:154][763]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 2434.974121, Update Interval: 320.338135
+[2026.12.01-21.31.21:923][927]Cmd: TRANSACTION UNDO
+[2026.12.01-21.31.21:923][927]LogEditorTransaction: Undo Déplacer les éléments
+[2026.12.01-21.32.06:838][  4]Cmd: TRANSACTION UNDO
+[2026.12.01-21.32.06:839][  4]LogEditorTransaction: Undo Déplacer les éléments
+[2026.12.01-21.34.35:629][298]LogUObjectHash: Compacting FUObjectHashTables data took   0.59ms
+[2026.12.01-21.34.35:665][298]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/_TP2/Maps/LVL_TP2_Auto1
+[2026.12.01-21.34.35:665][298]LogSavePackage: Moving '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Saved/LVL_TP2_Auto1E5326AB74652052A648164B965D297A1.tmp' to '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Saved/Autosaves/Game/_TP2/Maps/LVL_TP2_Auto1.umap'
+[2026.12.01-21.34.35:667][298]LogFileHelpers: Editor autosave (incl. external actors) for '/Game/_TP2/Maps/LVL_TP2' took 0.063
+[2026.12.01-21.34.35:667][298]LogFileHelpers: Editor autosave (incl. sublevels & external actors) for all levels took 0.063
+[2026.12.01-21.35.48:176][690]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cube.Cube
+[2026.12.01-21.35.48:176][690]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cube.Cube
+[2026.12.01-21.35.48:176][690]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cube.Cube as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_1020
+[2026.12.01-21.35.48:176][690]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cube.Cube as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_1020
+[2026.12.01-21.35.48:461][719]LogUObjectHash: Compacting FUObjectHashTables data took   0.27ms
+[2026.12.01-21.35.48:463][719]LogEditorActor: Deleted 0 Actors (0.022 secs)
+[2026.12.01-21.35.48:466][719]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cube.Cube
+[2026.12.01-21.35.48:466][719]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cube.Cube
+[2026.12.01-21.35.48:467][719]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cube.Cube as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_1021
+[2026.12.01-21.35.48:467][719]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cube.Cube as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_1021
+[2026.12.01-21.36.45:953][390]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 2812.792480
+[2026.12.01-21.36.46:046][401]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.01-21.36.46:046][401]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 2812.875732, Update Interval: 315.641357
+[2026.12.01-21.36.47:341][546]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cube.Cube
+[2026.12.01-21.36.47:342][546]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cube.Cube
+[2026.12.01-21.36.47:342][546]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cube.Cube as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_1024
+[2026.12.01-21.36.47:342][546]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cube.Cube as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_1024
+[2026.12.01-21.36.47:780][593]LogUObjectHash: Compacting FUObjectHashTables data took   0.49ms
+[2026.12.01-21.36.47:784][593]LogEditorActor: Deleted 0 Actors (0.024 secs)
+[2026.12.01-21.36.47:787][593]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cube.Cube
+[2026.12.01-21.36.47:787][593]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cube.Cube
+[2026.12.01-21.36.47:788][593]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cube.Cube as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_1025
+[2026.12.01-21.36.47:788][593]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cube.Cube as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_1025
+[2026.12.01-21.37.28:366][238]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cube.Cube
+[2026.12.01-21.37.28:366][238]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cube.Cube
+[2026.12.01-21.37.28:366][238]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cube.Cube as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_1026
+[2026.12.01-21.37.28:366][238]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cube.Cube as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_1026
+[2026.12.01-21.37.28:924][299]LogUObjectHash: Compacting FUObjectHashTables data took   0.28ms
+[2026.12.01-21.37.28:927][299]LogEditorActor: Deleted 0 Actors (0.021 secs)
+[2026.12.01-21.37.28:931][299]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cube.Cube
+[2026.12.01-21.37.28:931][299]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cube.Cube
+[2026.12.01-21.37.28:931][299]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cube.Cube as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_1027
+[2026.12.01-21.37.28:931][299]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cube.Cube as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_1027
+[2026.12.01-21.38.32:520][581]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cylinder.Cylinder
+[2026.12.01-21.38.32:520][581]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cylinder.Cylinder
+[2026.12.01-21.38.32:521][581]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cylinder.Cylinder as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_1029
+[2026.12.01-21.38.32:521][581]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cylinder.Cylinder as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_1029
+[2026.12.01-21.38.33:051][637]LogUObjectHash: Compacting FUObjectHashTables data took   0.55ms
+[2026.12.01-21.38.33:055][637]LogEditorActor: Deleted 0 Actors (0.024 secs)
+[2026.12.01-21.38.33:059][637]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cylinder.Cylinder
+[2026.12.01-21.38.33:059][637]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cylinder.Cylinder
+[2026.12.01-21.38.33:059][637]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cylinder.Cylinder as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_1030
+[2026.12.01-21.38.33:061][637]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cylinder.Cylinder as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_1030
+[2026.12.01-21.38.42:404][732]LogWindows: LaunchURL https://docs.unrealengine.com/5.6/fr/BuildingWorlds/LevelEditor?utm_source=editor&utm_medium=docs&utm_campaign=help_menu
+[2026.12.01-21.39.20:316][990]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cube.Cube
+[2026.12.01-21.39.20:316][990]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cube.Cube
+[2026.12.01-21.39.20:316][990]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cube.Cube as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_1032
+[2026.12.01-21.39.20:316][990]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cube.Cube as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_1032
+[2026.12.01-21.39.20:825][ 46]LogUObjectHash: Compacting FUObjectHashTables data took   0.48ms
+[2026.12.01-21.39.20:828][ 46]LogEditorActor: Deleted 0 Actors (0.025 secs)
+[2026.12.01-21.39.20:833][ 46]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cube.Cube
+[2026.12.01-21.39.20:833][ 46]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cube.Cube
+[2026.12.01-21.39.20:833][ 46]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cube.Cube as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_1033
+[2026.12.01-21.39.20:833][ 46]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cube.Cube as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_1033
+[2026.12.01-21.40.13:508][ 99]LogWindows: LaunchURL https://docs.unrealengine.com/5.6/fr/BuildingWorlds/LevelEditor?utm_source=editor&utm_medium=docs&utm_campaign=help_menu
+[2026.12.01-21.41.50:038][922]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cube.Cube
+[2026.12.01-21.41.50:038][922]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cube.Cube
+[2026.12.01-21.41.50:038][922]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cube.Cube as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_1042
+[2026.12.01-21.41.50:038][922]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cube.Cube as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_1042
+[2026.12.01-21.41.50:828][ 11]LogUObjectHash: Compacting FUObjectHashTables data took   0.46ms
+[2026.12.01-21.41.50:831][ 11]LogEditorActor: Deleted 0 Actors (0.023 secs)
+[2026.12.01-21.41.50:834][ 11]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cube.Cube
+[2026.12.01-21.41.50:834][ 11]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cube.Cube
+[2026.12.01-21.41.50:835][ 11]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cube.Cube as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_1043
+[2026.12.01-21.41.50:835][ 11]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cube.Cube as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_1043
+[2026.12.01-21.42.43:933][ 82]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 3170.793945
+[2026.12.01-21.42.44:041][ 95]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.01-21.42.44:041][ 95]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 3170.893799, Update Interval: 347.348846
+[2026.12.01-21.43.06:999][688]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cube.Cube
+[2026.12.01-21.43.06:999][688]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cube.Cube
+[2026.12.01-21.43.06:999][688]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cube.Cube as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_1051
+[2026.12.01-21.43.06:999][688]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cube.Cube as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_1051
+[2026.12.01-21.43.07:380][729]LogUObjectHash: Compacting FUObjectHashTables data took   0.50ms
+[2026.12.01-21.43.07:383][729]LogEditorActor: Deleted 0 Actors (0.020 secs)
+[2026.12.01-21.43.07:386][729]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cube.Cube
+[2026.12.01-21.43.07:388][729]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cube.Cube
+[2026.12.01-21.43.07:388][729]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cube.Cube as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_1052
+[2026.12.01-21.43.07:388][729]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cube.Cube as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_1052
+[2026.12.01-21.43.15:230][593]LogStreaming: Display: FlushAsyncLoading(334): 1 QueuedPackages, 0 AsyncPackages
+[2026.12.01-21.43.16:358][713]LogPSOHitching: Encountered 200 PSO creation hitches so far (77 graphics, 123 compute). 0 of them were precached.
+[2026.12.01-21.43.57:295][317]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Sphere.Sphere
+[2026.12.01-21.43.57:295][317]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Sphere.Sphere
+[2026.12.01-21.43.57:295][317]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Sphere.Sphere as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_1060
+[2026.12.01-21.43.57:295][317]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Sphere.Sphere as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_1060
+[2026.12.01-21.43.57:830][376]LogUObjectHash: Compacting FUObjectHashTables data took   0.46ms
+[2026.12.01-21.43.57:834][376]LogEditorActor: Deleted 0 Actors (0.021 secs)
+[2026.12.01-21.43.57:837][376]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Sphere.Sphere
+[2026.12.01-21.43.57:837][376]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Sphere.Sphere
+[2026.12.01-21.43.57:838][376]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Sphere.Sphere as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_1061
+[2026.12.01-21.43.57:838][376]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Sphere.Sphere as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_1061
+[2026.12.01-21.44.02:239][892]LogShaderCompilers: Display: ================================================
+[2026.12.01-21.44.02:239][892]LogShaderCompilers: Display: === FShaderJobCache stats ===
+[2026.12.01-21.44.02:239][892]LogShaderCompilers: Display: Total job queries 18 388, among them cache hits 3 552 (19.32%), DDC hits 12 367 (67.26%), Duplicates 1 869 (10.16%)
+[2026.12.01-21.44.02:239][892]LogShaderCompilers: Display: Tracking 12 967 distinct input hashes that result in 11 877 distinct outputs (91.59%)
+[2026.12.01-21.44.02:239][892]LogShaderCompilers: Display: RAM used: 158,44 MiB of 1,60 GiB budget. Usage: 9.67%
+[2026.12.01-21.44.02:239][892]LogShaderCompilers: Display: === Shader Compilation stats ===
+[2026.12.01-21.44.02:239][892]LogShaderCompilers: Display: Shaders Compiled: 600
+[2026.12.01-21.44.02:239][892]LogShaderCompilers: Display: Jobs assigned 600, completed 600 (100%)
+[2026.12.01-21.44.02:239][892]LogShaderCompilers: Display: Average time worker was idle: 34.20 s
+[2026.12.01-21.44.02:239][892]LogShaderCompilers: Display: Time job spent in pending queue: average 2.53 s, longest 15.81 s
+[2026.12.01-21.44.02:239][892]LogShaderCompilers: Display: Job execution time: average 3.62 s, max 16.56 s
+[2026.12.01-21.44.02:239][892]LogShaderCompilers: Display: Job life time (pending + execution): average 6.15 s, max 19.36
+[2026.12.01-21.44.02:239][892]LogShaderCompilers: Display: Shader code size: total 9,489 MiB, numShaders 624, average 15,572 KiB, min 2,246 KiB, max 55,505 KiB
+[2026.12.01-21.44.02:239][892]LogShaderCompilers: Display: Time at least one job was in flight (either pending or executed): 68.56 s
+[2026.12.01-21.44.02:239][892]LogShaderCompilers: Display: Mutex wait stall in FShaderJobCache::SubmitJobs:  2.87%
+[2026.12.01-21.44.02:239][892]LogShaderCompilers: Display: Jobs were issued in 183 batches (only local compilation was used), average 3.28 jobs/batch
+[2026.12.01-21.44.02:239][892]LogShaderCompilers: Display: Average processing rate: 8.75 jobs/sec
+[2026.12.01-21.44.02:239][892]LogShaderCompilers: Display: Total thread time: 465,617 s
+[2026.12.01-21.44.02:239][892]LogShaderCompilers: Display: Total thread preprocess time: 126,692 s
+[2026.12.01-21.44.02:239][892]LogShaderCompilers: Display: Percentage time preprocessing: 27.21%
+[2026.12.01-21.44.02:239][892]LogShaderCompilers: Display: Effective parallelization: 6.79 (times faster than compiling all shaders on one thread). Compare with number of workers: 10 - 0.679114
+[2026.12.01-21.44.02:239][892]LogShaderCompilers: Display: Top 5 most expensive shader types by average time:
+[2026.12.01-21.44.02:239][892]LogShaderCompilers: Display:                      FPathTracingBuildCloudAccelerationMapCS (compiled    1 times, average 5.38 sec, max 5.38 sec, min 5.38 sec)
+[2026.12.01-21.44.02:239][892]LogShaderCompilers: Display:                                  FPathTracingMaterialCHS_AHS (compiled   10 times, average 2.24 sec, max 8.09 sec, min 0.70 sec)
+[2026.12.01-21.44.02:239][892]LogShaderCompilers: Display:                   TMaterialCHSFNoLightMapPolicyFAnyHitShader (compiled   13 times, average 1.96 sec, max 8.77 sec, min 0.68 sec)
+[2026.12.01-21.44.02:239][892]LogShaderCompilers: Display:           TBasePassPSFSelfShadowedTranslucencyPolicySkylight (compiled    4 times, average 1.85 sec, max 6.55 sec, min 0.23 sec)
+[2026.12.01-21.44.02:239][892]LogShaderCompilers: Display:                         FLumenVisualizeHardwareRayTracingRGS (compiled    8 times, average 1.74 sec, max 1.88 sec, min 1.63 sec)
+[2026.12.01-21.44.02:239][892]LogShaderCompilers: Display: Top 5 shader types by total compile time:
+[2026.12.01-21.44.02:239][892]LogShaderCompilers: Display:                        FLumenReflectionHardwareRayTracingRGS - 27.98% of total time (compiled   80 times, average 1.63 sec, max 1.96 sec, min 1.35 sec)
+[2026.12.01-21.44.02:239][892]LogShaderCompilers: Display:                                 TBasePassPSFNoLightMapPolicy - 12.44% of total time (compiled   51 times, average 1.14 sec, max 12.15 sec, min 0.16 sec)
+[2026.12.01-21.44.02:239][892]LogShaderCompilers: Display:                                 TBasePassVSFNoLightMapPolicy - 7.12% of total time (compiled   51 times, average 0.65 sec, max 9.68 sec, min 0.09 sec)
+[2026.12.01-21.44.02:239][892]LogShaderCompilers: Display:                                TMaterialCHSFNoLightMapPolicy - 7.11% of total time (compiled   24 times, average 1.38 sec, max 11.62 sec, min 0.50 sec)
+[2026.12.01-21.44.02:239][892]LogShaderCompilers: Display:                   TMaterialCHSFNoLightMapPolicyFAnyHitShader - 5.48% of total time (compiled   13 times, average 1.96 sec, max 8.77 sec, min 0.68 sec)
+[2026.12.01-21.44.02:239][892]LogShaderCompilers: Display: === Material stats ===
+[2026.12.01-21.44.02:239][892]LogShaderCompilers: Display: Materials Cooked:        0
+[2026.12.01-21.44.02:239][892]LogShaderCompilers: Display: Materials Translated:    148
+[2026.12.01-21.44.02:239][892]LogShaderCompilers: Display: Material Total Translate Time: 0.09 s
+[2026.12.01-21.44.02:239][892]LogShaderCompilers: Display: Material Translation Only: 0.03 s (36%)
+[2026.12.01-21.44.02:239][892]LogShaderCompilers: Display: Material DDC Serialization Only: 0.00 s (0%)
+[2026.12.01-21.44.02:239][892]LogShaderCompilers: Display: Material Cache Hits: 0 (0%)
+[2026.12.01-21.44.02:239][892]LogShaderCompilers: Display: ================================================
+[2026.12.01-21.44.25:747][610]Cmd: DELETE
+[2026.12.01-21.44.25:747][610]Cmd: ACTOR DELETE
+[2026.12.01-21.44.25:750][610]LogEditorActor: Deleted Actor: StaticMeshActor
+[2026.12.01-21.44.25:768][610]LogUObjectHash: Compacting FUObjectHashTables data took   0.59ms
+[2026.12.01-21.44.25:772][610]LogEditorActor: Deleted 1 Actors (0.025 secs)
+[2026.12.01-21.44.57:103][326]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cone.Cone
+[2026.12.01-21.44.57:103][326]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cone.Cone
+[2026.12.01-21.44.57:105][326]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cone.Cone as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_1064
+[2026.12.01-21.44.57:105][326]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cone.Cone as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_1064
+[2026.12.01-21.44.57:557][373]LogUObjectHash: Compacting FUObjectHashTables data took   0.27ms
+[2026.12.01-21.44.57:560][373]LogEditorActor: Deleted 0 Actors (0.027 secs)
+[2026.12.01-21.44.57:563][373]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cone.Cone
+[2026.12.01-21.44.57:563][373]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cone.Cone
+[2026.12.01-21.44.57:565][373]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cone.Cone as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_1065
+[2026.12.01-21.44.57:565][373]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cone.Cone as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_1065
+[2026.12.01-21.45.16:775][583]Cmd: TRANSACTION UNDO
+[2026.12.01-21.45.16:775][583]LogEditorTransaction: Undo Déplacer les éléments
+[2026.12.01-21.46.10:508][762]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cube.Cube
+[2026.12.01-21.46.10:508][762]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cube.Cube
+[2026.12.01-21.46.10:508][762]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cube.Cube as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_1071
+[2026.12.01-21.46.10:510][762]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cube.Cube as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_1071
+[2026.12.01-21.46.10:822][795]LogUObjectHash: Compacting FUObjectHashTables data took   0.48ms
+[2026.12.01-21.46.10:824][795]LogEditorActor: Deleted 0 Actors (0.021 secs)
+[2026.12.01-21.46.10:828][795]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cube.Cube
+[2026.12.01-21.46.10:828][795]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cube.Cube
+[2026.12.01-21.46.10:829][795]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cube.Cube as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_1072
+[2026.12.01-21.46.10:829][795]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cube.Cube as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_1072
+[2026.12.01-21.46.31:557][157]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cylinder.Cylinder
+[2026.12.01-21.46.31:557][157]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cylinder.Cylinder
+[2026.12.01-21.46.31:557][157]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cylinder.Cylinder as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_1073
+[2026.12.01-21.46.31:557][157]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cylinder.Cylinder as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_1073
+[2026.12.01-21.46.32:007][205]LogUObjectHash: Compacting FUObjectHashTables data took   0.28ms
+[2026.12.01-21.46.32:010][205]LogEditorActor: Deleted 0 Actors (0.022 secs)
+[2026.12.01-21.46.32:015][205]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cylinder.Cylinder
+[2026.12.01-21.46.32:015][205]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cylinder.Cylinder
+[2026.12.01-21.46.32:016][205]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cylinder.Cylinder as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_1074
+[2026.12.01-21.46.32:016][205]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cylinder.Cylinder as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_1074
+[2026.12.01-21.47.07:684][907]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.01-21.47.07:744][907]LogUObjectHash: Compacting FUObjectHashTables data took   0.44ms
+[2026.12.01-21.47.07:781][907]LogSavePackage: Moving output files for package: /Game/_TP2/Maps/LVL_TP2
+[2026.12.01-21.47.07:781][907]LogSavePackage: Moving '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Saved/LVL_TP2A6E6E4994A59AA3CD378CCB47C99D4AA.tmp' to '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Content/_TP2/Maps/LVL_TP2.umap'
+[2026.12.01-21.47.07:788][907]LogFileHelpers: Saving map 'LVL_TP2' took 0.073
+[2026.12.01-21.47.07:796][907]LogFileHelpers: InternalPromptForCheckoutAndSave took 112.093 ms (total: 570.441 ms)
+[2026.12.01-21.47.07:826][907]LogContentValidation: Display: Starting to validate 1 assets
+[2026.12.01-21.47.07:826][907]LogContentValidation: Enabled validators:
+[2026.12.01-21.47.07:826][907]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.01-21.47.07:826][907]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.01-21.47.07:826][907]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.01-21.47.07:826][907]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.01-21.47.07:826][907]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.01-21.47.07:826][907]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.01-21.47.07:826][907]AssetCheck: /Game/_TP2/Maps/LVL_TP2 Validation de la ressource
