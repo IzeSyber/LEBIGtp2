@@ -1810,3 +1810,18 @@ LogConfig: Set CVar [[r.VRS.ContrastAdaptiveShading:1]]
 [2026.12.01-21.13.18:220][433]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cone.Cone
 [2026.12.01-21.13.18:221][433]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cone.Cone as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_104
 [2026.12.01-21.13.18:221][433]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cone.Cone as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_104
+[2026.12.01-21.14.48:613][173]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.01-21.14.48:679][173]LogUObjectHash: Compacting FUObjectHashTables data took   0.67ms
+[2026.12.01-21.14.48:722][173]LogSavePackage: Moving output files for package: /Game/_TP2/Maps/LVL_TP2
+[2026.12.01-21.14.48:723][173]LogSavePackage: Moving '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Saved/LVL_TP20FC230D64B6F213B5ABA88AEA1723A85.tmp' to '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Content/_TP2/Maps/LVL_TP2.umap'
+[2026.12.01-21.14.48:732][173]LogFileHelpers: Saving map 'LVL_TP2' took 0.084
+[2026.12.01-21.14.48:741][173]LogFileHelpers: InternalPromptForCheckoutAndSave took 129.197 ms (total: 348.910 ms)
+[2026.12.01-21.14.48:768][173]LogContentValidation: Display: Starting to validate 1 assets
+[2026.12.01-21.14.48:768][173]LogContentValidation: Enabled validators:
+[2026.12.01-21.14.48:768][173]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.01-21.14.48:768][173]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.01-21.14.48:768][173]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.01-21.14.48:768][173]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.01-21.14.48:768][173]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.01-21.14.48:768][173]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.01-21.14.48:768][173]AssetCheck: /Game/_TP2/Maps/LVL_TP2 Validation de la ressource
