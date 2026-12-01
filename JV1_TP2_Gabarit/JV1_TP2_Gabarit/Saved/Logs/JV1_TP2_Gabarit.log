@@ -6501,3 +6501,306 @@ LogConfig: Set CVar [[r.VRS.ContrastAdaptiveShading:1]]
 [2026.12.01-22.05.07:491][299]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
 [2026.12.01-22.05.07:491][299]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
 [2026.12.01-22.05.07:491][299]AssetCheck: /Game/_TP2/Maps/LVL_TP2 Validation de la ressource
+[2026.12.01-22.06.03:627][ 31]LogUObjectHash: Compacting FUObjectHashTables data took   0.28ms
+[2026.12.01-22.06.06:982][ 31]LogSlate: Window 'Enregistrer le contenu' being destroyed
+[2026.12.01-22.06.06:993][ 31]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.01-22.06.07:020][ 31]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/InterchangeAssets/gltf/M_Default] ([1] browsable assets)...
+[2026.12.01-22.06.07:020][ 31]OBJ SavePackage: Finished generating thumbnails for package [/InterchangeAssets/gltf/M_Default]
+[2026.12.01-22.06.07:020][ 31]Cmd: OBJ SAVEPACKAGE PACKAGE="/InterchangeAssets/gltf/M_Default" FILE="../../Plugins/Interchange/Assets/Content/gltf/M_Default.uasset" SILENT=true
+[2026.12.01-22.06.07:034][ 31]LogSavePackage: Moving output files for package: /InterchangeAssets/gltf/M_Default
+[2026.12.01-22.06.07:034][ 31]LogSavePackage: Moving '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Saved/M_DefaultAA515A284F7966BD07BF3EB34683B68D.tmp' to '../../Plugins/Interchange/Assets/Content/gltf/M_Default.uasset'
+[2026.12.01-22.06.07:036][ 31]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/ASSETS/Buildings/plackard_slab_full/Materials/Plackard_wall] ([1] browsable assets)...
+[2026.12.01-22.06.07:036][ 31]OBJ SavePackage: Finished generating thumbnails for package [/Game/ASSETS/Buildings/plackard_slab_full/Materials/Plackard_wall]
+[2026.12.01-22.06.07:045][ 31]LogSavePackage: Moving output files for package: /Game/ASSETS/Buildings/plackard_slab_full/Materials/Plackard_wall
+[2026.12.01-22.06.07:045][ 31]LogSavePackage: Moving '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Saved/Plackard_wall9C5FE9D24B9260A48EAE5CA9C394A886.tmp' to '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Content/ASSETS/Buildings/plackard_slab_full/Materials/Plackard_wall.uasset'
+[2026.12.01-22.06.07:046][ 31]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/ASSETS/Buildings/plaster_wall/Materials/Stucco] ([1] browsable assets)...
+[2026.12.01-22.06.07:046][ 31]OBJ SavePackage: Finished generating thumbnails for package [/Game/ASSETS/Buildings/plaster_wall/Materials/Stucco]
+[2026.12.01-22.06.07:054][ 31]LogSavePackage: Moving output files for package: /Game/ASSETS/Buildings/plaster_wall/Materials/Stucco
+[2026.12.01-22.06.07:054][ 31]LogSavePackage: Moving '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Saved/Stucco70960BDA4844DB8D9A86D785FBFB7DA0.tmp' to '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Content/ASSETS/Buildings/plaster_wall/Materials/Stucco.uasset'
+[2026.12.01-22.06.07:056][ 31]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/ASSETS/Buildings/gate/Textures/TexturesCom_MetalVarious0026_1_seamless_S] ([1] browsable assets)...
+[2026.12.01-22.06.07:056][ 31]OBJ SavePackage: Finished generating thumbnails for package [/Game/ASSETS/Buildings/gate/Textures/TexturesCom_MetalVarious0026_1_seamless_S]
+[2026.12.01-22.06.07:066][ 31]LogSavePackage: Moving output files for package: /Game/ASSETS/Buildings/gate/Textures/TexturesCom_MetalVarious0026_1_seamless_S
+[2026.12.01-22.06.07:066][ 31]LogSavePackage: Moving '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Saved/TexturesCom_MetalVarious0026_1_s4C834E7C46FB8E7FB86F59887EFBB9E0.tmp' to '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Content/ASSETS/Buildings/gate/Textures/TexturesCom_MetalVarious0026_1_seamless_S.uasset'
+[2026.12.01-22.06.07:068][ 31]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/ASSETS/Buildings/metalfence_both_sides_topbar/Textures/TexturesCom_MetalVarious0026_1_seamless_S] ([1] browsable assets)...
+[2026.12.01-22.06.07:068][ 31]OBJ SavePackage: Finished generating thumbnails for package [/Game/ASSETS/Buildings/metalfence_both_sides_topbar/Textures/TexturesCom_MetalVarious0026_1_seamless_S]
+[2026.12.01-22.06.07:078][ 31]LogSavePackage: Moving output files for package: /Game/ASSETS/Buildings/metalfence_both_sides_topbar/Textures/TexturesCom_MetalVarious0026_1_seamless_S
+[2026.12.01-22.06.07:078][ 31]LogSavePackage: Moving '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Saved/TexturesCom_MetalVarious0026_1_s832CA6E0444A42BFF3A68989E3DE385E.tmp' to '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Content/ASSETS/Buildings/metalfence_both_sides_topbar/Textures/TexturesCom_MetalVarious0026_1_seamless_S.uasset'
+[2026.12.01-22.06.07:080][ 31]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/ASSETS/Buildings/metalfence_one_side_topbar/Textures/TexturesCom_MetalVarious0026_1_seamless_S] ([1] browsable assets)...
+[2026.12.01-22.06.07:080][ 31]OBJ SavePackage: Finished generating thumbnails for package [/Game/ASSETS/Buildings/metalfence_one_side_topbar/Textures/TexturesCom_MetalVarious0026_1_seamless_S]
+[2026.12.01-22.06.07:089][ 31]LogSavePackage: Moving output files for package: /Game/ASSETS/Buildings/metalfence_one_side_topbar/Textures/TexturesCom_MetalVarious0026_1_seamless_S
+[2026.12.01-22.06.07:089][ 31]LogSavePackage: Moving '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Saved/TexturesCom_MetalVarious0026_1_sA4AE07E04982DA3661B0F1BC6C05984A.tmp' to '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Content/ASSETS/Buildings/metalfence_one_side_topbar/Textures/TexturesCom_MetalVarious0026_1_seamless_S.uasset'
+[2026.12.01-22.06.07:091][ 31]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/ASSETS/Buildings/gate/Textures/TexturesCom_Metal_PipeRusted2_1_82x0_47_512_albedo] ([1] browsable assets)...
+[2026.12.01-22.06.07:091][ 31]OBJ SavePackage: Finished generating thumbnails for package [/Game/ASSETS/Buildings/gate/Textures/TexturesCom_Metal_PipeRusted2_1_82x0_47_512_albedo]
+[2026.12.01-22.06.07:100][ 31]LogSavePackage: Moving output files for package: /Game/ASSETS/Buildings/gate/Textures/TexturesCom_Metal_PipeRusted2_1_82x0_47_512_albedo
+[2026.12.01-22.06.07:100][ 31]LogSavePackage: Moving '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Saved/TexturesCom_Metal_PipeRusted2_1_3D0A1B544CEF9CCB754ACB80A8341852.tmp' to '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Content/ASSETS/Buildings/gate/Textures/TexturesCom_Metal_PipeRusted2_1_82x0_47_512_albedo.uasset'
+[2026.12.01-22.06.07:102][ 31]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/ASSETS/Buildings/metalfence_both_sides_topbar/Textures/TexturesCom_Metal_PipeRusted2_1_82x0_47_512_albedo] ([1] browsable assets)...
+[2026.12.01-22.06.07:102][ 31]OBJ SavePackage: Finished generating thumbnails for package [/Game/ASSETS/Buildings/metalfence_both_sides_topbar/Textures/TexturesCom_Metal_PipeRusted2_1_82x0_47_512_albedo]
+[2026.12.01-22.06.07:109][ 31]LogSavePackage: Moving output files for package: /Game/ASSETS/Buildings/metalfence_both_sides_topbar/Textures/TexturesCom_Metal_PipeRusted2_1_82x0_47_512_albedo
+[2026.12.01-22.06.07:109][ 31]LogSavePackage: Moving '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Saved/TexturesCom_Metal_PipeRusted2_1_9C04A8D14B22791FC163F5ADF77282E8.tmp' to '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Content/ASSETS/Buildings/metalfence_both_sides_topbar/Textures/TexturesCom_Metal_PipeRusted2_1_82x0_47_512_albedo.uasset'
+[2026.12.01-22.06.07:111][ 31]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/ASSETS/Buildings/metalfence_one_side_topbar/Textures/TexturesCom_Metal_PipeRusted2_1_82x0_47_512_albedo] ([1] browsable assets)...
+[2026.12.01-22.06.07:111][ 31]OBJ SavePackage: Finished generating thumbnails for package [/Game/ASSETS/Buildings/metalfence_one_side_topbar/Textures/TexturesCom_Metal_PipeRusted2_1_82x0_47_512_albedo]
+[2026.12.01-22.06.07:119][ 31]LogSavePackage: Moving output files for package: /Game/ASSETS/Buildings/metalfence_one_side_topbar/Textures/TexturesCom_Metal_PipeRusted2_1_82x0_47_512_albedo
+[2026.12.01-22.06.07:119][ 31]LogSavePackage: Moving '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Saved/TexturesCom_Metal_PipeRusted2_1_C32F4B554C7F8357DD423785F5B9B204.tmp' to '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Content/ASSETS/Buildings/metalfence_one_side_topbar/Textures/TexturesCom_Metal_PipeRusted2_1_82x0_47_512_albedo.uasset'
+[2026.12.01-22.06.07:120][ 31]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/ASSETS/Buildings/brick_wall/Materials/brick] ([1] browsable assets)...
+[2026.12.01-22.06.07:120][ 31]OBJ SavePackage: Finished generating thumbnails for package [/Game/ASSETS/Buildings/brick_wall/Materials/brick]
+[2026.12.01-22.06.07:128][ 31]LogSavePackage: Moving output files for package: /Game/ASSETS/Buildings/brick_wall/Materials/brick
+[2026.12.01-22.06.07:128][ 31]LogSavePackage: Moving '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Saved/brick37AF294C4EA19857AF3BD484A80A58AA.tmp' to '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Content/ASSETS/Buildings/brick_wall/Materials/brick.uasset'
+[2026.12.01-22.06.07:129][ 31]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/ASSETS/Buildings/brick_wall_one_overhang/Materials/brick] ([1] browsable assets)...
+[2026.12.01-22.06.07:129][ 31]OBJ SavePackage: Finished generating thumbnails for package [/Game/ASSETS/Buildings/brick_wall_one_overhang/Materials/brick]
+[2026.12.01-22.06.07:137][ 31]LogSavePackage: Moving output files for package: /Game/ASSETS/Buildings/brick_wall_one_overhang/Materials/brick
+[2026.12.01-22.06.07:137][ 31]LogSavePackage: Moving '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Saved/brick6F10A43C484B70D6FED2519FBE84D96A.tmp' to '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Content/ASSETS/Buildings/brick_wall_one_overhang/Materials/brick.uasset'
+[2026.12.01-22.06.07:138][ 31]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/ASSETS/brick_Wall_corner/Materials/brick] ([1] browsable assets)...
+[2026.12.01-22.06.07:138][ 31]OBJ SavePackage: Finished generating thumbnails for package [/Game/ASSETS/brick_Wall_corner/Materials/brick]
+[2026.12.01-22.06.07:145][ 31]LogSavePackage: Moving output files for package: /Game/ASSETS/brick_Wall_corner/Materials/brick
+[2026.12.01-22.06.07:145][ 31]LogSavePackage: Moving '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Saved/brick1F653A424FAED26F8100C3857C4ADC46.tmp' to '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Content/ASSETS/brick_Wall_corner/Materials/brick.uasset'
+[2026.12.01-22.06.07:146][ 31]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/ASSETS/brick_Wall_corner/StaticMeshes/brick_Wall_corner] ([1] browsable assets)...
+[2026.12.01-22.06.07:146][ 31]OBJ SavePackage: Finished generating thumbnails for package [/Game/ASSETS/brick_Wall_corner/StaticMeshes/brick_Wall_corner]
+[2026.12.01-22.06.07:155][ 31]LogSavePackage: Moving output files for package: /Game/ASSETS/brick_Wall_corner/StaticMeshes/brick_Wall_corner
+[2026.12.01-22.06.07:155][ 31]LogSavePackage: Moving '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Saved/brick_Wall_corner400AA72A4D8A890006CFB9895E9FFFBB.tmp' to '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Content/ASSETS/brick_Wall_corner/StaticMeshes/brick_Wall_corner.uasset'
+[2026.12.01-22.06.07:156][ 31]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/ASSETS/Buildings/brick_wall/StaticMeshes/brick_wall] ([1] browsable assets)...
+[2026.12.01-22.06.07:156][ 31]OBJ SavePackage: Finished generating thumbnails for package [/Game/ASSETS/Buildings/brick_wall/StaticMeshes/brick_wall]
+[2026.12.01-22.06.07:164][ 31]LogSavePackage: Moving output files for package: /Game/ASSETS/Buildings/brick_wall/StaticMeshes/brick_wall
+[2026.12.01-22.06.07:164][ 31]LogSavePackage: Moving '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Saved/brick_wall53F676844C7ECF43A3ACC3B1DC53E9EC.tmp' to '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Content/ASSETS/Buildings/brick_wall/StaticMeshes/brick_wall.uasset'
+[2026.12.01-22.06.07:166][ 31]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/ASSETS/Buildings/brick_wall/Textures/brick_wall] ([1] browsable assets)...
+[2026.12.01-22.06.07:166][ 31]OBJ SavePackage: Finished generating thumbnails for package [/Game/ASSETS/Buildings/brick_wall/Textures/brick_wall]
+[2026.12.01-22.06.07:175][ 31]LogSavePackage: Moving output files for package: /Game/ASSETS/Buildings/brick_wall/Textures/brick_wall
+[2026.12.01-22.06.07:175][ 31]LogSavePackage: Moving '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Saved/brick_wallF0A260FB443D811E5369F181B2C0D8F7.tmp' to '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Content/ASSETS/Buildings/brick_wall/Textures/brick_wall.uasset'
+[2026.12.01-22.06.07:176][ 31]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/ASSETS/Buildings/brick_wall_one_overhang/Textures/brick_wall] ([1] browsable assets)...
+[2026.12.01-22.06.07:176][ 31]OBJ SavePackage: Finished generating thumbnails for package [/Game/ASSETS/Buildings/brick_wall_one_overhang/Textures/brick_wall]
+[2026.12.01-22.06.07:187][ 31]LogSavePackage: Moving output files for package: /Game/ASSETS/Buildings/brick_wall_one_overhang/Textures/brick_wall
+[2026.12.01-22.06.07:187][ 31]LogSavePackage: Moving '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Saved/brick_wall1074510F492FCC6F69F98AAE070DA89D.tmp' to '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Content/ASSETS/Buildings/brick_wall_one_overhang/Textures/brick_wall.uasset'
+[2026.12.01-22.06.07:189][ 31]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/ASSETS/brick_Wall_corner/Textures/brick_wall] ([1] browsable assets)...
+[2026.12.01-22.06.07:189][ 31]OBJ SavePackage: Finished generating thumbnails for package [/Game/ASSETS/brick_Wall_corner/Textures/brick_wall]
+[2026.12.01-22.06.07:198][ 31]LogSavePackage: Moving output files for package: /Game/ASSETS/brick_Wall_corner/Textures/brick_wall
+[2026.12.01-22.06.07:198][ 31]LogSavePackage: Moving '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Saved/brick_wall6C52EC794B1C3EEBF62419A67BF061B0.tmp' to '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Content/ASSETS/brick_Wall_corner/Textures/brick_wall.uasset'
+[2026.12.01-22.06.07:199][ 31]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/ASSETS/Buildings/brick_wall_one_overhang/StaticMeshes/brick_wall_one_overhang] ([1] browsable assets)...
+[2026.12.01-22.06.07:199][ 31]OBJ SavePackage: Finished generating thumbnails for package [/Game/ASSETS/Buildings/brick_wall_one_overhang/StaticMeshes/brick_wall_one_overhang]
+[2026.12.01-22.06.07:206][ 31]LogSavePackage: Moving output files for package: /Game/ASSETS/Buildings/brick_wall_one_overhang/StaticMeshes/brick_wall_one_overhang
+[2026.12.01-22.06.07:206][ 31]LogSavePackage: Moving '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Saved/brick_wall_one_overhangA05CEAB648A28EDED1F2418FC653D2CE.tmp' to '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Content/ASSETS/Buildings/brick_wall_one_overhang/StaticMeshes/brick_wall_one_overhang.uasset'
+[2026.12.01-22.06.07:207][ 31]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/ASSETS/Buildings/brick_wall/Materials/concrete] ([1] browsable assets)...
+[2026.12.01-22.06.07:207][ 31]OBJ SavePackage: Finished generating thumbnails for package [/Game/ASSETS/Buildings/brick_wall/Materials/concrete]
+[2026.12.01-22.06.07:215][ 31]LogSavePackage: Moving output files for package: /Game/ASSETS/Buildings/brick_wall/Materials/concrete
+[2026.12.01-22.06.07:215][ 31]LogSavePackage: Moving '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Saved/concrete0FF335AC45EB717CB5FC099A42664A56.tmp' to '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Content/ASSETS/Buildings/brick_wall/Materials/concrete.uasset'
+[2026.12.01-22.06.07:216][ 31]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/ASSETS/Buildings/brick_wall_one_overhang/Materials/concrete] ([1] browsable assets)...
+[2026.12.01-22.06.07:216][ 31]OBJ SavePackage: Finished generating thumbnails for package [/Game/ASSETS/Buildings/brick_wall_one_overhang/Materials/concrete]
+[2026.12.01-22.06.07:222][ 31]LogSavePackage: Moving output files for package: /Game/ASSETS/Buildings/brick_wall_one_overhang/Materials/concrete
+[2026.12.01-22.06.07:222][ 31]LogSavePackage: Moving '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Saved/concrete346ADA194BD4111771C331B1EE4D4BDC.tmp' to '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Content/ASSETS/Buildings/brick_wall_one_overhang/Materials/concrete.uasset'
+[2026.12.01-22.06.07:225][ 31]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/ASSETS/brick_Wall_corner/Materials/concrete] ([1] browsable assets)...
+[2026.12.01-22.06.07:225][ 31]OBJ SavePackage: Finished generating thumbnails for package [/Game/ASSETS/brick_Wall_corner/Materials/concrete]
+[2026.12.01-22.06.07:233][ 31]LogSavePackage: Moving output files for package: /Game/ASSETS/brick_Wall_corner/Materials/concrete
+[2026.12.01-22.06.07:233][ 31]LogSavePackage: Moving '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Saved/concreteB702943249350FDBBCCAA4B80F2702E1.tmp' to '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Content/ASSETS/brick_Wall_corner/Materials/concrete.uasset'
+[2026.12.01-22.06.07:234][ 31]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/ASSETS/Buildings/brick_wall/Textures/concrete_bare] ([1] browsable assets)...
+[2026.12.01-22.06.07:234][ 31]OBJ SavePackage: Finished generating thumbnails for package [/Game/ASSETS/Buildings/brick_wall/Textures/concrete_bare]
+[2026.12.01-22.06.07:243][ 31]LogSavePackage: Moving output files for package: /Game/ASSETS/Buildings/brick_wall/Textures/concrete_bare
+[2026.12.01-22.06.07:243][ 31]LogSavePackage: Moving '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Saved/concrete_bareEF2AF1CD4833BA2BE56653B6903D4DD5.tmp' to '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Content/ASSETS/Buildings/brick_wall/Textures/concrete_bare.uasset'
+[2026.12.01-22.06.07:245][ 31]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/ASSETS/Buildings/brick_wall_one_overhang/Textures/concrete_bare] ([1] browsable assets)...
+[2026.12.01-22.06.07:245][ 31]OBJ SavePackage: Finished generating thumbnails for package [/Game/ASSETS/Buildings/brick_wall_one_overhang/Textures/concrete_bare]
+[2026.12.01-22.06.07:253][ 31]LogSavePackage: Moving output files for package: /Game/ASSETS/Buildings/brick_wall_one_overhang/Textures/concrete_bare
+[2026.12.01-22.06.07:253][ 31]LogSavePackage: Moving '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Saved/concrete_bare56FD003A4053AB94D6FE45975DBAF6E9.tmp' to '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Content/ASSETS/Buildings/brick_wall_one_overhang/Textures/concrete_bare.uasset'
+[2026.12.01-22.06.07:255][ 31]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/ASSETS/brick_Wall_corner/Textures/concrete_bare] ([1] browsable assets)...
+[2026.12.01-22.06.07:255][ 31]OBJ SavePackage: Finished generating thumbnails for package [/Game/ASSETS/brick_Wall_corner/Textures/concrete_bare]
+[2026.12.01-22.06.07:262][ 31]LogSavePackage: Moving output files for package: /Game/ASSETS/brick_Wall_corner/Textures/concrete_bare
+[2026.12.01-22.06.07:262][ 31]LogSavePackage: Moving '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Saved/concrete_bareA42BC6E44EB4AD453A4863B61DCACDA6.tmp' to '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Content/ASSETS/brick_Wall_corner/Textures/concrete_bare.uasset'
+[2026.12.01-22.06.07:262][ 31]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/ASSETS/Buildings/drystone_column/StaticMeshes/drystone_column] ([1] browsable assets)...
+[2026.12.01-22.06.07:262][ 31]OBJ SavePackage: Finished generating thumbnails for package [/Game/ASSETS/Buildings/drystone_column/StaticMeshes/drystone_column]
+[2026.12.01-22.06.07:270][ 31]LogSavePackage: Moving output files for package: /Game/ASSETS/Buildings/drystone_column/StaticMeshes/drystone_column
+[2026.12.01-22.06.07:270][ 31]LogSavePackage: Moving '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Saved/drystone_columnF52669A844E80ECE8077269158E83C9D.tmp' to '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Content/ASSETS/Buildings/drystone_column/StaticMeshes/drystone_column.uasset'
+[2026.12.01-22.06.07:272][ 31]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/ASSETS/Buildings/gate/Materials/fence] ([1] browsable assets)...
+[2026.12.01-22.06.07:272][ 31]OBJ SavePackage: Finished generating thumbnails for package [/Game/ASSETS/Buildings/gate/Materials/fence]
+[2026.12.01-22.06.07:279][ 31]LogSavePackage: Moving output files for package: /Game/ASSETS/Buildings/gate/Materials/fence
+[2026.12.01-22.06.07:279][ 31]LogSavePackage: Moving '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Saved/fence8ADB5ADC47E1B6D3481D3BAA15343930.tmp' to '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Content/ASSETS/Buildings/gate/Materials/fence.uasset'
+[2026.12.01-22.06.07:281][ 31]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/ASSETS/Buildings/metalfence_both_sides_topbar/Materials/fence] ([1] browsable assets)...
+[2026.12.01-22.06.07:281][ 31]OBJ SavePackage: Finished generating thumbnails for package [/Game/ASSETS/Buildings/metalfence_both_sides_topbar/Materials/fence]
+[2026.12.01-22.06.07:287][ 31]LogSavePackage: Moving output files for package: /Game/ASSETS/Buildings/metalfence_both_sides_topbar/Materials/fence
+[2026.12.01-22.06.07:288][ 31]LogSavePackage: Moving '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Saved/fence2CA6E45C4B8544050ECEFCAC88ED4A1E.tmp' to '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Content/ASSETS/Buildings/metalfence_both_sides_topbar/Materials/fence.uasset'
+[2026.12.01-22.06.07:289][ 31]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/ASSETS/Buildings/metalfence_one_side_topbar/Materials/fence] ([1] browsable assets)...
+[2026.12.01-22.06.07:289][ 31]OBJ SavePackage: Finished generating thumbnails for package [/Game/ASSETS/Buildings/metalfence_one_side_topbar/Materials/fence]
+[2026.12.01-22.06.07:296][ 31]LogSavePackage: Moving output files for package: /Game/ASSETS/Buildings/metalfence_one_side_topbar/Materials/fence
+[2026.12.01-22.06.07:298][ 31]LogSavePackage: Moving '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Saved/fenceC6F06458406D914309C773BF96110974.tmp' to '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Content/ASSETS/Buildings/metalfence_one_side_topbar/Materials/fence.uasset'
+[2026.12.01-22.06.07:298][ 31]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/ASSETS/Buildings/gate/SkeletalMeshes/gate] ([1] browsable assets)...
+[2026.12.01-22.06.07:298][ 31]OBJ SavePackage: Finished generating thumbnails for package [/Game/ASSETS/Buildings/gate/SkeletalMeshes/gate]
+[2026.12.01-22.06.07:306][ 31]LogSavePackage: Moving output files for package: /Game/ASSETS/Buildings/gate/SkeletalMeshes/gate
+[2026.12.01-22.06.07:306][ 31]LogSavePackage: Moving '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Saved/gate8A00EDFE44D1B2CE03783CB461D89448.tmp' to '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Content/ASSETS/Buildings/gate/SkeletalMeshes/gate.uasset'
+[2026.12.01-22.06.07:308][ 31]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/ASSETS/Buildings/gate/SkeletalMeshes/gate_Anim] ([1] browsable assets)...
+[2026.12.01-22.06.07:308][ 31]OBJ SavePackage: Finished generating thumbnails for package [/Game/ASSETS/Buildings/gate/SkeletalMeshes/gate_Anim]
+[2026.12.01-22.06.07:315][ 31]LogSavePackage: Moving output files for package: /Game/ASSETS/Buildings/gate/SkeletalMeshes/gate_Anim
+[2026.12.01-22.06.07:315][ 31]LogSavePackage: Moving '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Saved/gate_AnimA5463BD344BBC08A3308BD95FE0916BE.tmp' to '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Content/ASSETS/Buildings/gate/SkeletalMeshes/gate_Anim.uasset'
+[2026.12.01-22.06.07:317][ 31]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/ASSETS/Buildings/gate/SkeletalMeshes/gate_PhysicsAsset] ([1] browsable assets)...
+[2026.12.01-22.06.07:317][ 31]OBJ SavePackage: Finished generating thumbnails for package [/Game/ASSETS/Buildings/gate/SkeletalMeshes/gate_PhysicsAsset]
+[2026.12.01-22.06.07:324][ 31]LogSavePackage: Moving output files for package: /Game/ASSETS/Buildings/gate/SkeletalMeshes/gate_PhysicsAsset
+[2026.12.01-22.06.07:324][ 31]LogSavePackage: Moving '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Saved/gate_PhysicsAsset09E166234ABF4EC81C9B9F95E8C3DE15.tmp' to '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Content/ASSETS/Buildings/gate/SkeletalMeshes/gate_PhysicsAsset.uasset'
+[2026.12.01-22.06.07:326][ 31]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/ASSETS/Buildings/gate/SkeletalMeshes/gate_Skeleton] ([1] browsable assets)...
+[2026.12.01-22.06.07:326][ 31]OBJ SavePackage: Finished generating thumbnails for package [/Game/ASSETS/Buildings/gate/SkeletalMeshes/gate_Skeleton]
+[2026.12.01-22.06.07:331][ 31]LogSavePackage: Moving output files for package: /Game/ASSETS/Buildings/gate/SkeletalMeshes/gate_Skeleton
+[2026.12.01-22.06.07:331][ 31]LogSavePackage: Moving '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Saved/gate_SkeletonFEDA8BA04CFAD0CAAED5E1B5F7C43BF1.tmp' to '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Content/ASSETS/Buildings/gate/SkeletalMeshes/gate_Skeleton.uasset'
+[2026.12.01-22.06.07:333][ 31]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/ASSETS/Buildings/metalfence_both_sides_topbar/StaticMeshes/metalfence_both_sides_topbar] ([1] browsable assets)...
+[2026.12.01-22.06.07:333][ 31]OBJ SavePackage: Finished generating thumbnails for package [/Game/ASSETS/Buildings/metalfence_both_sides_topbar/StaticMeshes/metalfence_both_sides_topbar]
+[2026.12.01-22.06.07:342][ 31]LogSavePackage: Moving output files for package: /Game/ASSETS/Buildings/metalfence_both_sides_topbar/StaticMeshes/metalfence_both_sides_topbar
+[2026.12.01-22.06.07:342][ 31]LogSavePackage: Moving '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Saved/metalfence_both_sides_topbar53F91BD24E414E8527DB2C8D9A093825.tmp' to '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Content/ASSETS/Buildings/metalfence_both_sides_topbar/StaticMeshes/metalfence_both_sides_topbar.uasset'
+[2026.12.01-22.06.07:343][ 31]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/ASSETS/Buildings/metalfence_one_side_topbar/StaticMeshes/metalfence_one_side_topbar] ([1] browsable assets)...
+[2026.12.01-22.06.07:343][ 31]OBJ SavePackage: Finished generating thumbnails for package [/Game/ASSETS/Buildings/metalfence_one_side_topbar/StaticMeshes/metalfence_one_side_topbar]
+[2026.12.01-22.06.07:351][ 31]LogSavePackage: Moving output files for package: /Game/ASSETS/Buildings/metalfence_one_side_topbar/StaticMeshes/metalfence_one_side_topbar
+[2026.12.01-22.06.07:351][ 31]LogSavePackage: Moving '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Saved/metalfence_one_side_topbar703FA6954D187FF89CF67EB61636A739.tmp' to '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Content/ASSETS/Buildings/metalfence_one_side_topbar/StaticMeshes/metalfence_one_side_topbar.uasset'
+[2026.12.01-22.06.07:352][ 31]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/ASSETS/Buildings/plackard_slab_full/StaticMeshes/plackard_slab_full] ([1] browsable assets)...
+[2026.12.01-22.06.07:352][ 31]OBJ SavePackage: Finished generating thumbnails for package [/Game/ASSETS/Buildings/plackard_slab_full/StaticMeshes/plackard_slab_full]
+[2026.12.01-22.06.07:360][ 31]LogSavePackage: Moving output files for package: /Game/ASSETS/Buildings/plackard_slab_full/StaticMeshes/plackard_slab_full
+[2026.12.01-22.06.07:360][ 31]LogSavePackage: Moving '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Saved/plackard_slab_fullB9FDAA2643EE38B5079668BA937D464B.tmp' to '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Content/ASSETS/Buildings/plackard_slab_full/StaticMeshes/plackard_slab_full.uasset'
+[2026.12.01-22.06.07:361][ 31]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/ASSETS/Buildings/plackard_slab_full/Textures/plackard_wall] ([1] browsable assets)...
+[2026.12.01-22.06.07:361][ 31]OBJ SavePackage: Finished generating thumbnails for package [/Game/ASSETS/Buildings/plackard_slab_full/Textures/plackard_wall]
+[2026.12.01-22.06.07:375][ 31]LogSavePackage: Moving output files for package: /Game/ASSETS/Buildings/plackard_slab_full/Textures/plackard_wall
+[2026.12.01-22.06.07:375][ 31]LogSavePackage: Moving '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Saved/plackard_wall619ECF504FBF6B23C04E9E8B4496C9F7.tmp' to '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Content/ASSETS/Buildings/plackard_slab_full/Textures/plackard_wall.uasset'
+[2026.12.01-22.06.07:376][ 31]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/ASSETS/Buildings/plaster_wall/StaticMeshes/plaster_wall] ([1] browsable assets)...
+[2026.12.01-22.06.07:376][ 31]OBJ SavePackage: Finished generating thumbnails for package [/Game/ASSETS/Buildings/plaster_wall/StaticMeshes/plaster_wall]
+[2026.12.01-22.06.07:384][ 31]LogSavePackage: Moving output files for package: /Game/ASSETS/Buildings/plaster_wall/StaticMeshes/plaster_wall
+[2026.12.01-22.06.07:384][ 31]LogSavePackage: Moving '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Saved/plaster_wall5EB13A3D47B6C49105A17B87F76DA77D.tmp' to '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Content/ASSETS/Buildings/plaster_wall/StaticMeshes/plaster_wall.uasset'
+[2026.12.01-22.06.07:386][ 31]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/ASSETS/Buildings/plaster_wall/Materials/roof_tiles] ([1] browsable assets)...
+[2026.12.01-22.06.07:386][ 31]OBJ SavePackage: Finished generating thumbnails for package [/Game/ASSETS/Buildings/plaster_wall/Materials/roof_tiles]
+[2026.12.01-22.06.07:393][ 31]LogSavePackage: Moving output files for package: /Game/ASSETS/Buildings/plaster_wall/Materials/roof_tiles
+[2026.12.01-22.06.07:393][ 31]LogSavePackage: Moving '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Saved/roof_tilesB464888B4D18D341181BDC9491E159B4.tmp' to '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Content/ASSETS/Buildings/plaster_wall/Materials/roof_tiles.uasset'
+[2026.12.01-22.06.07:395][ 31]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/ASSETS/Buildings/plaster_wall/Textures/rooftiles2] ([1] browsable assets)...
+[2026.12.01-22.06.07:395][ 31]OBJ SavePackage: Finished generating thumbnails for package [/Game/ASSETS/Buildings/plaster_wall/Textures/rooftiles2]
+[2026.12.01-22.06.07:402][ 31]LogSavePackage: Moving output files for package: /Game/ASSETS/Buildings/plaster_wall/Textures/rooftiles2
+[2026.12.01-22.06.07:402][ 31]LogSavePackage: Moving '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Saved/rooftiles21B871B8446C15EFF15B6BE9802183B46.tmp' to '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Content/ASSETS/Buildings/plaster_wall/Textures/rooftiles2.uasset'
+[2026.12.01-22.06.07:404][ 31]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/ASSETS/Buildings/gate/Materials/rusted_pipe] ([1] browsable assets)...
+[2026.12.01-22.06.07:404][ 31]OBJ SavePackage: Finished generating thumbnails for package [/Game/ASSETS/Buildings/gate/Materials/rusted_pipe]
+[2026.12.01-22.06.07:412][ 31]LogSavePackage: Moving output files for package: /Game/ASSETS/Buildings/gate/Materials/rusted_pipe
+[2026.12.01-22.06.07:412][ 31]LogSavePackage: Moving '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Saved/rusted_pipe634FD8684FBA195E5755228E2D306371.tmp' to '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Content/ASSETS/Buildings/gate/Materials/rusted_pipe.uasset'
+[2026.12.01-22.06.07:413][ 31]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/ASSETS/Buildings/metalfence_both_sides_topbar/Materials/rusted_pipe] ([1] browsable assets)...
+[2026.12.01-22.06.07:413][ 31]OBJ SavePackage: Finished generating thumbnails for package [/Game/ASSETS/Buildings/metalfence_both_sides_topbar/Materials/rusted_pipe]
+[2026.12.01-22.06.07:422][ 31]LogSavePackage: Moving output files for package: /Game/ASSETS/Buildings/metalfence_both_sides_topbar/Materials/rusted_pipe
+[2026.12.01-22.06.07:422][ 31]LogSavePackage: Moving '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Saved/rusted_pipe0342574D4A364960A32AC9A9DF179C3C.tmp' to '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Content/ASSETS/Buildings/metalfence_both_sides_topbar/Materials/rusted_pipe.uasset'
+[2026.12.01-22.06.07:423][ 31]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/ASSETS/Buildings/metalfence_one_side_topbar/Materials/rusted_pipe] ([1] browsable assets)...
+[2026.12.01-22.06.07:423][ 31]OBJ SavePackage: Finished generating thumbnails for package [/Game/ASSETS/Buildings/metalfence_one_side_topbar/Materials/rusted_pipe]
+[2026.12.01-22.06.07:431][ 31]LogSavePackage: Moving output files for package: /Game/ASSETS/Buildings/metalfence_one_side_topbar/Materials/rusted_pipe
+[2026.12.01-22.06.07:431][ 31]LogSavePackage: Moving '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Saved/rusted_pipe787725DB4DEBBD953FBB02B7E90DD7BB.tmp' to '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Content/ASSETS/Buildings/metalfence_one_side_topbar/Materials/rusted_pipe.uasset'
+[2026.12.01-22.06.07:432][ 31]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/ASSETS/Buildings/plaster_wall/Textures/sctucco] ([1] browsable assets)...
+[2026.12.01-22.06.07:432][ 31]OBJ SavePackage: Finished generating thumbnails for package [/Game/ASSETS/Buildings/plaster_wall/Textures/sctucco]
+[2026.12.01-22.06.07:440][ 31]LogSavePackage: Moving output files for package: /Game/ASSETS/Buildings/plaster_wall/Textures/sctucco
+[2026.12.01-22.06.07:440][ 31]LogSavePackage: Moving '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Saved/sctuccoE92054F4423342D602EF9D938DB251CC.tmp' to '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Content/ASSETS/Buildings/plaster_wall/Textures/sctucco.uasset'
+[2026.12.01-22.06.07:441][ 31]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/ASSETS/Buildings/drystone_column/Materials/stone_wall] ([1] browsable assets)...
+[2026.12.01-22.06.07:441][ 31]OBJ SavePackage: Finished generating thumbnails for package [/Game/ASSETS/Buildings/drystone_column/Materials/stone_wall]
+[2026.12.01-22.06.07:448][ 31]LogSavePackage: Moving output files for package: /Game/ASSETS/Buildings/drystone_column/Materials/stone_wall
+[2026.12.01-22.06.07:448][ 31]LogSavePackage: Moving '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Saved/stone_wallF16A97C34E30F260C51B9E95E35D9A05.tmp' to '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Content/ASSETS/Buildings/drystone_column/Materials/stone_wall.uasset'
+[2026.12.01-22.06.07:450][ 31]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/ASSETS/Buildings/drystone_column/Textures/stonewall] ([1] browsable assets)...
+[2026.12.01-22.06.07:450][ 31]OBJ SavePackage: Finished generating thumbnails for package [/Game/ASSETS/Buildings/drystone_column/Textures/stonewall]
+[2026.12.01-22.06.07:456][ 31]LogSavePackage: Moving output files for package: /Game/ASSETS/Buildings/drystone_column/Textures/stonewall
+[2026.12.01-22.06.07:456][ 31]LogSavePackage: Moving '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Saved/stonewall0FFBCB3C4E21E292AAA1ECA72C09F4B2.tmp' to '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Content/ASSETS/Buildings/drystone_column/Textures/stonewall.uasset'
+[2026.12.01-22.06.07:465][ 31]LogFileHelpers: InternalPromptForCheckoutAndSave took 471.192 ms (total: 1.27 sec)
+[2026.12.01-22.06.07:490][ 31]LogStall: Shutdown...
+[2026.12.01-22.06.07:490][ 31]LogStall: Shutdown complete.
+[2026.12.01-22.06.07:519][ 31]LogSlate: Window 'JV1_TP2_Gabarit - Unreal Editor' being destroyed
+[2026.12.01-22.06.07:598][ 31]LogContentValidation: Display: Starting to validate 45 assets
+[2026.12.01-22.06.07:598][ 31]LogContentValidation: Enabled validators:
+[2026.12.01-22.06.07:598][ 31]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.01-22.06.07:598][ 31]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.01-22.06.07:598][ 31]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.01-22.06.07:598][ 31]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.01-22.06.07:598][ 31]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.01-22.06.07:598][ 31]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.01-22.06.07:598][ 31]AssetCheck: /InterchangeAssets/gltf/M_Default Validation de la ressource
+[2026.12.01-22.06.07:599][ 31]AssetCheck: /Game/ASSETS/Buildings/plackard_slab_full/Materials/Plackard_wall Validation de la ressource
+[2026.12.01-22.06.07:599][ 31]AssetCheck: /Game/ASSETS/Buildings/plaster_wall/Materials/Stucco Validation de la ressource
+[2026.12.01-22.06.07:599][ 31]AssetCheck: /Game/ASSETS/Buildings/gate/Textures/TexturesCom_MetalVarious0026_1_seamless_S Validation de la ressource
+[2026.12.01-22.06.07:599][ 31]AssetCheck: /Game/ASSETS/Buildings/metalfence_both_sides_topbar/Textures/TexturesCom_MetalVarious0026_1_seamless_S Validation de la ressource
+[2026.12.01-22.06.07:599][ 31]AssetCheck: /Game/ASSETS/Buildings/metalfence_one_side_topbar/Textures/TexturesCom_MetalVarious0026_1_seamless_S Validation de la ressource
+[2026.12.01-22.06.07:599][ 31]AssetCheck: /Game/ASSETS/Buildings/gate/Textures/TexturesCom_Metal_PipeRusted2_1_82x0_47_512_albedo Validation de la ressource
+[2026.12.01-22.06.07:599][ 31]AssetCheck: /Game/ASSETS/Buildings/metalfence_both_sides_topbar/Textures/TexturesCom_Metal_PipeRusted2_1_82x0_47_512_albedo Validation de la ressource
+[2026.12.01-22.06.07:599][ 31]AssetCheck: /Game/ASSETS/Buildings/metalfence_one_side_topbar/Textures/TexturesCom_Metal_PipeRusted2_1_82x0_47_512_albedo Validation de la ressource
+[2026.12.01-22.06.07:599][ 31]AssetCheck: /Game/ASSETS/Buildings/brick_wall/Materials/brick Validation de la ressource
+[2026.12.01-22.06.07:599][ 31]AssetCheck: /Game/ASSETS/Buildings/brick_wall_one_overhang/Materials/brick Validation de la ressource
+[2026.12.01-22.06.07:599][ 31]AssetCheck: /Game/ASSETS/brick_Wall_corner/Materials/brick Validation de la ressource
+[2026.12.01-22.06.07:599][ 31]AssetCheck: /Game/ASSETS/brick_Wall_corner/StaticMeshes/brick_Wall_corner Validation de la ressource
+[2026.12.01-22.06.07:600][ 31]AssetCheck: /Game/ASSETS/Buildings/brick_wall/StaticMeshes/brick_wall Validation de la ressource
+[2026.12.01-22.06.07:600][ 31]AssetCheck: /Game/ASSETS/Buildings/brick_wall/Textures/brick_wall Validation de la ressource
+[2026.12.01-22.06.07:600][ 31]AssetCheck: /Game/ASSETS/Buildings/brick_wall_one_overhang/Textures/brick_wall Validation de la ressource
+[2026.12.01-22.06.07:600][ 31]AssetCheck: /Game/ASSETS/brick_Wall_corner/Textures/brick_wall Validation de la ressource
+[2026.12.01-22.06.07:600][ 31]AssetCheck: /Game/ASSETS/Buildings/brick_wall_one_overhang/StaticMeshes/brick_wall_one_overhang Validation de la ressource
+[2026.12.01-22.06.07:600][ 31]AssetCheck: /Game/ASSETS/Buildings/brick_wall/Materials/concrete Validation de la ressource
+[2026.12.01-22.06.07:600][ 31]AssetCheck: /Game/ASSETS/Buildings/brick_wall_one_overhang/Materials/concrete Validation de la ressource
+[2026.12.01-22.06.07:600][ 31]AssetCheck: /Game/ASSETS/brick_Wall_corner/Materials/concrete Validation de la ressource
+[2026.12.01-22.06.07:600][ 31]AssetCheck: /Game/ASSETS/Buildings/brick_wall/Textures/concrete_bare Validation de la ressource
+[2026.12.01-22.06.07:600][ 31]AssetCheck: /Game/ASSETS/Buildings/brick_wall_one_overhang/Textures/concrete_bare Validation de la ressource
+[2026.12.01-22.06.07:600][ 31]AssetCheck: /Game/ASSETS/brick_Wall_corner/Textures/concrete_bare Validation de la ressource
+[2026.12.01-22.06.07:600][ 31]AssetCheck: /Game/ASSETS/Buildings/drystone_column/StaticMeshes/drystone_column Validation de la ressource
+[2026.12.01-22.06.07:600][ 31]AssetCheck: /Game/ASSETS/Buildings/gate/Materials/fence Validation de la ressource
+[2026.12.01-22.06.07:600][ 31]AssetCheck: /Game/ASSETS/Buildings/metalfence_both_sides_topbar/Materials/fence Validation de la ressource
+[2026.12.01-22.06.07:600][ 31]AssetCheck: /Game/ASSETS/Buildings/metalfence_one_side_topbar/Materials/fence Validation de la ressource
+[2026.12.01-22.06.07:600][ 31]AssetCheck: /Game/ASSETS/Buildings/gate/SkeletalMeshes/gate Validation de la ressource
+[2026.12.01-22.06.07:600][ 31]AssetCheck: /Game/ASSETS/Buildings/gate/SkeletalMeshes/gate_Anim Validation de la ressource
+[2026.12.01-22.06.07:600][ 31]AssetCheck: /Game/ASSETS/Buildings/gate/SkeletalMeshes/gate_PhysicsAsset Validation de la ressource
+[2026.12.01-22.06.07:600][ 31]AssetCheck: /Game/ASSETS/Buildings/gate/SkeletalMeshes/gate_Skeleton Validation de la ressource
+[2026.12.01-22.06.07:600][ 31]AssetCheck: /Game/ASSETS/Buildings/metalfence_both_sides_topbar/StaticMeshes/metalfence_both_sides_topbar Validation de la ressource
+[2026.12.01-22.06.07:600][ 31]AssetCheck: /Game/ASSETS/Buildings/metalfence_one_side_topbar/StaticMeshes/metalfence_one_side_topbar Validation de la ressource
+[2026.12.01-22.06.07:600][ 31]AssetCheck: /Game/ASSETS/Buildings/plackard_slab_full/StaticMeshes/plackard_slab_full Validation de la ressource
+[2026.12.01-22.06.07:600][ 31]AssetCheck: /Game/ASSETS/Buildings/plackard_slab_full/Textures/plackard_wall Validation de la ressource
+[2026.12.01-22.06.07:600][ 31]AssetCheck: /Game/ASSETS/Buildings/plaster_wall/StaticMeshes/plaster_wall Validation de la ressource
+[2026.12.01-22.06.07:600][ 31]AssetCheck: /Game/ASSETS/Buildings/plaster_wall/Materials/roof_tiles Validation de la ressource
+[2026.12.01-22.06.07:600][ 31]AssetCheck: /Game/ASSETS/Buildings/plaster_wall/Textures/rooftiles2 Validation de la ressource
+[2026.12.01-22.06.07:600][ 31]AssetCheck: /Game/ASSETS/Buildings/gate/Materials/rusted_pipe Validation de la ressource
+[2026.12.01-22.06.07:600][ 31]AssetCheck: /Game/ASSETS/Buildings/metalfence_both_sides_topbar/Materials/rusted_pipe Validation de la ressource
+[2026.12.01-22.06.07:600][ 31]AssetCheck: /Game/ASSETS/Buildings/metalfence_one_side_topbar/Materials/rusted_pipe Validation de la ressource
+[2026.12.01-22.06.07:600][ 31]AssetCheck: /Game/ASSETS/Buildings/plaster_wall/Textures/sctucco Validation de la ressource
+[2026.12.01-22.06.07:600][ 31]AssetCheck: /Game/ASSETS/Buildings/drystone_column/Materials/stone_wall Validation de la ressource
+[2026.12.01-22.06.07:600][ 31]AssetCheck: /Game/ASSETS/Buildings/drystone_column/Textures/stonewall Validation de la ressource
+[2026.12.01-22.06.07:602][ 31]Cmd: QUIT_EDITOR
+[2026.12.01-22.06.07:602][ 31]LogCore: Engine exit requested (reason: UUnrealEdEngine::CloseEditor())
+[2026.12.01-22.06.07:603][ 31]LogSourceControl: Display: Uncontrolled Changelist persistency file saved ../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Saved/SourceControl/UncontrolledChangelists.json
+[2026.12.01-22.06.07:606][ 32]LogCore: Engine exit requested (reason: EngineExit() was called; note: exit was already requested)
+[2026.12.01-22.06.07:606][ 32]LogStaticMesh: Abandoning remaining async distance field tasks for shutdown
+[2026.12.01-22.06.07:606][ 32]LogStaticMesh: Abandoning remaining async card representation tasks for shutdown
+[2026.12.01-22.06.07:609][ 32]LogWorld: UWorld::CleanupWorld for LVL_TP2, bSessionEnded=true, bCleanupResources=true
+[2026.12.01-22.06.07:609][ 32]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.01-22.06.07:615][ 32]LogStylusInput: Shutting down StylusInput subsystem.
+[2026.12.01-22.06.07:615][ 32]LogTedsSettings: UTedsSettingsEditorSubsystem::Deinitialize
+[2026.12.01-22.06.07:615][ 32]LogLevelSequenceEditor: LevelSequenceEditor subsystem deinitialized.
+[2026.12.01-22.06.07:641][ 32]LogWorld: UWorld::CleanupWorld for World_4, bSessionEnded=true, bCleanupResources=true
+[2026.12.01-22.06.07:641][ 32]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.01-22.06.07:641][ 32]LogWorld: UWorld::CleanupWorld for World_3, bSessionEnded=true, bCleanupResources=true
+[2026.12.01-22.06.07:641][ 32]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.01-22.06.07:641][ 32]LogWorld: UWorld::CleanupWorld for World_1, bSessionEnded=true, bCleanupResources=true
+[2026.12.01-22.06.07:641][ 32]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.01-22.06.07:641][ 32]LogWorld: UWorld::CleanupWorld for World_0, bSessionEnded=true, bCleanupResources=true
+[2026.12.01-22.06.07:641][ 32]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.01-22.06.07:641][ 32]LogWorld: UWorld::CleanupWorld for World_5, bSessionEnded=true, bCleanupResources=true
+[2026.12.01-22.06.07:641][ 32]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.01-22.06.07:641][ 32]LogWorld: UWorld::CleanupWorld for World_6, bSessionEnded=true, bCleanupResources=true
+[2026.12.01-22.06.07:641][ 32]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.01-22.06.07:641][ 32]LogRuntimeTelemetry: Recording EnginePreExit events
+[2026.12.01-22.06.07:643][ 32]LogStudioTelemetry: Ended StudioTelemetry Session
+[2026.12.01-22.06.07:658][ 32]LogAnalytics: Display: [UEEditor.Rocket.Release] AnalyticsET::EndSession
+[2026.12.01-22.06.08:662][ 32]LogAudio: Display: Beginning Audio Device Manager Shutdown (Module: AudioMixerXAudio2)...
+[2026.12.01-22.06.08:662][ 32]LogAudio: Display: Destroying 1 Remaining Audio Device(s)...
+[2026.12.01-22.06.08:662][ 32]LogAudio: Display: Audio Device unregistered from world 'LVL_TP2'.
+[2026.12.01-22.06.08:662][ 32]LogAudio: Display: Shutting down audio device while 1 references to it are still alive. For more information, compile with INSTRUMENT_AUDIODEVICE_HANDLES.
+[2026.12.01-22.06.08:662][ 32]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=1, StreamState=4
+[2026.12.01-22.06.08:665][ 32]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=1, StreamState=2
+[2026.12.01-22.06.08:671][ 32]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID -1
+[2026.12.01-22.06.08:671][ 32]LogAudio: Display: Audio Device Manager Shutdown
+[2026.12.01-22.06.08:678][ 32]LogSlate: Slate User Destroyed.  User Index 0, Is Virtual User: 0
+[2026.12.01-22.06.08:680][ 32]LogExit: Preparing to exit.
+[2026.12.01-22.06.08:715][ 32]LogUObjectHash: Compacting FUObjectHashTables data took   0.61ms
+[2026.12.01-22.06.09:263][ 32]LogEditorDataStorage: Deinitializing
+[2026.12.01-22.06.09:337][ 32]LogDemo: Cleaned up 0 splitscreen connections, owner deletion: enabled
+[2026.12.01-22.06.09:365][ 32]LogExit: Editor shut down
+[2026.12.01-22.06.09:367][ 32]LogExit: Transaction tracking system shut down
+[2026.12.01-22.06.09:484][ 32]LogExit: Object subsystem successfully closed.
+[2026.12.01-22.06.09:551][ 32]LogShaderCompilers: Display: Shaders left to compile 0
+[2026.12.01-22.06.09:650][ 32]LogMemoryProfiler: Shutdown
+[2026.12.01-22.06.09:650][ 32]LogNetworkingProfiler: Shutdown
+[2026.12.01-22.06.09:650][ 32]LoadingProfiler: Shutdown
+[2026.12.01-22.06.09:650][ 32]LogTimingProfiler: Shutdown
+[2026.12.01-22.06.09:650][ 32]LogChaosVDEditor: [FChaosVDExtensionsManager::UnRegisterExtension] UnRegistering CVD Extension [FChaosVDGenericDebugDrawExtension] ...
+[2026.12.01-22.06.09:650][ 32]LogChaosVDEditor: [FChaosVDExtensionsManager::UnRegisterExtension] UnRegistering CVD Extension [FChaosVDAccelerationStructuresExtension] ...
+[2026.12.01-22.06.09:929][ 32]LogChaosDD: Chaos Debug Draw Shutdown
+[2026.12.01-22.06.09:936][ 32]LogNFORDenoise: NFORDenoise function shutting down
+[2026.12.01-22.06.09:991][ 32]LogHttp: Warning: [FHttpManager::Shutdown] Unbinding delegates for 1 outstanding Http Requests:
+[2026.12.01-22.06.09:991][ 32]LogHttp: Warning: 	verb=[POST] url=[https://datarouter.ol.epicgames.com/datarouter/api/v1/public/data?SessionID=%7BCEA69B20-495F-6434-27CE-81A91E497AD0%7D&AppID=UEEditor.Rocket.Release&AppVersion=5.6.1-44394996%2B%2B%2BUE5%2BRelease-5.6&UserID=613899e4075f413da3d689ddb2d441f2%7C9def055ea9144120a1771bdfdf5e59ee%7C72de485c-5c2e-4bc9-a99a-7edb3d0ec2ce&AppEnvironment=datacollector-binary&UploadType=eteventstream] refs=[2] status=Processing
+[2026.12.01-22.06.10:522][ 32]LogEOSShared: FEOSSDKManager::Shutdown EOS_Shutdown Result=[EOS_Success]
+[2026.12.01-22.06.10:522][ 32]RenderDocPlugin: plugin has been unloaded.
+[2026.12.01-22.06.10:523][ 32]LogXGEController: Cleaning working directory: C:/Users/6383488/AppData/Local/Temp/UnrealXGEWorkingDir/
+[2026.12.01-22.06.10:525][ 32]LogIris: FNetObjectFactoryRegistry::UnregisterFactory is unregistering factory: None name: NetActorFactory id: 0
+[2026.12.01-22.06.10:525][ 32]LogIris: FNetObjectFactoryRegistry::UnregisterFactory is unregistering factory: None name: NetSubObjectFactory id: 1
+[2026.12.01-22.06.10:525][ 32]LogPakFile: Destroying PakPlatformFile
+[2026.12.01-22.06.11:272][ 32]LogD3D12RHI: ~FD3D12DynamicRHI
+[2026.12.01-22.06.11:332][ 32]LogExit: Exiting.
+[2026.12.01-22.06.11:361][ 32]Log file closed, 12/01/26 17:06:11
