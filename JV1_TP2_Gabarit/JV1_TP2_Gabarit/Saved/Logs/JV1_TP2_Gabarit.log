@@ -14498,3 +14498,162 @@ LogConfig: Set CVar [[r.VRS.ContrastAdaptiveShading:1]]
 [2026.12.12-00.47.15:747][395]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 5209.736328
 [2026.12.12-00.47.16:182][402]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
 [2026.12.12-00.47.16:182][402]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 5210.155273, Update Interval: 322.335876
+[2026.12.12-00.47.29:740][756]LogSlate: Window 'WB_HUD_Principal' being destroyed
+[2026.12.12-00.47.29:751][756]LogSlate: Window 'WB_HUD_Principal' being destroyed
+[2026.12.12-00.47.29:792][756]LogActorComponent: UnregisterComponent: (/Engine/Transient.EditorFloorComp) Not registered. Aborting.
+[2026.12.12-00.47.29:792][756]LogWorld: UWorld::CleanupWorld for World_22, bSessionEnded=true, bCleanupResources=true
+[2026.12.12-00.47.29:792][756]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.12-00.47.29:883][756]LogActorComponent: UnregisterComponent: (/Engine/Transient.EditorFloorComp) Not registered. Aborting.
+[2026.12.12-00.47.29:883][756]LogWorld: UWorld::CleanupWorld for World_25, bSessionEnded=true, bCleanupResources=true
+[2026.12.12-00.47.29:883][756]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.12-00.47.29:973][756]LogWorld: UWorld::CleanupWorld for World_31, bSessionEnded=true, bCleanupResources=true
+[2026.12.12-00.47.29:973][756]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.12-00.47.29:980][756]LogWorld: UWorld::CleanupWorld for World_30, bSessionEnded=true, bCleanupResources=true
+[2026.12.12-00.47.29:980][756]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.12-00.47.30:018][756]LogWorld: UWorld::CleanupWorld for World_42, bSessionEnded=true, bCleanupResources=true
+[2026.12.12-00.47.30:018][756]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.12-00.47.30:069][756]LogWorld: UWorld::CleanupWorld for World_45, bSessionEnded=true, bCleanupResources=true
+[2026.12.12-00.47.30:069][756]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.12-00.47.30:076][756]LogWorld: UWorld::CleanupWorld for World_44, bSessionEnded=true, bCleanupResources=true
+[2026.12.12-00.47.30:076][756]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.12-00.47.30:141][756]LogUObjectHash: Compacting FUObjectHashTables data took   1.15ms
+[2026.12.12-00.47.30:414][780]LogUObjectHash: Compacting FUObjectHashTables data took   1.36ms
+[2026.12.12-00.47.31:386][780]LogSlate: Window 'Save Content' being destroyed
+[2026.12.12-00.47.31:399][780]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.12-00.47.31:436][780]OBJ SavePackage: Generating thumbnails for [2] asset(s) in package [/Game/_TP2/UI/WB_HUD_Principal] ([2] browsable assets)...
+[2026.12.12-00.47.31:438][780]OBJ SavePackage:     Rendered thumbnail for [WidgetBlueprint /Game/_TP2/UI/WB_HUD_Principal.WB_HUD_Principal]
+[2026.12.12-00.47.31:438][780]OBJ SavePackage: Finished generating thumbnails for package [/Game/_TP2/UI/WB_HUD_Principal]
+[2026.12.12-00.47.31:448][780]LogSavePackage: Moving output files for package: /Game/_TP2/UI/WB_HUD_Principal
+[2026.12.12-00.47.31:448][780]LogSavePackage: Moving '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Saved/WB_HUD_PrincipalD6613C72428277CBECC3989DF21D0764.tmp' to '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Content/_TP2/UI/WB_HUD_Principal.uasset'
+[2026.12.12-00.47.31:450][780]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/door/code_box_Blueprint] ([2] browsable assets)...
+[2026.12.12-00.47.31:450][780]OBJ SavePackage: Finished generating thumbnails for package [/Game/door/code_box_Blueprint]
+[2026.12.12-00.47.31:458][780]LogSavePackage: Moving output files for package: /Game/door/code_box_Blueprint
+[2026.12.12-00.47.31:458][780]LogSavePackage: Moving '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Saved/code_box_Blueprint3027A47C44C8DC78F6043DA0F474C68F.tmp' to '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Content/door/code_box_Blueprint.uasset'
+[2026.12.12-00.47.31:461][780]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/door/computer_keyboard_Blueprint] ([2] browsable assets)...
+[2026.12.12-00.47.31:461][780]OBJ SavePackage: Finished generating thumbnails for package [/Game/door/computer_keyboard_Blueprint]
+[2026.12.12-00.47.31:471][780]LogSavePackage: Moving output files for package: /Game/door/computer_keyboard_Blueprint
+[2026.12.12-00.47.31:471][780]LogSavePackage: Moving '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Saved/computer_keyboard_Blueprint0836AE794C17D69F649F7E957D5EFAC0.tmp' to '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Content/door/computer_keyboard_Blueprint.uasset'
+[2026.12.12-00.47.31:474][780]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/door/door_bp] ([2] browsable assets)...
+[2026.12.12-00.47.31:474][780]OBJ SavePackage: Finished generating thumbnails for package [/Game/door/door_bp]
+[2026.12.12-00.47.31:474][780]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/door/door_bp" FILE="../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Content/door/door_bp.uasset" SILENT=true
+[2026.12.12-00.47.31:480][780]LogSavePackage: Moving output files for package: /Game/door/door_bp
+[2026.12.12-00.47.31:481][780]LogSavePackage: Moving '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Saved/door_bp67525A9F4A0B0BA169244D911206ACA3.tmp' to '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Content/door/door_bp.uasset'
+[2026.12.12-00.47.31:483][780]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/ASSETS/Buildings/gate/SkeletalMeshes/gate_Skeleton_AnimBlueprint] ([2] browsable assets)...
+[2026.12.12-00.47.31:483][780]OBJ SavePackage: Finished generating thumbnails for package [/Game/ASSETS/Buildings/gate/SkeletalMeshes/gate_Skeleton_AnimBlueprint]
+[2026.12.12-00.47.31:493][780]LogSavePackage: Moving output files for package: /Game/ASSETS/Buildings/gate/SkeletalMeshes/gate_Skeleton_AnimBlueprint
+[2026.12.12-00.47.31:493][780]LogSavePackage: Moving '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Saved/gate_Skeleton_AnimBlueprint89EAF36E45C804D86855EAB06FA24708.tmp' to '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Content/ASSETS/Buildings/gate/SkeletalMeshes/gate_Skeleton_AnimBlueprint.uasset'
+[2026.12.12-00.47.31:498][780]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/ASSETS/Buildings/gate/SkeletalMeshes/gate_Skeleton_PoseAsset] ([1] browsable assets)...
+[2026.12.12-00.47.31:498][780]OBJ SavePackage: Finished generating thumbnails for package [/Game/ASSETS/Buildings/gate/SkeletalMeshes/gate_Skeleton_PoseAsset]
+[2026.12.12-00.47.31:504][780]LogSavePackage: Moving output files for package: /Game/ASSETS/Buildings/gate/SkeletalMeshes/gate_Skeleton_PoseAsset
+[2026.12.12-00.47.31:504][780]LogSavePackage: Moving '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Saved/gate_Skeleton_PoseAssetCAFB87A140DD28E5AD44C0B51A2B1825.tmp' to '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Content/ASSETS/Buildings/gate/SkeletalMeshes/gate_Skeleton_PoseAsset.uasset'
+[2026.12.12-00.47.31:505][780]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/hammer] ([1] browsable assets)...
+[2026.12.12-00.47.31:505][780]OBJ SavePackage: Finished generating thumbnails for package [/Game/hammer]
+[2026.12.12-00.47.31:505][780]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/hammer" FILE="../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Content/hammer.uasset" SILENT=true
+[2026.12.12-00.47.31:513][780]LogSavePackage: Moving output files for package: /Game/hammer
+[2026.12.12-00.47.31:513][780]LogSavePackage: Moving '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Saved/hammerFC1DA360408FF7EF2F7558ADCCD3F18E.tmp' to '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Content/hammer.uasset'
+[2026.12.12-00.47.31:515][780]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/ASSETS/texture/low_wooden_wall_Mat] ([1] browsable assets)...
+[2026.12.12-00.47.31:515][780]OBJ SavePackage: Finished generating thumbnails for package [/Game/ASSETS/texture/low_wooden_wall_Mat]
+[2026.12.12-00.47.31:522][780]LogSavePackage: Moving output files for package: /Game/ASSETS/texture/low_wooden_wall_Mat
+[2026.12.12-00.47.31:522][780]LogSavePackage: Moving '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Saved/low_wooden_wall_Mat5780B8A54A4BC07D22AA53B087A7E4A8.tmp' to '../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Content/ASSETS/texture/low_wooden_wall_Mat.uasset'
+[2026.12.12-00.47.31:533][780]LogFileHelpers: InternalPromptForCheckoutAndSave took 134.331 ms (total: 2.39 sec)
+[2026.12.12-00.47.31:564][780]LogStall: Shutdown...
+[2026.12.12-00.47.31:564][780]LogStall: Shutdown complete.
+[2026.12.12-00.47.31:593][780]LogSlate: Window 'Message Log' being destroyed
+[2026.12.12-00.47.31:597][780]LogSlate: Window 'JV1_TP2_Gabarit - Unreal Editor' being destroyed
+[2026.12.12-00.47.31:988][780]LogContentValidation: Display: Starting to validate 8 assets
+[2026.12.12-00.47.31:988][780]LogContentValidation: Enabled validators:
+[2026.12.12-00.47.31:988][780]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.12-00.47.31:988][780]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.12-00.47.31:988][780]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.12-00.47.31:988][780]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.12-00.47.31:988][780]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.12-00.47.31:988][780]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.12-00.47.31:989][780]AssetCheck: /Game/_TP2/UI/WB_HUD_Principal Validating asset
+[2026.12.12-00.47.31:989][780]AssetCheck: /Game/door/code_box_Blueprint Validating asset
+[2026.12.12-00.47.31:989][780]AssetCheck: /Game/door/computer_keyboard_Blueprint Validating asset
+[2026.12.12-00.47.31:989][780]AssetCheck: /Game/door/door_bp Validating asset
+[2026.12.12-00.47.31:989][780]AssetCheck: /Game/ASSETS/Buildings/gate/SkeletalMeshes/gate_Skeleton_AnimBlueprint Validating asset
+[2026.12.12-00.47.31:989][780]AssetCheck: /Game/ASSETS/Buildings/gate/SkeletalMeshes/gate_Skeleton_PoseAsset Validating asset
+[2026.12.12-00.47.31:989][780]AssetCheck: /Game/hammer Validating asset
+[2026.12.12-00.47.31:989][780]AssetCheck: /Game/ASSETS/texture/low_wooden_wall_Mat Validating asset
+[2026.12.12-00.47.31:992][780]Cmd: QUIT_EDITOR
+[2026.12.12-00.47.31:992][780]LogCore: Engine exit requested (reason: UUnrealEdEngine::CloseEditor())
+[2026.12.12-00.47.31:994][780]LogSourceControl: Display: Uncontrolled Changelist persistency file saved ../../../../../../Users/6383488/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Saved/SourceControl/UncontrolledChangelists.json
+[2026.12.12-00.47.31:999][781]LogCore: Engine exit requested (reason: EngineExit() was called; note: exit was already requested)
+[2026.12.12-00.47.31:999][781]LogStaticMesh: Abandoning remaining async distance field tasks for shutdown
+[2026.12.12-00.47.31:999][781]LogStaticMesh: Abandoning remaining async card representation tasks for shutdown
+[2026.12.12-00.47.32:004][781]LogWorld: UWorld::CleanupWorld for LVL_TP2, bSessionEnded=true, bCleanupResources=true
+[2026.12.12-00.47.32:004][781]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.12-00.47.32:017][781]LogStylusInput: Shutting down StylusInput subsystem.
+[2026.12.12-00.47.32:017][781]LogTedsSettings: UTedsSettingsEditorSubsystem::Deinitialize
+[2026.12.12-00.47.32:019][781]LogLevelSequenceEditor: LevelSequenceEditor subsystem deinitialized.
+[2026.12.12-00.47.32:037][781]LogWorld: UWorld::CleanupWorld for World_27, bSessionEnded=true, bCleanupResources=true
+[2026.12.12-00.47.32:037][781]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.12-00.47.32:040][781]LogWorld: UWorld::CleanupWorld for World_24, bSessionEnded=true, bCleanupResources=true
+[2026.12.12-00.47.32:040][781]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.12-00.47.32:044][781]LogWorld: UWorld::CleanupWorld for World_23, bSessionEnded=true, bCleanupResources=true
+[2026.12.12-00.47.32:044][781]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.12-00.47.32:047][781]LogWorld: UWorld::CleanupWorld for World_29, bSessionEnded=true, bCleanupResources=true
+[2026.12.12-00.47.32:047][781]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.12-00.47.32:050][781]LogWorld: UWorld::CleanupWorld for World_18, bSessionEnded=true, bCleanupResources=true
+[2026.12.12-00.47.32:050][781]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.12-00.47.32:054][781]LogWorld: UWorld::CleanupWorld for World_4, bSessionEnded=true, bCleanupResources=true
+[2026.12.12-00.47.32:054][781]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.12-00.47.32:058][781]LogWorld: UWorld::CleanupWorld for World_3, bSessionEnded=true, bCleanupResources=true
+[2026.12.12-00.47.32:058][781]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.12-00.47.32:061][781]LogWorld: UWorld::CleanupWorld for World_5, bSessionEnded=true, bCleanupResources=true
+[2026.12.12-00.47.32:061][781]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.12-00.47.32:064][781]LogWorld: UWorld::CleanupWorld for World_1, bSessionEnded=true, bCleanupResources=true
+[2026.12.12-00.47.32:064][781]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.12-00.47.32:067][781]LogWorld: UWorld::CleanupWorld for World_0, bSessionEnded=true, bCleanupResources=true
+[2026.12.12-00.47.32:067][781]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.12-00.47.32:072][781]LogWorld: UWorld::CleanupWorld for World_26, bSessionEnded=true, bCleanupResources=true
+[2026.12.12-00.47.32:072][781]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.12-00.47.32:078][781]LogRuntimeTelemetry: Recording EnginePreExit events
+[2026.12.12-00.47.32:078][781]LogStudioTelemetry: Ended StudioTelemetry Session
+[2026.12.12-00.47.32:085][781]LogAnalytics: Display: [UEEditor.Rocket.Release] AnalyticsET::EndSession
+[2026.12.12-00.47.32:820][781]LogAudio: Display: Beginning Audio Device Manager Shutdown (Module: AudioMixerXAudio2)...
+[2026.12.12-00.47.32:820][781]LogAudio: Display: Destroying 1 Remaining Audio Device(s)...
+[2026.12.12-00.47.32:820][781]LogAudio: Display: Audio Device unregistered from world 'LVL_TP2'.
+[2026.12.12-00.47.32:820][781]LogAudio: Display: Shutting down audio device while 1 references to it are still alive. For more information, compile with INSTRUMENT_AUDIODEVICE_HANDLES.
+[2026.12.12-00.47.32:820][781]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=1, StreamState=4
+[2026.12.12-00.47.32:823][781]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=1, StreamState=2
+[2026.12.12-00.47.32:841][781]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID -1
+[2026.12.12-00.47.32:841][781]LogAudio: Display: Audio Device Manager Shutdown
+[2026.12.12-00.47.32:842][781]LogWindowsTextInputMethodSystem: Activated input method: Français (Canada) - (Keyboard).
+[2026.12.12-00.47.32:845][781]LogSlate: Slate User Destroyed.  User Index 0, Is Virtual User: 0
+[2026.12.12-00.47.32:846][781]LogExit: Preparing to exit.
+[2026.12.12-00.47.32:925][781]LogUObjectHash: Compacting FUObjectHashTables data took   1.71ms
+[2026.12.12-00.47.32:986][781]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/add_controls_for_selected_PY.add_controls_for_selected_options' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2026.12.12-00.47.32:986][781]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/add_controls_for_selected_PY.add_controls_for_selected' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2026.12.12-00.47.32:986][781]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/add_null_above_selected_PY.add_null_above_selected' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2026.12.12-00.47.32:986][781]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/align_items_PY.align_translation_rotation' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2026.12.12-00.47.32:986][781]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/align_items_PY.align_translation_all' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2026.12.12-00.47.32:986][781]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/align_items_PY.align_translation_x' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2026.12.12-00.47.32:986][781]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/align_items_PY.align_translation_y' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2026.12.12-00.47.32:986][781]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/align_items_PY.align_translation_z' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2026.12.12-00.47.32:986][781]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/align_items_PY.align_rotation' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2026.12.12-00.47.32:986][781]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/align_items_PY.align_scale' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2026.12.12-00.47.32:986][781]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/rename_items_PY.search_replace_name_dialog' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2026.12.12-00.47.32:986][781]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/rename_items_PY.search_replace_entry' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2026.12.12-00.47.32:986][781]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/rename_items_PY.add_prefix_dialog' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2026.12.12-00.47.32:986][781]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/rename_items_PY.add_prefix_entry' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2026.12.12-00.47.32:986][781]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/rename_items_PY.add_suffix_dialog' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2026.12.12-00.47.32:986][781]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/rename_items_PY.add_suffix_entry' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2026.12.12-00.47.32:986][781]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/rename_items_PY.do_rename_dialog' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2026.12.12-00.47.32:986][781]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/rename_items_PY.do_rename_entry' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2026.12.12-00.47.32:986][781]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/set_bone_reference_pose_PY.set_bone_reference_pose' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2026.12.12-00.47.32:987][781]LogPython: Display: Object '/ControlRig/Python/ControlRigWorkflows/workflow_fbik_import_ik_rig_PY.import_ik_rig_options' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2026.12.12-00.47.32:987][781]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/add_controls_for_selected_PY.ControlOutputFormat' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2026.12.12-00.47.34:214][781]LogEditorDataStorage: Deinitializing
+[2026.12.12-00.47.34:407][781]LogDemo: Cleaned up 0 splitscreen connections, owner deletion: enabled
+[2026.12.12-00.47.34:452][781]LogExit: Editor shut down
+[2026.12.12-00.47.34:464][781]LogExit: Transaction tracking system shut down
+[2026.12.12-00.47.34:757][781]LogExit: Object subsystem successfully closed.
+[2026.12.12-00.47.34:782][781]LogShaderCompilers: Display: Shaders left to compile 0
+[2026.12.12-00.47.34:989][781]LogMemoryProfiler: Shutdown
+[2026.12.12-00.47.34:990][781]LogNetworkingProfiler: Shutdown
+[2026.12.12-00.47.34:990][781]LoadingProfiler: Shutdown
+[2026.12.12-00.47.34:990][781]LogTimingProfiler: Shutdown
+[2026.12.12-00.47.34:994][781]LogChaosVDEditor: [FChaosVDExtensionsManager::UnRegisterExtension] UnRegistering CVD Extension [FChaosVDGenericDebugDrawExtension] ...
+[2026.12.12-00.47.34:994][781]LogChaosVDEditor: [FChaosVDExtensionsManager::UnRegisterExtension] UnRegistering CVD Extension [FChaosVDAccelerationStructuresExtension] ...
