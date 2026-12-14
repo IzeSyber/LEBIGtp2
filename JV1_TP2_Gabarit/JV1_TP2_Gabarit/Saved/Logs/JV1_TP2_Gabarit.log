@@ -14180,3 +14180,272 @@ LogConfig: Set CVar [[r.VRS.ContrastAdaptiveShading:1]]
 [2026.12.14-03.32.29:055][147]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 11405.243164
 [2026.12.14-03.32.29:176][154]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
 [2026.12.14-03.32.29:176][154]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 11405.348633, Update Interval: 314.159973
+[2026.12.14-03.34.18:301][464]Cmd: DELETE
+[2026.12.14-03.34.18:302][464]Cmd: ACTOR DELETE
+[2026.12.14-03.34.18:310][464]LogEditorActor: Deleted Actor: StaticMeshActor
+[2026.12.14-03.34.18:312][464]LogEditorActor: Deleted Actor: StaticMeshActor
+[2026.12.14-03.34.18:312][464]LogEditorActor: Deleted Actor: StaticMeshActor
+[2026.12.14-03.34.18:313][464]LogEditorActor: Deleted Actor: StaticMeshActor
+[2026.12.14-03.34.18:314][464]LogEditorActor: Deleted Actor: StaticMeshActor
+[2026.12.14-03.34.18:315][464]LogEditorActor: Deleted Actor: StaticMeshActor
+[2026.12.14-03.34.18:316][464]LogEditorActor: Deleted Actor: StaticMeshActor
+[2026.12.14-03.34.18:317][464]LogEditorActor: Deleted Actor: StaticMeshActor
+[2026.12.14-03.34.18:318][464]LogEditorActor: Deleted Actor: StaticMeshActor
+[2026.12.14-03.34.18:318][464]LogEditorActor: Deleted Actor: StaticMeshActor
+[2026.12.14-03.34.18:319][464]LogEditorActor: Deleted Actor: StaticMeshActor
+[2026.12.14-03.34.18:320][464]LogEditorActor: Deleted Actor: StaticMeshActor
+[2026.12.14-03.34.18:321][464]LogEditorActor: Deleted Actor: StaticMeshActor
+[2026.12.14-03.34.18:322][464]LogEditorActor: Deleted Actor: StaticMeshActor
+[2026.12.14-03.34.18:323][464]LogEditorActor: Deleted Actor: StaticMeshActor
+[2026.12.14-03.34.18:323][464]LogEditorActor: Deleted Actor: StaticMeshActor
+[2026.12.14-03.34.18:325][464]LogEditorActor: Deleted Actor: StaticMeshActor
+[2026.12.14-03.34.18:326][464]LogEditorActor: Deleted Actor: StaticMeshActor
+[2026.12.14-03.34.18:327][464]LogEditorActor: Deleted Actor: StaticMeshActor
+[2026.12.14-03.34.18:328][464]LogEditorActor: Deleted Actor: StaticMeshActor
+[2026.12.14-03.34.18:329][464]LogEditorActor: Deleted Actor: StaticMeshActor
+[2026.12.14-03.34.18:329][464]LogEditorActor: Deleted Actor: StaticMeshActor
+[2026.12.14-03.34.18:330][464]LogEditorActor: Deleted Actor: StaticMeshActor
+[2026.12.14-03.34.18:331][464]LogEditorActor: Deleted Actor: StaticMeshActor
+[2026.12.14-03.34.18:332][464]LogEditorActor: Deleted Actor: StaticMeshActor
+[2026.12.14-03.34.18:332][464]LogEditorActor: Deleted Actor: StaticMeshActor
+[2026.12.14-03.34.18:333][464]LogEditorActor: Deleted Actor: StaticMeshActor
+[2026.12.14-03.34.18:334][464]LogEditorActor: Deleted Actor: StaticMeshActor
+[2026.12.14-03.34.18:335][464]LogEditorActor: Deleted Actor: StaticMeshActor
+[2026.12.14-03.34.18:336][464]LogEditorActor: Deleted Actor: StaticMeshActor
+[2026.12.14-03.34.18:336][464]LogEditorActor: Deleted Actor: StaticMeshActor
+[2026.12.14-03.34.18:337][464]LogEditorActor: Deleted Actor: StaticMeshActor
+[2026.12.14-03.34.18:338][464]LogEditorActor: Deleted Actor: StaticMeshActor
+[2026.12.14-03.34.18:339][464]LogEditorActor: Deleted Actor: StaticMeshActor
+[2026.12.14-03.34.18:340][464]LogEditorActor: Deleted Actor: StaticMeshActor
+[2026.12.14-03.34.18:341][464]LogEditorActor: Deleted Actor: StaticMeshActor
+[2026.12.14-03.34.18:341][464]LogEditorActor: Deleted Actor: StaticMeshActor
+[2026.12.14-03.34.18:342][464]LogEditorActor: Deleted Actor: StaticMeshActor
+[2026.12.14-03.34.18:343][464]LogEditorActor: Deleted Actor: StaticMeshActor
+[2026.12.14-03.34.18:344][464]LogEditorActor: Deleted Actor: StaticMeshActor
+[2026.12.14-03.34.18:344][464]LogEditorActor: Deleted Actor: StaticMeshActor
+[2026.12.14-03.34.18:345][464]LogEditorActor: Deleted Actor: StaticMeshActor
+[2026.12.14-03.34.18:346][464]LogEditorActor: Deleted Actor: StaticMeshActor
+[2026.12.14-03.34.18:347][464]LogEditorActor: Deleted Actor: StaticMeshActor
+[2026.12.14-03.34.18:348][464]LogEditorActor: Deleted Actor: StaticMeshActor
+[2026.12.14-03.34.18:349][464]LogEditorActor: Deleted Actor: StaticMeshActor
+[2026.12.14-03.34.18:349][464]LogEditorActor: Deleted Actor: StaticMeshActor
+[2026.12.14-03.34.18:350][464]LogEditorActor: Deleted Actor: StaticMeshActor
+[2026.12.14-03.34.18:351][464]LogEditorActor: Deleted Actor: StaticMeshActor
+[2026.12.14-03.34.18:351][464]LogEditorActor: Deleted Actor: StaticMeshActor
+[2026.12.14-03.34.18:353][464]LogEditorActor: Deleted Actor: StaticMeshActor
+[2026.12.14-03.34.18:354][464]LogEditorActor: Deleted Actor: StaticMeshActor
+[2026.12.14-03.34.18:355][464]LogEditorActor: Deleted Actor: StaticMeshActor
+[2026.12.14-03.34.18:355][464]LogEditorActor: Deleted Actor: StaticMeshActor
+[2026.12.14-03.34.18:395][464]LogUObjectHash: Compacting FUObjectHashTables data took   2.09ms
+[2026.12.14-03.34.18:407][464]LogEditorActor: Deleted 54 Actors (0.104 secs)
+[2026.12.14-03.34.22:770][719]Cmd: DELETE
+[2026.12.14-03.34.22:770][719]Cmd: ACTOR DELETE
+[2026.12.14-03.34.22:777][719]LogEditorActor: Deleted Actor: StaticMeshActor
+[2026.12.14-03.34.22:814][719]LogUObjectHash: Compacting FUObjectHashTables data took   1.69ms
+[2026.12.14-03.34.22:821][719]LogEditorActor: Deleted 1 Actors (0.051 secs)
+[2026.12.14-03.34.26:810][828]LogSlate: Window 'Create Blueprint From Selection' being destroyed
+[2026.12.14-03.34.26:828][828]LogActorComponent: UnregisterComponent: (/Game/deadspike_Blueprint.Default__deadspike_Blueprint_C:StaticMeshComponent0) Not registered. Aborting.
+[2026.12.14-03.34.26:873][828]LogUObjectHash: Compacting FUObjectHashTables data took   1.50ms
+[2026.12.14-03.34.26:928][828]LogAssetEditorSubsystem: Opening Asset editor for Blueprint /Game/deadspike_Blueprint.deadspike_Blueprint
+[2026.12.14-03.34.26:928][828]LogChaosDD: Not creating Chaos Debug Draw Scene for world World_35
+[2026.12.14-03.34.27:948][831]LogChaosDD: Not creating Chaos Debug Draw Scene for world World_36
+[2026.12.14-03.34.40:924][190]LogShaderCompilers: Display: ================================================
+[2026.12.14-03.34.40:924][190]LogShaderCompilers: Display: === FShaderJobCache stats ===
+[2026.12.14-03.34.40:924][190]LogShaderCompilers: Display: Total job queries 2 930, among them cache hits 698 (23.82%), DDC hits 1 891 (64.54%), Duplicates 175 (5.97%)
+[2026.12.14-03.34.40:924][190]LogShaderCompilers: Display: Tracking 2 052 distinct input hashes that result in 1 331 distinct outputs (64.86%)
+[2026.12.14-03.34.40:924][190]LogShaderCompilers: Display: RAM used: 13,35 MiB of 1,60 GiB budget. Usage: 0.82%
+[2026.12.14-03.34.40:924][190]LogShaderCompilers: Display: === Shader Compilation stats ===
+[2026.12.14-03.34.40:924][190]LogShaderCompilers: Display: Shaders Compiled: 161
+[2026.12.14-03.34.40:924][190]LogShaderCompilers: Display: Jobs assigned 161, completed 161 (100%)
+[2026.12.14-03.34.40:924][190]LogShaderCompilers: Display: Average time worker was idle: 676.81 s
+[2026.12.14-03.34.40:924][190]LogShaderCompilers: Display: Time job spent in pending queue: average 7.11 s, longest 54.77 s
+[2026.12.14-03.34.40:924][190]LogShaderCompilers: Display: Job execution time: average 5.09 s, max 38.29 s
+[2026.12.14-03.34.40:924][190]LogShaderCompilers: Display: Job life time (pending + execution): average 12.21 s, max 62.87
+[2026.12.14-03.34.40:924][190]LogShaderCompilers: Display: Shader code size: total 1,628 MiB, numShaders 171, average 9,752 KiB, min 1,727 KiB, max 30 KiB
+[2026.12.14-03.34.40:924][190]LogShaderCompilers: Display: Time at least one job was in flight (either pending or executed): 141.69 s
+[2026.12.14-03.34.40:924][190]LogShaderCompilers: Display: Mutex wait stall in FShaderJobCache::SubmitJobs:  0.04%
+[2026.12.14-03.34.40:924][190]LogShaderCompilers: Display: Jobs were issued in 161 batches (only local compilation was used), average 1.00 jobs/batch
+[2026.12.14-03.34.40:924][190]LogShaderCompilers: Display: Average processing rate: 1.14 jobs/sec
+[2026.12.14-03.34.40:924][190]LogShaderCompilers: Display: Total thread time: 748,636 s
+[2026.12.14-03.34.40:924][190]LogShaderCompilers: Display: Total thread preprocess time: 53,322 s
+[2026.12.14-03.34.40:924][190]LogShaderCompilers: Display: Percentage time preprocessing: 7.12%
+[2026.12.14-03.34.40:924][190]LogShaderCompilers: Display: Effective parallelization: 5.28 (times faster than compiling all shaders on one thread). Compare with number of workers: 8 - 0.660449
+[2026.12.14-03.34.40:924][190]LogShaderCompilers: Display: Top 5 most expensive shader types by average time:
+[2026.12.14-03.34.40:924][190]LogShaderCompilers: Display:                                                FAnisotropyPS (compiled    1 times, average 20.66 sec, max 20.66 sec, min 20.66 sec)
+[2026.12.14-03.34.40:924][190]LogShaderCompilers: Display:                                 TBasePassCSFNoLightMapPolicy (compiled    8 times, average 19.39 sec, max 38.16 sec, min 2.95 sec)
+[2026.12.14-03.34.40:924][190]LogShaderCompilers: Display:                                                 FLumenCardCS (compiled    7 times, average 17.50 sec, max 24.89 sec, min 3.57 sec)
+[2026.12.14-03.34.40:924][190]LogShaderCompilers: Display:                         TBasePassPSFNoLightMapPolicySkylight (compiled    2 times, average 9.25 sec, max 16.73 sec, min 1.76 sec)
+[2026.12.14-03.34.40:924][190]LogShaderCompilers: Display:                                                  FHitProxyPS (compiled    3 times, average 6.39 sec, max 9.81 sec, min 1.87 sec)
+[2026.12.14-03.34.40:924][190]LogShaderCompilers: Display: Top 5 shader types by total compile time:
+[2026.12.14-03.34.40:924][190]LogShaderCompilers: Display:                                 TBasePassCSFNoLightMapPolicy - 20.72% of total time (compiled    8 times, average 19.39 sec, max 38.16 sec, min 2.95 sec)
+[2026.12.14-03.34.40:924][190]LogShaderCompilers: Display:                                                 FLumenCardCS - 16.36% of total time (compiled    7 times, average 17.50 sec, max 24.89 sec, min 3.57 sec)
+[2026.12.14-03.34.40:924][190]LogShaderCompilers: Display:                                TMaterialCHSFNoLightMapPolicy - 12.84% of total time (compiled   18 times, average 5.34 sec, max 17.95 sec, min 1.21 sec)
+[2026.12.14-03.34.40:924][190]LogShaderCompilers: Display:                   TMaterialCHSFNoLightMapPolicyFAnyHitShader - 10.28% of total time (compiled   17 times, average 4.53 sec, max 24.14 sec, min 1.58 sec)
+[2026.12.14-03.34.40:924][190]LogShaderCompilers: Display:                                 TBasePassPSFNoLightMapPolicy - 8.37% of total time (compiled   45 times, average 1.39 sec, max 11.11 sec, min 0.53 sec)
+[2026.12.14-03.34.40:924][190]LogShaderCompilers: Display: === Material stats ===
+[2026.12.14-03.34.40:924][190]LogShaderCompilers: Display: Materials Cooked:        0
+[2026.12.14-03.34.40:924][190]LogShaderCompilers: Display: Materials Translated:    176
+[2026.12.14-03.34.40:924][190]LogShaderCompilers: Display: Material Total Translate Time: 0.25 s
+[2026.12.14-03.34.40:924][190]LogShaderCompilers: Display: Material Translation Only: 0.13 s (50%)
+[2026.12.14-03.34.40:924][190]LogShaderCompilers: Display: Material DDC Serialization Only: 0.00 s (0%)
+[2026.12.14-03.34.40:924][190]LogShaderCompilers: Display: Material Cache Hits: 0 (0%)
+[2026.12.14-03.34.40:924][190]LogShaderCompilers: Display: ================================================
+[2026.12.14-03.35.07:415][290]LogUObjectHash: Compacting FUObjectHashTables data took   1.76ms
+[2026.12.14-03.35.07:999][307]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.14-03.35.08:066][307]OBJ SavePackage: Generating thumbnails for [2] asset(s) in package [/Game/deadspike_Blueprint] ([2] browsable assets)...
+[2026.12.14-03.35.08:108][307]OBJ SavePackage:     Rendered thumbnail for [Blueprint /Game/deadspike_Blueprint.deadspike_Blueprint]
+[2026.12.14-03.35.08:108][307]LogChaosDD: Not creating Chaos Debug Draw Scene for world World_37
+[2026.12.14-03.35.08:126][307]OBJ SavePackage:     Rendered thumbnail for [BlueprintGeneratedClass /Game/deadspike_Blueprint.deadspike_Blueprint_C]
+[2026.12.14-03.35.08:126][307]OBJ SavePackage: Finished generating thumbnails for package [/Game/deadspike_Blueprint]
+[2026.12.14-03.35.08:137][307]LogSavePackage: Moving output files for package: /Game/deadspike_Blueprint
+[2026.12.14-03.35.08:137][307]LogSavePackage: Moving '../../../../../../Users/Syb/OneDrive/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Saved/deadspike_Blueprint4AA9C9E143F91DEB619E778DAFE6EEA9.tmp' to '../../../../../../Users/Syb/OneDrive/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Content/deadspike_Blueprint.uasset'
+[2026.12.14-03.35.08:156][307]LogFileHelpers: InternalPromptForCheckoutAndSave took 156.321 ms (total: 7.92 sec)
+[2026.12.14-03.35.08:216][307]LogContentValidation: Display: Starting to validate 1 assets
+[2026.12.14-03.35.08:216][307]LogContentValidation: Enabled validators:
+[2026.12.14-03.35.08:216][307]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.14-03.35.08:216][307]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.14-03.35.08:216][307]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.14-03.35.08:216][307]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.14-03.35.08:216][307]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.14-03.35.08:216][307]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.14-03.35.08:216][307]AssetCheck: /Game/deadspike_Blueprint Validating asset
+[2026.12.14-03.35.08:249][307]LogSourceControl: Display: Uncontrolled Changelist persistency file saved ../../../../../../Users/Syb/OneDrive/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Saved/SourceControl/UncontrolledChangelists.json
+[2026.12.14-03.35.19:706][748]LogUObjectHash: Compacting FUObjectHashTables data took   1.68ms
+[2026.12.14-03.35.20:252][759]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.14-03.35.20:316][759]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/deadspike_Blueprint] ([2] browsable assets)...
+[2026.12.14-03.35.20:365][759]OBJ SavePackage:     Rendered thumbnail for [Blueprint /Game/deadspike_Blueprint.deadspike_Blueprint]
+[2026.12.14-03.35.20:365][759]OBJ SavePackage: Finished generating thumbnails for package [/Game/deadspike_Blueprint]
+[2026.12.14-03.35.20:378][759]LogSavePackage: Moving output files for package: /Game/deadspike_Blueprint
+[2026.12.14-03.35.20:380][759]LogSavePackage: Moving '../../../../../../Users/Syb/OneDrive/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Saved/deadspike_Blueprint04C076724A2B3C8457BB7A8A93968B69.tmp' to '../../../../../../Users/Syb/OneDrive/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Content/deadspike_Blueprint.uasset'
+[2026.12.14-03.35.20:398][759]LogFileHelpers: InternalPromptForCheckoutAndSave took 145.850 ms (total: 8.07 sec)
+[2026.12.14-03.35.20:450][759]LogContentValidation: Display: Starting to validate 1 assets
+[2026.12.14-03.35.20:450][759]LogContentValidation: Enabled validators:
+[2026.12.14-03.35.20:450][759]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.14-03.35.20:450][759]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.14-03.35.20:450][759]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.14-03.35.20:450][759]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.14-03.35.20:450][759]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.14-03.35.20:450][759]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.14-03.35.20:450][759]AssetCheck: /Game/deadspike_Blueprint Validating asset
+[2026.12.14-03.36.57:350][739]Cmd: TRANSACTION UNDO
+[2026.12.14-03.36.57:351][739]LogEditorTransaction: Undo Move Elements
+[2026.12.14-03.36.57:465][739]LogStaticMesh: Warning: Invalid material [fence] used on Nanite static mesh [metalfence_both_sides_topbar]. Only opaque or masked blend modes are currently supported, [BLEND_Translucent] blend mode was specified. (NOTE: "Disallow Nanite" on static mesh components can be used to suppress this warning and forcibly render the object as non-Nanite.)
+[2026.12.14-03.36.57:465][739]LogStaticMesh: Warning: Invalid material [fence] used on Nanite static mesh [metalfence_both_sides_topbar]. Only opaque or masked blend modes are currently supported, [BLEND_Translucent] blend mode was specified. (NOTE: "Disallow Nanite" on static mesh components can be used to suppress this warning and forcibly render the object as non-Nanite.)
+[2026.12.14-03.36.57:465][739]LogStaticMesh: Warning: Invalid material [fence] used on Nanite static mesh [metalfence_both_sides_topbar]. Only opaque or masked blend modes are currently supported, [BLEND_Translucent] blend mode was specified. (NOTE: "Disallow Nanite" on static mesh components can be used to suppress this warning and forcibly render the object as non-Nanite.)
+[2026.12.14-03.36.57:465][739]LogStaticMesh: Warning: Invalid material [fence] used on Nanite static mesh [metalfence_both_sides_topbar]. Only opaque or masked blend modes are currently supported, [BLEND_Translucent] blend mode was specified. (NOTE: "Disallow Nanite" on static mesh components can be used to suppress this warning and forcibly render the object as non-Nanite.)
+[2026.12.14-03.36.57:465][739]LogStaticMesh: Warning: Invalid material [fence] used on Nanite static mesh [metalfence_both_sides_topbar]. Only opaque or masked blend modes are currently supported, [BLEND_Translucent] blend mode was specified. (NOTE: "Disallow Nanite" on static mesh components can be used to suppress this warning and forcibly render the object as non-Nanite.)
+[2026.12.14-03.36.57:465][739]LogStaticMesh: Warning: Invalid material [fence] used on Nanite static mesh [metalfence_both_sides_topbar]. Only opaque or masked blend modes are currently supported, [BLEND_Translucent] blend mode was specified. (NOTE: "Disallow Nanite" on static mesh components can be used to suppress this warning and forcibly render the object as non-Nanite.)
+[2026.12.14-03.36.57:465][739]LogStaticMesh: Warning: Invalid material [fence] used on Nanite static mesh [metalfence_both_sides_topbar]. Only opaque or masked blend modes are currently supported, [BLEND_Translucent] blend mode was specified. (NOTE: "Disallow Nanite" on static mesh components can be used to suppress this warning and forcibly render the object as non-Nanite.)
+[2026.12.14-03.36.57:465][739]LogStaticMesh: Warning: Invalid material [fence] used on Nanite static mesh [metalfence_both_sides_topbar]. Only opaque or masked blend modes are currently supported, [BLEND_Translucent] blend mode was specified. (NOTE: "Disallow Nanite" on static mesh components can be used to suppress this warning and forcibly render the object as non-Nanite.)
+[2026.12.14-03.36.57:465][739]LogStaticMesh: Warning: Invalid material [fence] used on Nanite static mesh [metalfence_both_sides_topbar]. Only opaque or masked blend modes are currently supported, [BLEND_Translucent] blend mode was specified. (NOTE: "Disallow Nanite" on static mesh components can be used to suppress this warning and forcibly render the object as non-Nanite.)
+[2026.12.14-03.36.57:465][739]LogStaticMesh: Warning: Invalid material [fence] used on Nanite static mesh [metalfence_both_sides_topbar]. Only opaque or masked blend modes are currently supported, [BLEND_Translucent] blend mode was specified. (NOTE: "Disallow Nanite" on static mesh components can be used to suppress this warning and forcibly render the object as non-Nanite.)
+[2026.12.14-03.36.57:465][739]LogStaticMesh: Warning: Invalid material [fence] used on Nanite static mesh [metalfence_both_sides_topbar]. Only opaque or masked blend modes are currently supported, [BLEND_Translucent] blend mode was specified. (NOTE: "Disallow Nanite" on static mesh components can be used to suppress this warning and forcibly render the object as non-Nanite.)
+[2026.12.14-03.36.57:465][739]LogStaticMesh: Warning: Invalid material [fence] used on Nanite static mesh [metalfence_both_sides_topbar]. Only opaque or masked blend modes are currently supported, [BLEND_Translucent] blend mode was specified. (NOTE: "Disallow Nanite" on static mesh components can be used to suppress this warning and forcibly render the object as non-Nanite.)
+[2026.12.14-03.36.57:465][739]LogStaticMesh: Warning: Invalid material [fence] used on Nanite static mesh [metalfence_both_sides_topbar]. Only opaque or masked blend modes are currently supported, [BLEND_Translucent] blend mode was specified. (NOTE: "Disallow Nanite" on static mesh components can be used to suppress this warning and forcibly render the object as non-Nanite.)
+[2026.12.14-03.36.57:465][739]LogStaticMesh: Warning: Invalid material [fence] used on Nanite static mesh [metalfence_both_sides_topbar]. Only opaque or masked blend modes are currently supported, [BLEND_Translucent] blend mode was specified. (NOTE: "Disallow Nanite" on static mesh components can be used to suppress this warning and forcibly render the object as non-Nanite.)
+[2026.12.14-03.36.57:465][739]LogStaticMesh: Warning: Invalid material [fence] used on Nanite static mesh [metalfence_both_sides_topbar]. Only opaque or masked blend modes are currently supported, [BLEND_Translucent] blend mode was specified. (NOTE: "Disallow Nanite" on static mesh components can be used to suppress this warning and forcibly render the object as non-Nanite.)
+[2026.12.14-03.36.57:465][739]LogStaticMesh: Warning: Invalid material [fence] used on Nanite static mesh [metalfence_both_sides_topbar]. Only opaque or masked blend modes are currently supported, [BLEND_Translucent] blend mode was specified. (NOTE: "Disallow Nanite" on static mesh components can be used to suppress this warning and forcibly render the object as non-Nanite.)
+[2026.12.14-03.36.57:465][739]LogStaticMesh: Warning: Invalid material [fence] used on Nanite static mesh [metalfence_both_sides_topbar]. Only opaque or masked blend modes are currently supported, [BLEND_Translucent] blend mode was specified. (NOTE: "Disallow Nanite" on static mesh components can be used to suppress this warning and forcibly render the object as non-Nanite.)
+[2026.12.14-03.36.57:465][739]LogStaticMesh: Warning: Invalid material [fence] used on Nanite static mesh [metalfence_both_sides_topbar]. Only opaque or masked blend modes are currently supported, [BLEND_Translucent] blend mode was specified. (NOTE: "Disallow Nanite" on static mesh components can be used to suppress this warning and forcibly render the object as non-Nanite.)
+[2026.12.14-03.36.57:465][739]LogStaticMesh: Warning: Invalid material [fence] used on Nanite static mesh [metalfence_both_sides_topbar]. Only opaque or masked blend modes are currently supported, [BLEND_Translucent] blend mode was specified. (NOTE: "Disallow Nanite" on static mesh components can be used to suppress this warning and forcibly render the object as non-Nanite.)
+[2026.12.14-03.36.57:465][739]LogStaticMesh: Warning: Invalid material [fence] used on Nanite static mesh [metalfence_both_sides_topbar]. Only opaque or masked blend modes are currently supported, [BLEND_Translucent] blend mode was specified. (NOTE: "Disallow Nanite" on static mesh components can be used to suppress this warning and forcibly render the object as non-Nanite.)
+[2026.12.14-03.36.57:465][739]LogStaticMesh: Warning: Invalid material [fence] used on Nanite static mesh [metalfence_both_sides_topbar]. Only opaque or masked blend modes are currently supported, [BLEND_Translucent] blend mode was specified. (NOTE: "Disallow Nanite" on static mesh components can be used to suppress this warning and forcibly render the object as non-Nanite.)
+[2026.12.14-03.36.57:465][739]LogStaticMesh: Warning: Invalid material [fence] used on Nanite static mesh [metalfence_both_sides_topbar]. Only opaque or masked blend modes are currently supported, [BLEND_Translucent] blend mode was specified. (NOTE: "Disallow Nanite" on static mesh components can be used to suppress this warning and forcibly render the object as non-Nanite.)
+[2026.12.14-03.36.57:465][739]LogStaticMesh: Warning: Invalid material [fence] used on Nanite static mesh [metalfence_both_sides_topbar]. Only opaque or masked blend modes are currently supported, [BLEND_Translucent] blend mode was specified. (NOTE: "Disallow Nanite" on static mesh components can be used to suppress this warning and forcibly render the object as non-Nanite.)
+[2026.12.14-03.36.57:465][739]LogStaticMesh: Warning: Invalid material [fence] used on Nanite static mesh [metalfence_both_sides_topbar]. Only opaque or masked blend modes are currently supported, [BLEND_Translucent] blend mode was specified. (NOTE: "Disallow Nanite" on static mesh components can be used to suppress this warning and forcibly render the object as non-Nanite.)
+[2026.12.14-03.36.57:465][739]LogStaticMesh: Warning: Invalid material [fence] used on Nanite static mesh [metalfence_both_sides_topbar]. Only opaque or masked blend modes are currently supported, [BLEND_Translucent] blend mode was specified. (NOTE: "Disallow Nanite" on static mesh components can be used to suppress this warning and forcibly render the object as non-Nanite.)
+[2026.12.14-03.36.57:465][739]LogStaticMesh: Warning: Invalid material [fence] used on Nanite static mesh [metalfence_both_sides_topbar]. Only opaque or masked blend modes are currently supported, [BLEND_Translucent] blend mode was specified. (NOTE: "Disallow Nanite" on static mesh components can be used to suppress this warning and forcibly render the object as non-Nanite.)
+[2026.12.14-03.36.57:465][739]LogStaticMesh: Warning: Invalid material [fence] used on Nanite static mesh [metalfence_both_sides_topbar]. Only opaque or masked blend modes are currently supported, [BLEND_Translucent] blend mode was specified. (NOTE: "Disallow Nanite" on static mesh components can be used to suppress this warning and forcibly render the object as non-Nanite.)
+[2026.12.14-03.36.57:465][739]LogStaticMesh: Warning: Invalid material [fence] used on Nanite static mesh [metalfence_both_sides_topbar]. Only opaque or masked blend modes are currently supported, [BLEND_Translucent] blend mode was specified. (NOTE: "Disallow Nanite" on static mesh components can be used to suppress this warning and forcibly render the object as non-Nanite.)
+[2026.12.14-03.36.57:465][739]LogStaticMesh: Warning: Invalid material [fence] used on Nanite static mesh [metalfence_both_sides_topbar]. Only opaque or masked blend modes are currently supported, [BLEND_Translucent] blend mode was specified. (NOTE: "Disallow Nanite" on static mesh components can be used to suppress this warning and forcibly render the object as non-Nanite.)
+[2026.12.14-03.36.57:465][739]LogStaticMesh: Warning: Invalid material [fence] used on Nanite static mesh [metalfence_both_sides_topbar]. Only opaque or masked blend modes are currently supported, [BLEND_Translucent] blend mode was specified. (NOTE: "Disallow Nanite" on static mesh components can be used to suppress this warning and forcibly render the object as non-Nanite.)
+[2026.12.14-03.36.57:465][739]LogStaticMesh: Warning: Invalid material [fence] used on Nanite static mesh [metalfence_both_sides_topbar]. Only opaque or masked blend modes are currently supported, [BLEND_Translucent] blend mode was specified. (NOTE: "Disallow Nanite" on static mesh components can be used to suppress this warning and forcibly render the object as non-Nanite.)
+[2026.12.14-03.36.57:465][739]LogStaticMesh: Warning: Invalid material [fence] used on Nanite static mesh [metalfence_both_sides_topbar]. Only opaque or masked blend modes are currently supported, [BLEND_Translucent] blend mode was specified. (NOTE: "Disallow Nanite" on static mesh components can be used to suppress this warning and forcibly render the object as non-Nanite.)
+[2026.12.14-03.36.57:465][739]LogStaticMesh: Warning: Invalid material [fence] used on Nanite static mesh [metalfence_both_sides_topbar]. Only opaque or masked blend modes are currently supported, [BLEND_Translucent] blend mode was specified. (NOTE: "Disallow Nanite" on static mesh components can be used to suppress this warning and forcibly render the object as non-Nanite.)
+[2026.12.14-03.36.57:465][739]LogStaticMesh: Warning: Invalid material [fence] used on Nanite static mesh [metalfence_both_sides_topbar]. Only opaque or masked blend modes are currently supported, [BLEND_Translucent] blend mode was specified. (NOTE: "Disallow Nanite" on static mesh components can be used to suppress this warning and forcibly render the object as non-Nanite.)
+[2026.12.14-03.36.57:465][739]LogStaticMesh: Warning: Invalid material [fence] used on Nanite static mesh [metalfence_both_sides_topbar]. Only opaque or masked blend modes are currently supported, [BLEND_Translucent] blend mode was specified. (NOTE: "Disallow Nanite" on static mesh components can be used to suppress this warning and forcibly render the object as non-Nanite.)
+[2026.12.14-03.36.57:465][739]LogStaticMesh: Warning: Invalid material [fence] used on Nanite static mesh [metalfence_both_sides_topbar]. Only opaque or masked blend modes are currently supported, [BLEND_Translucent] blend mode was specified. (NOTE: "Disallow Nanite" on static mesh components can be used to suppress this warning and forcibly render the object as non-Nanite.)
+[2026.12.14-03.36.57:465][739]LogStaticMesh: Warning: Invalid material [fence] used on Nanite static mesh [metalfence_both_sides_topbar]. Only opaque or masked blend modes are currently supported, [BLEND_Translucent] blend mode was specified. (NOTE: "Disallow Nanite" on static mesh components can be used to suppress this warning and forcibly render the object as non-Nanite.)
+[2026.12.14-03.36.57:465][739]LogStaticMesh: Warning: Invalid material [fence] used on Nanite static mesh [metalfence_both_sides_topbar]. Only opaque or masked blend modes are currently supported, [BLEND_Translucent] blend mode was specified. (NOTE: "Disallow Nanite" on static mesh components can be used to suppress this warning and forcibly render the object as non-Nanite.)
+[2026.12.14-03.36.57:465][739]LogStaticMesh: Warning: Invalid material [fence] used on Nanite static mesh [metalfence_both_sides_topbar]. Only opaque or masked blend modes are currently supported, [BLEND_Translucent] blend mode was specified. (NOTE: "Disallow Nanite" on static mesh components can be used to suppress this warning and forcibly render the object as non-Nanite.)
+[2026.12.14-03.36.57:465][739]LogStaticMesh: Warning: Invalid material [fence] used on Nanite static mesh [metalfence_both_sides_topbar]. Only opaque or masked blend modes are currently supported, [BLEND_Translucent] blend mode was specified. (NOTE: "Disallow Nanite" on static mesh components can be used to suppress this warning and forcibly render the object as non-Nanite.)
+[2026.12.14-03.36.57:465][739]LogStaticMesh: Warning: Invalid material [fence] used on Nanite static mesh [metalfence_both_sides_topbar]. Only opaque or masked blend modes are currently supported, [BLEND_Translucent] blend mode was specified. (NOTE: "Disallow Nanite" on static mesh components can be used to suppress this warning and forcibly render the object as non-Nanite.)
+[2026.12.14-03.36.57:465][739]LogStaticMesh: Warning: Invalid material [fence] used on Nanite static mesh [metalfence_both_sides_topbar]. Only opaque or masked blend modes are currently supported, [BLEND_Translucent] blend mode was specified. (NOTE: "Disallow Nanite" on static mesh components can be used to suppress this warning and forcibly render the object as non-Nanite.)
+[2026.12.14-03.36.57:465][739]LogStaticMesh: Warning: Invalid material [fence] used on Nanite static mesh [metalfence_both_sides_topbar]. Only opaque or masked blend modes are currently supported, [BLEND_Translucent] blend mode was specified. (NOTE: "Disallow Nanite" on static mesh components can be used to suppress this warning and forcibly render the object as non-Nanite.)
+[2026.12.14-03.36.57:465][739]LogStaticMesh: Warning: Invalid material [fence] used on Nanite static mesh [metalfence_both_sides_topbar]. Only opaque or masked blend modes are currently supported, [BLEND_Translucent] blend mode was specified. (NOTE: "Disallow Nanite" on static mesh components can be used to suppress this warning and forcibly render the object as non-Nanite.)
+[2026.12.14-03.36.57:465][739]LogStaticMesh: Warning: Invalid material [fence] used on Nanite static mesh [metalfence_both_sides_topbar]. Only opaque or masked blend modes are currently supported, [BLEND_Translucent] blend mode was specified. (NOTE: "Disallow Nanite" on static mesh components can be used to suppress this warning and forcibly render the object as non-Nanite.)
+[2026.12.14-03.36.57:465][739]LogStaticMesh: Warning: Invalid material [fence] used on Nanite static mesh [metalfence_both_sides_topbar]. Only opaque or masked blend modes are currently supported, [BLEND_Translucent] blend mode was specified. (NOTE: "Disallow Nanite" on static mesh components can be used to suppress this warning and forcibly render the object as non-Nanite.)
+[2026.12.14-03.36.57:465][739]LogStaticMesh: Warning: Invalid material [fence] used on Nanite static mesh [metalfence_both_sides_topbar]. Only opaque or masked blend modes are currently supported, [BLEND_Translucent] blend mode was specified. (NOTE: "Disallow Nanite" on static mesh components can be used to suppress this warning and forcibly render the object as non-Nanite.)
+[2026.12.14-03.36.57:465][739]LogStaticMesh: Warning: Invalid material [fence] used on Nanite static mesh [metalfence_both_sides_topbar]. Only opaque or masked blend modes are currently supported, [BLEND_Translucent] blend mode was specified. (NOTE: "Disallow Nanite" on static mesh components can be used to suppress this warning and forcibly render the object as non-Nanite.)
+[2026.12.14-03.36.57:465][739]LogStaticMesh: Warning: Invalid material [fence] used on Nanite static mesh [metalfence_both_sides_topbar]. Only opaque or masked blend modes are currently supported, [BLEND_Translucent] blend mode was specified. (NOTE: "Disallow Nanite" on static mesh components can be used to suppress this warning and forcibly render the object as non-Nanite.)
+[2026.12.14-03.36.57:465][739]LogStaticMesh: Warning: Invalid material [fence] used on Nanite static mesh [metalfence_both_sides_topbar]. Only opaque or masked blend modes are currently supported, [BLEND_Translucent] blend mode was specified. (NOTE: "Disallow Nanite" on static mesh components can be used to suppress this warning and forcibly render the object as non-Nanite.)
+[2026.12.14-03.36.57:465][739]LogStaticMesh: Warning: Invalid material [fence] used on Nanite static mesh [metalfence_both_sides_topbar]. Only opaque or masked blend modes are currently supported, [BLEND_Translucent] blend mode was specified. (NOTE: "Disallow Nanite" on static mesh components can be used to suppress this warning and forcibly render the object as non-Nanite.)
+[2026.12.14-03.36.57:465][739]LogStaticMesh: Warning: Invalid material [fence] used on Nanite static mesh [metalfence_both_sides_topbar]. Only opaque or masked blend modes are currently supported, [BLEND_Translucent] blend mode was specified. (NOTE: "Disallow Nanite" on static mesh components can be used to suppress this warning and forcibly render the object as non-Nanite.)
+[2026.12.14-03.36.57:465][739]LogStaticMesh: Warning: Invalid material [fence] used on Nanite static mesh [metalfence_both_sides_topbar]. Only opaque or masked blend modes are currently supported, [BLEND_Translucent] blend mode was specified. (NOTE: "Disallow Nanite" on static mesh components can be used to suppress this warning and forcibly render the object as non-Nanite.)
+[2026.12.14-03.36.57:465][739]LogStaticMesh: Warning: Invalid material [fence] used on Nanite static mesh [metalfence_both_sides_topbar]. Only opaque or masked blend modes are currently supported, [BLEND_Translucent] blend mode was specified. (NOTE: "Disallow Nanite" on static mesh components can be used to suppress this warning and forcibly render the object as non-Nanite.)
+[2026.12.14-03.36.57:465][739]LogStaticMesh: Warning: Invalid material [fence] used on Nanite static mesh [metalfence_both_sides_topbar]. Only opaque or masked blend modes are currently supported, [BLEND_Translucent] blend mode was specified. (NOTE: "Disallow Nanite" on static mesh components can be used to suppress this warning and forcibly render the object as non-Nanite.)
+[2026.12.14-03.36.57:465][739]LogStaticMesh: Warning: Invalid material [fence] used on Nanite static mesh [metalfence_both_sides_topbar]. Only opaque or masked blend modes are currently supported, [BLEND_Translucent] blend mode was specified. (NOTE: "Disallow Nanite" on static mesh components can be used to suppress this warning and forcibly render the object as non-Nanite.)
+[2026.12.14-03.36.57:465][739]LogStaticMesh: Warning: Invalid material [fence] used on Nanite static mesh [metalfence_both_sides_topbar]. Only opaque or masked blend modes are currently supported, [BLEND_Translucent] blend mode was specified. (NOTE: "Disallow Nanite" on static mesh components can be used to suppress this warning and forcibly render the object as non-Nanite.)
+[2026.12.14-03.36.57:465][739]LogStaticMesh: Warning: Invalid material [fence] used on Nanite static mesh [metalfence_both_sides_topbar]. Only opaque or masked blend modes are currently supported, [BLEND_Translucent] blend mode was specified. (NOTE: "Disallow Nanite" on static mesh components can be used to suppress this warning and forcibly render the object as non-Nanite.)
+[2026.12.14-03.36.57:465][739]LogStaticMesh: Warning: Invalid material [fence] used on Nanite static mesh [metalfence_both_sides_topbar]. Only opaque or masked blend modes are currently supported, [BLEND_Translucent] blend mode was specified. (NOTE: "Disallow Nanite" on static mesh components can be used to suppress this warning and forcibly render the object as non-Nanite.)
+[2026.12.14-03.36.57:465][739]LogStaticMesh: Warning: Invalid material [fence] used on Nanite static mesh [metalfence_both_sides_topbar]. Only opaque or masked blend modes are currently supported, [BLEND_Translucent] blend mode was specified. (NOTE: "Disallow Nanite" on static mesh components can be used to suppress this warning and forcibly render the object as non-Nanite.)
+[2026.12.14-03.36.57:465][739]LogStaticMesh: Warning: Invalid material [whiteboard_text] used on Nanite static mesh [whiteboard]. Only opaque or masked blend modes are currently supported, [BLEND_Translucent] blend mode was specified. (NOTE: "Disallow Nanite" on static mesh components can be used to suppress this warning and forcibly render the object as non-Nanite.)
+[2026.12.14-03.36.57:465][739]LogStaticMesh: Warning: Invalid material [whiteboard_text] used on Nanite static mesh [whiteboard]. Only opaque or masked blend modes are currently supported, [BLEND_Translucent] blend mode was specified. (NOTE: "Disallow Nanite" on static mesh components can be used to suppress this warning and forcibly render the object as non-Nanite.)
+[2026.12.14-03.36.57:465][739]LogStaticMesh: Warning: Invalid material [whiteboard_text] used on Nanite static mesh [whiteboard]. Only opaque or masked blend modes are currently supported, [BLEND_Translucent] blend mode was specified. (NOTE: "Disallow Nanite" on static mesh components can be used to suppress this warning and forcibly render the object as non-Nanite.)
+[2026.12.14-03.36.57:466][739]LogStaticMesh: Warning: Invalid material [whiteboard_text] used on Nanite static mesh [whiteboard]. Only opaque or masked blend modes are currently supported, [BLEND_Translucent] blend mode was specified. (NOTE: "Disallow Nanite" on static mesh components can be used to suppress this warning and forcibly render the object as non-Nanite.)
+[2026.12.14-03.36.57:466][739]LogStaticMesh: Warning: Invalid material [whiteboard_text] used on Nanite static mesh [whiteboard]. Only opaque or masked blend modes are currently supported, [BLEND_Translucent] blend mode was specified. (NOTE: "Disallow Nanite" on static mesh components can be used to suppress this warning and forcibly render the object as non-Nanite.)
+[2026.12.14-03.36.57:466][739]LogStaticMesh: Warning: Invalid material [whiteboard_text] used on Nanite static mesh [whiteboard]. Only opaque or masked blend modes are currently supported, [BLEND_Translucent] blend mode was specified. (NOTE: "Disallow Nanite" on static mesh components can be used to suppress this warning and forcibly render the object as non-Nanite.)
+[2026.12.14-03.36.57:466][739]LogStaticMesh: Warning: Invalid material [whiteboard_text] used on Nanite static mesh [whiteboard]. Only opaque or masked blend modes are currently supported, [BLEND_Translucent] blend mode was specified. (NOTE: "Disallow Nanite" on static mesh components can be used to suppress this warning and forcibly render the object as non-Nanite.)
+[2026.12.14-03.36.57:466][739]LogStaticMesh: Warning: Invalid material [whiteboard_text] used on Nanite static mesh [whiteboard]. Only opaque or masked blend modes are currently supported, [BLEND_Translucent] blend mode was specified. (NOTE: "Disallow Nanite" on static mesh components can be used to suppress this warning and forcibly render the object as non-Nanite.)
+[2026.12.14-03.36.57:466][739]LogStaticMesh: Warning: Invalid material [whiteboard_text] used on Nanite static mesh [whiteboard]. Only opaque or masked blend modes are currently supported, [BLEND_Translucent] blend mode was specified. (NOTE: "Disallow Nanite" on static mesh components can be used to suppress this warning and forcibly render the object as non-Nanite.)
+[2026.12.14-03.36.57:466][739]LogStaticMesh: Warning: Invalid material [whiteboard_text] used on Nanite static mesh [whiteboard]. Only opaque or masked blend modes are currently supported, [BLEND_Translucent] blend mode was specified. (NOTE: "Disallow Nanite" on static mesh components can be used to suppress this warning and forcibly render the object as non-Nanite.)
+[2026.12.14-03.36.57:466][739]LogStaticMesh: Warning: Invalid material [whiteboard_text] used on Nanite static mesh [whiteboard]. Only opaque or masked blend modes are currently supported, [BLEND_Translucent] blend mode was specified. (NOTE: "Disallow Nanite" on static mesh components can be used to suppress this warning and forcibly render the object as non-Nanite.)
+[2026.12.14-03.36.57:466][739]LogStaticMesh: Warning: Invalid material [whiteboard_text] used on Nanite static mesh [whiteboard]. Only opaque or masked blend modes are currently supported, [BLEND_Translucent] blend mode was specified. (NOTE: "Disallow Nanite" on static mesh components can be used to suppress this warning and forcibly render the object as non-Nanite.)
+[2026.12.14-03.36.57:466][739]LogStaticMesh: Warning: Invalid material [whiteboard_text] used on Nanite static mesh [whiteboard]. Only opaque or masked blend modes are currently supported, [BLEND_Translucent] blend mode was specified. (NOTE: "Disallow Nanite" on static mesh components can be used to suppress this warning and forcibly render the object as non-Nanite.)
+[2026.12.14-03.36.57:466][739]LogStaticMesh: Warning: Invalid material [whiteboard_text] used on Nanite static mesh [whiteboard]. Only opaque or masked blend modes are currently supported, [BLEND_Translucent] blend mode was specified. (NOTE: "Disallow Nanite" on static mesh components can be used to suppress this warning and forcibly render the object as non-Nanite.)
+[2026.12.14-03.36.57:466][739]LogStaticMesh: Warning: Invalid material [whiteboard_text] used on Nanite static mesh [whiteboard]. Only opaque or masked blend modes are currently supported, [BLEND_Translucent] blend mode was specified. (NOTE: "Disallow Nanite" on static mesh components can be used to suppress this warning and forcibly render the object as non-Nanite.)
+[2026.12.14-03.36.57:468][739]LogStaticMesh: Warning: Invalid material [fence] used on Nanite static mesh [metalfence_both_sides_topbar]. Only opaque or masked blend modes are currently supported, [BLEND_Translucent] blend mode was specified. (NOTE: "Disallow Nanite" on static mesh components can be used to suppress this warning and forcibly render the object as non-Nanite.)
+[2026.12.14-03.36.57:469][739]LogStaticMesh: Warning: Invalid material [fence] used on Nanite static mesh [metalfence_both_sides_topbar]. Only opaque or masked blend modes are currently supported, [BLEND_Translucent] blend mode was specified. (NOTE: "Disallow Nanite" on static mesh components can be used to suppress this warning and forcibly render the object as non-Nanite.)
+[2026.12.14-03.36.57:469][739]LogStaticMesh: Warning: Invalid material [fence] used on Nanite static mesh [metalfence_both_sides_topbar]. Only opaque or masked blend modes are currently supported, [BLEND_Translucent] blend mode was specified. (NOTE: "Disallow Nanite" on static mesh components can be used to suppress this warning and forcibly render the object as non-Nanite.)
+[2026.12.14-03.36.57:469][739]LogStaticMesh: Warning: Invalid material [fence] used on Nanite static mesh [metalfence_both_sides_topbar]. Only opaque or masked blend modes are currently supported, [BLEND_Translucent] blend mode was specified. (NOTE: "Disallow Nanite" on static mesh components can be used to suppress this warning and forcibly render the object as non-Nanite.)
+[2026.12.14-03.36.57:469][739]LogStaticMesh: Warning: Invalid material [fence] used on Nanite static mesh [metalfence_both_sides_topbar]. Only opaque or masked blend modes are currently supported, [BLEND_Translucent] blend mode was specified. (NOTE: "Disallow Nanite" on static mesh components can be used to suppress this warning and forcibly render the object as non-Nanite.)
+[2026.12.14-03.36.57:469][739]LogStaticMesh: Warning: Invalid material [fence] used on Nanite static mesh [metalfence_both_sides_topbar]. Only opaque or masked blend modes are currently supported, [BLEND_Translucent] blend mode was specified. (NOTE: "Disallow Nanite" on static mesh components can be used to suppress this warning and forcibly render the object as non-Nanite.)
+[2026.12.14-03.36.57:469][739]LogStaticMesh: Warning: Invalid material [fence] used on Nanite static mesh [metalfence_both_sides_topbar]. Only opaque or masked blend modes are currently supported, [BLEND_Translucent] blend mode was specified. (NOTE: "Disallow Nanite" on static mesh components can be used to suppress this warning and forcibly render the object as non-Nanite.)
+[2026.12.14-03.36.57:469][739]LogStaticMesh: Warning: Invalid material [fence] used on Nanite static mesh [metalfence_both_sides_topbar]. Only opaque or masked blend modes are currently supported, [BLEND_Translucent] blend mode was specified. (NOTE: "Disallow Nanite" on static mesh components can be used to suppress this warning and forcibly render the object as non-Nanite.)
+[2026.12.14-03.36.57:469][739]LogStaticMesh: Warning: Invalid material [whiteboard_text] used on Nanite static mesh [whiteboard]. Only opaque or masked blend modes are currently supported, [BLEND_Translucent] blend mode was specified. (NOTE: "Disallow Nanite" on static mesh components can be used to suppress this warning and forcibly render the object as non-Nanite.)
+[2026.12.14-03.36.57:469][739]LogStaticMesh: Warning: Invalid material [whiteboard_text] used on Nanite static mesh [whiteboard]. Only opaque or masked blend modes are currently supported, [BLEND_Translucent] blend mode was specified. (NOTE: "Disallow Nanite" on static mesh components can be used to suppress this warning and forcibly render the object as non-Nanite.)
+[2026.12.14-03.37.38:417][802]LogActorFactory: Actor Factory attempting to spawn Class /Script/Engine.PointLight
+[2026.12.14-03.37.38:417][802]LogActorFactory: Actor Factory attempting to spawn Class /Script/Engine.PointLight
+[2026.12.14-03.37.39:332][838]LogUObjectHash: Compacting FUObjectHashTables data took   2.24ms
+[2026.12.14-03.37.39:342][838]LogEditorActor: Deleted 0 Actors (0.048 secs)
+[2026.12.14-03.37.39:348][838]LogActorFactory: Actor Factory attempting to spawn Class /Script/Engine.PointLight
+[2026.12.14-03.37.39:348][838]LogActorFactory: Actor Factory attempting to spawn Class /Script/Engine.PointLight
+[2026.12.14-03.38.02:235][  9]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Sphere.Sphere
+[2026.12.14-03.38.02:236][  9]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Sphere.Sphere
+[2026.12.14-03.38.02:236][  9]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Sphere.Sphere as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_19
+[2026.12.14-03.38.02:237][  9]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Sphere.Sphere as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_19
+[2026.12.14-03.38.03:790][ 79]LogUObjectHash: Compacting FUObjectHashTables data took   1.76ms
+[2026.12.14-03.38.03:799][ 79]LogEditorActor: Deleted 0 Actors (0.050 secs)
+[2026.12.14-03.38.03:806][ 79]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Sphere.Sphere
+[2026.12.14-03.38.03:806][ 79]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Sphere.Sphere
+[2026.12.14-03.38.03:807][ 79]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Sphere.Sphere as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_21
+[2026.12.14-03.38.03:809][ 79]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Sphere.Sphere as actor: StaticMeshActor /Game/_TP2/Maps/LVL_TP2.LVL_TP2:PersistentLevel.StaticMeshActor_21
+[2026.12.14-03.38.13:577][461]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 11749.828125
+[2026.12.14-03.38.13:784][465]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.14-03.38.13:785][465]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 11750.006836, Update Interval: 300.422974
+[2026.12.14-03.38.31:108][990]LogStreaming: Display: FlushAsyncLoading(532): 1 QueuedPackages, 0 AsyncPackages
+[2026.12.14-03.39.27:964][848]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.14-03.39.28:094][848]LogUObjectHash: Compacting FUObjectHashTables data took   1.75ms
+[2026.12.14-03.39.28:204][848]LogSavePackage: Moving output files for package: /Game/_TP2/Maps/LVL_TP2
+[2026.12.14-03.39.28:206][848]LogSavePackage: Moving '../../../../../../Users/Syb/OneDrive/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Saved/LVL_TP2892F80804629645BFFF203A15D69B7C0.tmp' to '../../../../../../Users/Syb/OneDrive/Documents/GitHub/LEBIGtp2/JV1_TP2_Gabarit/JV1_TP2_Gabarit/Content/_TP2/Maps/LVL_TP2.umap'
+[2026.12.14-03.39.28:220][848]LogFileHelpers: Saving map 'LVL_TP2' took 0.191
+[2026.12.14-03.39.28:231][848]LogFileHelpers: InternalPromptForCheckoutAndSave took 266.601 ms (total: 8.33 sec)
+[2026.12.14-03.39.28:297][848]LogContentValidation: Display: Starting to validate 1 assets
+[2026.12.14-03.39.28:297][848]LogContentValidation: Enabled validators:
+[2026.12.14-03.39.28:297][848]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.14-03.39.28:297][848]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.14-03.39.28:297][848]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.14-03.39.28:297][848]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.14-03.39.28:297][848]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.14-03.39.28:297][848]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.14-03.39.28:297][848]AssetCheck: /Game/_TP2/Maps/LVL_TP2 Validating asset
