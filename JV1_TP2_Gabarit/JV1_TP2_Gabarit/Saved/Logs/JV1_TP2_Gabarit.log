@@ -9914,3 +9914,5 @@ LogConfig: Set CVar [[r.VRS.ContrastAdaptiveShading:1]]
 [2026.12.14-02.58.03:189][467]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
 [2026.12.14-02.58.03:189][467]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
 [2026.12.14-02.58.03:189][467]AssetCheck: /Game/_TP2/Maps/LVL_TP2 Validating asset
+[2026.12.14-02.58.15:637][578]LogSlate: Window 'Find in Blueprints' being destroyed
+[2026.12.14-02.58.15:651][578]LogSlate: Window 'Find in Blueprints' being destroyed
